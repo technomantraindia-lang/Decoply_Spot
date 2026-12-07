@@ -74,9 +74,12 @@ body {
     overflow: hidden;
     position: relative;
 }
-.img-reveal-wrapper img,
-.img-reveal-wrapper video {
+.img-reveal-wrapper img {
     transform: scale(1.2);
+    transform-origin: center;
+}
+.img-reveal-wrapper video {
+    transform: scale(1);
     transform-origin: center;
 }
 

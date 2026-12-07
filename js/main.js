@@ -90,14 +90,14 @@ document.addEventListener('DOMContentLoaded', () => {
         gsap.set('.gs-title', { y: 50, opacity: 0 });
         gsap.set('.gs-subtitle', { y: 20, opacity: 0 });
         gsap.set('.gs-line', { width: 0 });
-        gsap.set('.gs-hero-img', { scale: 1.3, opacity: 0 });
+        gsap.set('.gs-hero-img', { scale: 1, opacity: 0 });
         gsap.set('.gs-bg-scale', { scaleY: 0 });
         gsap.set('.gs-reveal', { y: -20, opacity: 0 });
 
         // Hero Sequence
         tl.to('.gs-bg-scale', { scaleY: 1, duration: 1.2, ease: 'power4.inOut' })
           .to('.gs-reveal', { y: 0, opacity: 1, duration: 0.8, ease: 'power2.out', stagger: 0.1 }, '-=0.6')
-          .to('.gs-hero-img', { scale: 1, opacity: 1, duration: 1.5, ease: 'power3.out' }, '-=0.8')
+          .to('.gs-hero-img', { scale: 1, opacity: 1, duration: 1.2, ease: 'power3.out' }, '-=0.8')
           .to('.gs-title', { y: 0, opacity: 1, duration: 1, ease: 'power3.out' }, '-=1')
           .to('.gs-subtitle', { y: 0, opacity: 1, duration: 0.8, ease: 'power2.out' }, '-=0.6')
           .to('.gs-line', { width: 96, duration: 0.8, ease: 'power2.out' }, '-=0.4');
@@ -171,11 +171,11 @@ document.addEventListener('DOMContentLoaded', () => {
         pills.forEach(pill => {
             pill.addEventListener('click', () => {
                 pills.forEach(p => {
-                    p.classList.remove('bg-champagne', 'text-plum', 'font-medium', 'shadow-sm');
-                    p.classList.add('bg-white/10', 'text-ivory/90', 'border', 'border-champagne/30');
+                    p.classList.remove('active', 'bg-plum', 'text-ivory', 'bg-champagne', 'font-medium', 'shadow-sm');
+                    p.classList.add('bg-white/80', 'text-plum', 'border', 'border-champagne/40');
                 });
-                pill.classList.remove('bg-white/10', 'text-ivory/90', 'border', 'border-champagne/30');
-                pill.classList.add('bg-champagne', 'text-plum', 'font-medium', 'shadow-sm');
+                pill.classList.remove('bg-white/80', 'text-plum', 'border', 'border-champagne/40');
+                pill.classList.add('active', 'bg-plum', 'text-ivory', 'font-medium', 'shadow-sm');
             });
         });
 
