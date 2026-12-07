@@ -62,18 +62,75 @@
             <img src="the_deco_house_logo_transparent.png" alt="The Deco House | Surfaces, Materials, Solutions"
                 class="h-10 md:h-12 w-auto object-contain">
         </a>
-        <nav class="hidden md:flex gap-6 lg:gap-8 font-inter text-xs text-plum uppercase tracking-[0.12em] lg:tracking-[0.15em] font-medium items-center whitespace-nowrap">
+        <nav
+            class="hidden md:flex gap-6 lg:gap-8 font-inter text-xs text-plum uppercase tracking-[0.12em] lg:tracking-[0.15em] font-medium items-center whitespace-nowrap">
             <a href="index.html" class="text-champagne border-b border-champagne pb-0.5 font-semibold">Home</a>
             <a href="about.html" class="hover:text-champagne transition-colors duration-300">About</a>
-            <a href="products.html" class="hover:text-champagne transition-colors duration-300">Products</a>
+            <div class="relative group">
+                <a href="products.html" class="inline-flex items-center gap-1.5 hover:text-champagne transition-colors duration-300">
+                    <span>Products</span>
+                    <svg class="w-3 h-3 transition-transform duration-300 group-hover:rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M19 9l-7 7-7-7"/></svg>
+                </a>
+                <div class="absolute left-1/2 -translate-x-1/2 top-full pt-3 opacity-0 invisible pointer-events-none group-hover:opacity-100 group-hover:visible group-hover:pointer-events-auto group-focus-within:opacity-100 group-focus-within:visible group-focus-within:pointer-events-auto transition-all duration-200 z-[1100]">
+                    <div class="w-72 bg-[#F4F0E9]/95 backdrop-blur-xl border border-champagne/40 rounded-[15px] shadow-2xl p-2.5 flex flex-col gap-0.5 normal-case tracking-normal">
+                        <a href="products.html" class="flex items-center justify-between px-3.5 py-2 rounded-[10px] hover:bg-plum hover:text-ivory text-plum transition-colors">
+                            <span class="font-manrope text-xs font-semibold uppercase tracking-[0.14em]">All Products</span>
+                            <span class="text-[11px] text-champagne">&rarr;</span>
+                        </a>
+                        <div class="h-[1px] bg-champagne/25 my-1 mx-2"></div>
+                        <a href="products.html?category=laminates" class="px-3.5 py-2 rounded-[10px] hover:bg-plum/5 transition-colors group/item">
+                            <span class="block font-manrope text-xs font-semibold text-plum group-hover/item:text-champagne">Laminate</span>
+                            <span class="block text-[10px] text-charcoal/60 truncate">Mikasa, Merino, Green Lam, Luminaq/SCS, KD, Ventura, Fenix</span>
+                        </a>
+                        <a href="products.html?category=veneers" class="px-3.5 py-2 rounded-[10px] hover:bg-plum/5 transition-colors group/item">
+                            <span class="block font-manrope text-xs font-semibold text-plum group-hover/item:text-champagne">Veneer</span>
+                            <span class="block text-[10px] text-charcoal/60 truncate">Mikasa, Green, Alpi, Teak World, Timex</span>
+                        </a>
+                        <a href="products.html?category=plywood" class="px-3.5 py-2 rounded-[10px] hover:bg-plum/5 transition-colors group/item">
+                            <span class="block font-manrope text-xs font-semibold text-plum group-hover/item:text-champagne">Plywood</span>
+                            <span class="block text-[10px] text-charcoal/60 truncate">Green Ply, Mikasa, Vanm, Teakworld, Birch Ply</span>
+                        </a>
+                        <a href="products.html?category=flooring" class="px-3.5 py-2 rounded-[10px] hover:bg-plum/5 transition-colors group/item">
+                            <span class="block font-manrope text-xs font-semibold text-plum group-hover/item:text-champagne">Flooring</span>
+                            <span class="block text-[10px] text-charcoal/60 truncate">Laminated, Engineered, Deck, Pure Wood</span>
+                        </a>
+                        <a href="products.html?category=composite-panel" class="px-3.5 py-2 rounded-[10px] hover:bg-plum/5 transition-colors group/item">
+                            <span class="block font-manrope text-xs font-semibold text-plum group-hover/item:text-champagne">Composite Panel</span>
+                            <span class="block text-[10px] text-charcoal/60 truncate">Aludecor</span>
+                        </a>
+                        <a href="products.html?category=nfc" class="px-3.5 py-2 rounded-[10px] hover:bg-plum/5 transition-colors group/item">
+                            <span class="block font-manrope text-xs font-semibold text-plum group-hover/item:text-champagne">NFC</span>
+                            <span class="block text-[10px] text-charcoal/60 truncate">Vegawood</span>
+                        </a>
+                        <a href="products.html?category=louvers" class="px-3.5 py-2 rounded-[10px] hover:bg-plum/5 transition-colors group/item">
+                            <span class="block font-manrope text-xs font-semibold text-plum group-hover/item:text-champagne">Louvers</span>
+                            <span class="block text-[10px] text-charcoal/60 truncate">Monoso, Ventura, Lunawood, Natwood</span>
+                        </a>
+                        <a href="products.html?category=specialty" class="px-3.5 py-2 rounded-[10px] hover:bg-plum/5 transition-colors group/item">
+                            <span class="block font-manrope text-xs font-semibold text-plum group-hover/item:text-champagne">Boards &amp; Specialty</span>
+                            <span class="block text-[10px] text-charcoal/60 truncate">Valchromat, Viroc, Fundermax, Shera, Bison &amp; more</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
             <a href="solutions.html" class="hover:text-champagne transition-colors duration-300">Solutions</a>
             <a href="premium-collections.html" class="hover:text-champagne transition-colors duration-300">Premium
                 Collections</a>
             <a href="contact.html" class="hover:text-champagne transition-colors duration-300">Contact</a>
         </nav>
-        <button id="mobile-menu-btn" class="md:hidden text-plum p-1 focus:outline-none" aria-label="Toggle navigation menu">
-            <svg id="hamburger-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
-            <svg id="close-icon" class="hidden" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+        <button id="mobile-menu-btn" class="md:hidden text-plum p-1 focus:outline-none"
+            aria-label="Toggle navigation menu">
+            <svg id="hamburger-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="3" y1="12" x2="21" y2="12"></line>
+                <line x1="3" y1="6" x2="21" y2="6"></line>
+                <line x1="3" y1="18" x2="21" y2="18"></line>
+            </svg>
+            <svg id="close-icon" class="hidden" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="18" y1="6" x2="6" y2="18"></line>
+                <line x1="6" y1="6" x2="18" y2="18"></line>
+            </svg>
         </button>
     </header>
 
@@ -81,7 +138,19 @@
     <div id="mobile-menu" class="fixed inset-0 top-[72px] bg-ivory/95 backdrop-blur-lg z-40 flex flex-col px-8 py-8 gap-4 md:hidden transition-all duration-300 opacity-0 pointer-events-none transform -translate-y-4 overflow-y-auto">
         <a href="index.html" class="mobile-nav-link text-champagne font-medium text-lg uppercase tracking-widest">Home</a>
         <a href="about.html" class="mobile-nav-link text-plum font-light hover:text-champagne text-lg uppercase tracking-widest">About</a>
-        <a href="products.html" class="mobile-nav-link text-plum font-light hover:text-champagne text-lg uppercase tracking-widest">Products</a>
+        <div class="flex flex-col gap-2">
+            <a href="products.html" class="mobile-nav-link text-plum font-light hover:text-champagne text-lg uppercase tracking-widest">Products</a>
+            <div class="pl-4 flex flex-col gap-2 border-l border-champagne/40 text-xs uppercase tracking-[0.16em] text-charcoal/75">
+                <a href="products.html?category=laminates" class="mobile-nav-link hover:text-champagne py-0.5">Laminate</a>
+                <a href="products.html?category=veneers" class="mobile-nav-link hover:text-champagne py-0.5">Veneer</a>
+                <a href="products.html?category=plywood" class="mobile-nav-link hover:text-champagne py-0.5">Plywood</a>
+                <a href="products.html?category=flooring" class="mobile-nav-link hover:text-champagne py-0.5">Flooring</a>
+                <a href="products.html?category=composite-panel" class="mobile-nav-link hover:text-champagne py-0.5">Composite Panel</a>
+                <a href="products.html?category=nfc" class="mobile-nav-link hover:text-champagne py-0.5">NFC</a>
+                <a href="products.html?category=louvers" class="mobile-nav-link hover:text-champagne py-0.5">Louvers</a>
+                <a href="products.html?category=specialty" class="mobile-nav-link hover:text-champagne py-0.5">Boards &amp; Specialty</a>
+            </div>
+        </div>
         <a href="solutions.html" class="mobile-nav-link text-plum font-light hover:text-champagne text-lg uppercase tracking-widest">Solutions</a>
         <a href="premium-collections.html" class="mobile-nav-link text-plum font-light hover:text-champagne text-lg uppercase tracking-widest">Premium Collections</a>
         <a href="contact.html" class="mobile-nav-link text-plum font-light hover:text-champagne text-lg uppercase tracking-widest">Contact</a>
@@ -1036,7 +1105,8 @@
                     </div>
 
                     <div>
-                        <a href="products.html" class="inline-flex items-center gap-4 px-8 py-4 rounded-[15px] border border-champagne text-champagne font-inter text-xs uppercase tracking-[0.2em] font-medium hover:bg-champagne hover:text-plum transition-all duration-300 group">
+                        <a href="products.html"
+                            class="inline-flex items-center gap-4 px-8 py-4 rounded-[15px] border border-champagne text-champagne font-inter text-xs uppercase tracking-[0.2em] font-medium hover:bg-champagne hover:text-plum transition-all duration-300 group">
                             <span>Explore The Archive</span>
                             <span class="transition-transform duration-300 group-hover:translate-x-1">&rarr;</span>
                         </a>
@@ -1275,8 +1345,10 @@
                             <li><a href="index.html" class="text-champagne font-medium">Home</a></li>
                             <li><a href="about.html" class="hover:text-champagne transition-colors">About Us</a></li>
                             <li><a href="products.html" class="hover:text-champagne transition-colors">Products</a></li>
-                            <li><a href="solutions.html" class="hover:text-champagne transition-colors">Solutions</a></li>
-                            <li><a href="premium-collections.html" class="hover:text-champagne transition-colors">Premium Collections</a></li>
+                            <li><a href="solutions.html" class="hover:text-champagne transition-colors">Solutions</a>
+                            </li>
+                            <li><a href="premium-collections.html"
+                                    class="hover:text-champagne transition-colors">Premium Collections</a></li>
                             <li><a href="contact.html" class="hover:text-champagne transition-colors">Contact Studio</a>
                             </li>
                         </ul>
