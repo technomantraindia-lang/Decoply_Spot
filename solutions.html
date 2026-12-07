@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en" class="bg-[#F4F0E9]">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -8,7 +9,9 @@
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,400&family=Inter:wght@300;400;500&family=Manrope:wght@200;300;400;500&display=swap" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,400&family=Inter:wght@300;400;500&family=Manrope:wght@200;300;400;500&display=swap"
+        rel="stylesheet">
 
     <!-- Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
@@ -38,12 +41,26 @@
     <!-- Advanced Custom Styles -->
     <style>
         /* Lenis Smooth Scrolling */
-        html.lenis { height: auto; }
-        .lenis.lenis-smooth { scroll-behavior: auto !important; }
-        .lenis.lenis-smooth [data-lenis-prevent] { overscroll-behavior: contain; }
-        .lenis.lenis-stopped { overflow: hidden; }
-        .lenis.lenis-scrolling iframe { pointer-events: none; }
-        
+        html.lenis {
+            height: auto;
+        }
+
+        .lenis.lenis-smooth {
+            scroll-behavior: auto !important;
+        }
+
+        .lenis.lenis-smooth [data-lenis-prevent] {
+            overscroll-behavior: contain;
+        }
+
+        .lenis.lenis-stopped {
+            overflow: hidden;
+        }
+
+        .lenis.lenis-scrolling iframe {
+            pointer-events: none;
+        }
+
         body {
             background-color: #F4F0E9;
             color: #37332F;
@@ -51,7 +68,9 @@
         }
 
         /* Strict 15px Border Radius Rule */
-        .radius-strict { border-radius: 15px !important; }
+        .radius-strict {
+            border-radius: 15px !important;
+        }
 
         /* Unified Glassmorphism */
         .glass-nav {
@@ -70,7 +89,7 @@
             box-shadow: 0 10px 40px rgba(0, 0, 0, 0.05);
             border-radius: 15px;
         }
-        
+
         .glass-plum {
             background: rgba(36, 25, 35, 0.88);
             backdrop-filter: blur(20px);
@@ -102,7 +121,7 @@
                 linear-gradient(to right, rgba(244, 240, 233, 0.05) 1px, transparent 1px),
                 linear-gradient(to bottom, rgba(244, 240, 233, 0.05) 1px, transparent 1px);
         }
-        
+
         /* Tabs Active State */
         .matrix-tab.active-tab {
             color: #241923;
@@ -118,18 +137,21 @@
 <body class="font-inter antialiased selection:bg-champagne selection:text-ivory">
 
     <!-- Header / Navigation -->
-    <header class="fixed top-0 left-0 w-full z-50 glass-nav px-6 md:px-12 py-4 md:py-5 flex justify-between items-center transition-all duration-300 gs-reveal" style="z-index: 1000 !important;">
-        <a href="index.html" class="flex items-center transition-opacity duration-300 hover:opacity-80" aria-label="The Deco House">
-            <img src="the_deco_house_logo_transparent.png" alt="The Deco House | Surfaces, Materials, Solutions" class="h-10 md:h-12 w-auto object-contain">
+    <header
+        class="fixed top-0 left-0 w-full z-50 glass-nav px-6 md:px-12 py-4 md:py-5 flex justify-between items-center transition-all duration-300 gs-reveal"
+        style="z-index: 1000 !important;">
+        <a href="index.html" class="flex items-center transition-opacity duration-300 hover:opacity-80 shrink-0"
+            aria-label="The Deco House">
+            <img src="the_deco_house_logo_transparent.png" alt="The Deco House | Surfaces, Materials, Solutions"
+                class="h-10 md:h-12 w-auto object-contain">
         </a>
-        <nav class="hidden md:flex gap-6 lg:gap-8 font-inter text-xs text-plum uppercase tracking-[0.12em] lg:tracking-[0.15em] font-medium items-center">
+        <nav class="hidden md:flex gap-6 lg:gap-8 font-inter text-xs text-plum uppercase tracking-[0.12em] lg:tracking-[0.15em] font-medium items-center whitespace-nowrap">
             <a href="index.html" class="hover:text-champagne transition-colors duration-300">Home</a>
-            <a href="products.html" class="hover:text-champagne transition-colors duration-300">Products</a>
             <a href="about.html" class="hover:text-champagne transition-colors duration-300">About</a>
-            <a href="materials.html" class="hover:text-champagne transition-colors duration-300">Materials</a>
-            <a href="projects.html" class="hover:text-champagne transition-colors duration-300">Projects</a>
+            <a href="products.html" class="hover:text-champagne transition-colors duration-300">Products</a>
             <a href="solutions.html" class="text-champagne border-b border-champagne pb-0.5 font-semibold">Solutions</a>
-            <a href="partners.html" class="hover:text-champagne transition-colors duration-300">Partners</a>
+            <a href="premium-collections.html" class="hover:text-champagne transition-colors duration-300">Premium
+                Collections</a>
             <a href="contact.html" class="hover:text-champagne transition-colors duration-300">Contact</a>
         </nav>
         <button id="mobile-menu-btn" class="md:hidden text-plum p-1 focus:outline-none" aria-label="Toggle navigation menu">
@@ -141,34 +163,39 @@
     <!-- Mobile Navigation Drawer -->
     <div id="mobile-menu" class="fixed inset-0 top-[72px] bg-ivory/95 backdrop-blur-lg z-40 flex flex-col px-8 py-8 gap-4 md:hidden transition-all duration-300 opacity-0 pointer-events-none transform -translate-y-4 overflow-y-auto">
         <a href="index.html" class="mobile-nav-link text-plum font-light hover:text-champagne text-lg uppercase tracking-widest">Home</a>
-        <a href="products.html" class="mobile-nav-link text-plum font-light hover:text-champagne text-lg uppercase tracking-widest">Products</a>
         <a href="about.html" class="mobile-nav-link text-plum font-light hover:text-champagne text-lg uppercase tracking-widest">About</a>
-        <a href="materials.html" class="mobile-nav-link text-plum font-light hover:text-champagne text-lg uppercase tracking-widest">Materials</a>
-        <a href="projects.html" class="mobile-nav-link text-plum font-light hover:text-champagne text-lg uppercase tracking-widest">Projects</a>
+        <a href="products.html" class="mobile-nav-link text-plum font-light hover:text-champagne text-lg uppercase tracking-widest">Products</a>
         <a href="solutions.html" class="mobile-nav-link text-champagne font-medium text-lg uppercase tracking-widest">Solutions</a>
-        <a href="partners.html" class="mobile-nav-link text-plum font-light hover:text-champagne text-lg uppercase tracking-widest">Partners</a>
+        <a href="premium-collections.html" class="mobile-nav-link text-plum font-light hover:text-champagne text-lg uppercase tracking-widest">Premium Collections</a>
         <a href="contact.html" class="mobile-nav-link text-plum font-light hover:text-champagne text-lg uppercase tracking-widest">Contact</a>
     </div>
 
 
     <!-- 2. Split-Screen Pinned Hero -->
-    <section class="relative min-h-[200vh] flex flex-col lg:flex-row px-6 md:px-12 pt-36 pb-32 max-w-[1400px] mx-auto gap-12 lg:gap-0">
-        
+    <section
+        class="relative min-h-[200vh] flex flex-col lg:flex-row px-6 md:px-12 pt-36 pb-32 max-w-[1400px] mx-auto gap-12 lg:gap-0">
+
         <!-- Left Sticky Content -->
-        <div class="w-full lg:w-1/2 lg:h-screen lg:sticky top-0 flex flex-col justify-center pb-16 lg:pb-0 z-10 gs-fade-up">
-            <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/70 backdrop-blur-md border border-champagne/40 mb-6 w-fit">
+        <div
+            class="w-full lg:w-1/2 lg:h-screen lg:sticky top-0 flex flex-col justify-center pb-16 lg:pb-0 z-10 gs-fade-up">
+            <div
+                class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/70 backdrop-blur-md border border-champagne/40 mb-6 w-fit">
                 <span class="w-2 h-2 rounded-full bg-champagne animate-pulse"></span>
-                <span class="text-champagne font-inter text-[0.65rem] uppercase tracking-[0.25em] font-medium">Execution &amp; Engineering</span>
+                <span class="text-champagne font-inter text-[0.65rem] uppercase tracking-[0.25em] font-medium">Execution
+                    &amp; Engineering</span>
             </div>
-            <h1 class="font-manrope font-light text-5xl md:text-7xl xl:text-[5.5rem] leading-[0.95] tracking-tight text-plum mb-6">
+            <h1
+                class="font-manrope font-light text-5xl md:text-7xl xl:text-[5.5rem] leading-[0.95] tracking-tight text-plum mb-6">
                 Architectural <br>
                 <span class="italic font-cormorant text-champagne">Solutions.</span>
             </h1>
             <p class="font-inter text-charcoal/80 text-lg font-light max-w-md leading-relaxed mb-8">
-                From specification to execution. We move beyond material supply, offering comprehensive engineering, custom milling, and acoustic strategies for ambitious architectural projects.
+                From specification to execution. We move beyond material supply, offering comprehensive engineering,
+                custom milling, and acoustic strategies for ambitious architectural projects.
             </p>
             <div class="flex items-center gap-4">
-                <a href="contact.html" class="inline-flex items-center gap-2 px-8 py-4 rounded-full bg-plum text-ivory text-xs uppercase tracking-widest hover:bg-champagne hover:text-plum transition-all duration-300 font-medium shadow-lg hover:-translate-y-0.5">
+                <a href="contact.html"
+                    class="inline-flex items-center gap-2 px-8 py-4 rounded-full bg-plum text-ivory text-xs uppercase tracking-widest hover:bg-champagne hover:text-plum transition-all duration-300 font-medium shadow-lg hover:-translate-y-0.5">
                     <span>Initiate Project Spec</span> &rarr;
                 </a>
             </div>
@@ -177,79 +204,313 @@
         <!-- Right Scrolling Cards -->
         <div class="w-full lg:w-1/2 flex flex-col gap-12 lg:pt-[20vh] z-0">
             <!-- Card 1 -->
-            <div class="w-full h-[60vh] md:h-[70vh] radius-strict overflow-hidden shadow-2xl border border-plum/10 relative group gs-scroll-card">
-                <img loading="lazy" decoding="async" src="https://images.unsplash.com/photo-1600585154526-990dced4db0d?auto=format&fit=crop&q=80&w=1200" alt="Bespoke Millwork" class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-105">
+            <div
+                class="w-full h-[60vh] md:h-[70vh] radius-strict overflow-hidden shadow-2xl border border-plum/10 relative group gs-scroll-card">
+                <img loading="lazy" decoding="async"
+                    src="https://images.unsplash.com/photo-1600585154526-990dced4db0d?auto=format&fit=crop&q=80&w=1200"
+                    alt="Bespoke Millwork"
+                    class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-105">
                 <div class="absolute inset-0 bg-gradient-to-t from-plum/85 via-plum/30 to-transparent"></div>
                 <div class="absolute bottom-8 left-8 right-8">
-                    <span class="text-[0.65rem] uppercase tracking-widest text-champagne block mb-2 font-medium">Capability 01</span>
+                    <span
+                        class="text-[0.65rem] uppercase tracking-widest text-champagne block mb-2 font-medium">Capability
+                        01</span>
                     <h3 class="font-manrope text-3xl text-ivory font-light mb-1">Custom Millwork</h3>
-                    <p class="font-inter text-xs text-ivory/70 font-light">Sub-millimeter CNC joinery and bookmatched veneers.</p>
+                    <p class="font-inter text-xs text-ivory/70 font-light">Sub-millimeter CNC joinery and bookmatched
+                        veneers.</p>
                 </div>
             </div>
 
             <!-- Card 2 -->
-            <div class="w-full h-[60vh] md:h-[70vh] radius-strict overflow-hidden shadow-2xl border border-plum/10 relative group gs-scroll-card">
-                <img loading="lazy" decoding="async" src="https://images.unsplash.com/photo-1615529182904-14819c35db37?auto=format&fit=crop&q=80&w=1200" alt="Acoustic Baffles" class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-105">
+            <div
+                class="w-full h-[60vh] md:h-[70vh] radius-strict overflow-hidden shadow-2xl border border-plum/10 relative group gs-scroll-card">
+                <img loading="lazy" decoding="async"
+                    src="https://images.unsplash.com/photo-1615529182904-14819c35db37?auto=format&fit=crop&q=80&w=1200"
+                    alt="Acoustic Baffles"
+                    class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-105">
                 <div class="absolute inset-0 bg-gradient-to-t from-plum/85 via-plum/30 to-transparent"></div>
                 <div class="absolute bottom-8 left-8 right-8">
-                    <span class="text-[0.65rem] uppercase tracking-widest text-champagne block mb-2 font-medium">Capability 02</span>
+                    <span
+                        class="text-[0.65rem] uppercase tracking-widest text-champagne block mb-2 font-medium">Capability
+                        02</span>
                     <h3 class="font-manrope text-3xl text-ivory font-light mb-1">Acoustic Engineering</h3>
-                    <p class="font-inter text-xs text-ivory/70 font-light">Senses Akustik fluted systems achieving 0.85 NRC rating.</p>
+                    <p class="font-inter text-xs text-ivory/70 font-light">Senses Akustik fluted systems achieving 0.85
+                        NRC rating.</p>
                 </div>
             </div>
 
             <!-- Card 3 -->
-            <div class="w-full h-[60vh] md:h-[70vh] radius-strict overflow-hidden shadow-2xl border border-plum/10 relative group gs-scroll-card">
-                <img loading="lazy" decoding="async" src="https://images.unsplash.com/photo-1546484396-fb3fc6f95f98?auto=format&fit=crop&q=80&w=1200" alt="Volume Procurement" class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-105">
+            <div
+                class="w-full h-[60vh] md:h-[70vh] radius-strict overflow-hidden shadow-2xl border border-plum/10 relative group gs-scroll-card">
+                <img loading="lazy" decoding="async"
+                    src="https://images.unsplash.com/photo-1546484396-fb3fc6f95f98?auto=format&fit=crop&q=80&w=1200"
+                    alt="Volume Procurement"
+                    class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-105">
                 <div class="absolute inset-0 bg-gradient-to-t from-plum/85 via-plum/30 to-transparent"></div>
                 <div class="absolute bottom-8 left-8 right-8">
-                    <span class="text-[0.65rem] uppercase tracking-widest text-champagne block mb-2 font-medium">Capability 03</span>
+                    <span
+                        class="text-[0.65rem] uppercase tracking-widest text-champagne block mb-2 font-medium">Capability
+                        03</span>
                     <h3 class="font-manrope text-3xl text-ivory font-light mb-1">Volume Procurement</h3>
-                    <p class="font-inter text-xs text-ivory/70 font-light">Direct European quarry and mill procurement with lot-matching.</p>
+                    <p class="font-inter text-xs text-ivory/70 font-light">Direct European quarry and mill procurement
+                        with lot-matching.</p>
                 </div>
             </div>
         </div>
 
     </section>
 
+    <!-- 2.5 Solutions Portfolio (Façade Solutions, Acoustic, Wallpaper) -->
+    <section id="solutions-portfolio" class="py-24 px-6 md:px-12 bg-ivory relative z-20 border-t border-champagne/25">
+        <div class="max-w-7xl mx-auto space-y-20">
+            <div class="text-center max-w-3xl mx-auto gs-fade-up">
+                <span
+                    class="text-xs font-inter uppercase tracking-[0.28em] text-champagne font-medium block mb-3">Specialized
+                    Systems</span>
+                <h2 class="font-manrope text-4xl md:text-5xl text-plum font-light mb-4">Curated Solution Disciplines
+                </h2>
+                <p class="font-inter text-sm md:text-base text-charcoal/75 font-light leading-relaxed">
+                    Targeted architectural systems spanning exterior weatherproof facades, certified acoustic
+                    calibration, and statement designer wallcoverings.
+                </p>
+            </div>
+
+            <!-- a) Façade Solutions -->
+            <div class="gs-fade-up">
+                <div
+                    class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 pb-5 mb-8 border-b border-plum/15">
+                    <div>
+                        <span
+                            class="text-[11px] font-inter uppercase tracking-[0.25em] text-champagne font-semibold block mb-1">a)
+                            Exterior Envelope</span>
+                        <h3 class="font-manrope text-2xl md:text-3xl text-plum font-light">Fa&ccedil;ade Solutions</h3>
+                    </div>
+                    <span class="text-xs font-inter uppercase tracking-[0.18em] text-charcoal/60">Fef x &bull; Ventura
+                        &bull; Lunawood &bull; Natwood &bull; Metaskin</span>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                    <article
+                        class="bg-white border border-plum/10 radius-strict p-6 shadow-sm hover:shadow-xl hover:border-champagne/60 transition-all duration-300 flex flex-col justify-between">
+                        <div>
+                            <div class="flex justify-between items-center mb-3">
+                                <span
+                                    class="text-[10px] uppercase tracking-[0.2em] px-3 py-1 bg-ivory text-plum border border-plum/10 radius-strict font-semibold">Fa&ccedil;ade
+                                    System</span>
+                                <span class="text-xs font-manrope text-champagne font-medium">01</span>
+                            </div>
+                            <h4 class="font-manrope text-xl font-medium text-plum mb-2">Fef x</h4>
+                            <p class="font-inter text-xs text-charcoal/75 font-light leading-relaxed mb-4">Lightweight,
+                                weather-resistant exterior facade cladding systems engineered for contemporary
+                                architectural envelopes and sculpted elevations.</p>
+                        </div>
+                        <a href="contact.html"
+                            class="text-[11px] uppercase tracking-[0.16em] text-plum hover:text-champagne font-semibold transition-colors">Specify
+                            System &rarr;</a>
+                    </article>
+
+                    <article
+                        class="bg-white border border-plum/10 radius-strict p-6 shadow-sm hover:shadow-xl hover:border-champagne/60 transition-all duration-300 flex flex-col justify-between">
+                        <div>
+                            <div class="flex justify-between items-center mb-3">
+                                <span
+                                    class="text-[10px] uppercase tracking-[0.2em] px-3 py-1 bg-ivory text-plum border border-plum/10 radius-strict font-semibold">Exterior
+                                    Cladding</span>
+                                <span class="text-xs font-manrope text-champagne font-medium">02</span>
+                            </div>
+                            <h4 class="font-manrope text-xl font-medium text-plum mb-2">Ventura</h4>
+                            <p class="font-inter text-xs text-charcoal/75 font-light leading-relaxed mb-4">Architectural
+                                timber and composite facade profiles delivering crisp linear geometry, solar shading,
+                                and UV stability.</p>
+                        </div>
+                        <a href="contact.html"
+                            class="text-[11px] uppercase tracking-[0.16em] text-plum hover:text-champagne font-semibold transition-colors">Specify
+                            System &rarr;</a>
+                    </article>
+
+                    <article
+                        class="bg-white border border-plum/10 radius-strict p-6 shadow-sm hover:shadow-xl hover:border-champagne/60 transition-all duration-300 flex flex-col justify-between">
+                        <div>
+                            <div class="flex justify-between items-center mb-3">
+                                <span
+                                    class="text-[10px] uppercase tracking-[0.2em] px-3 py-1 bg-ivory text-plum border border-plum/10 radius-strict font-semibold">Finland
+                                    &bull; ThermoWood</span>
+                                <span class="text-xs font-manrope text-champagne font-medium">03</span>
+                            </div>
+                            <h4 class="font-manrope text-xl font-medium text-plum mb-2">Lunawood</h4>
+                            <p class="font-inter text-xs text-charcoal/75 font-light leading-relaxed mb-4">Chemical-free
+                                thermally modified Nordic timber facades offering exceptional dimensional stability
+                                across harsh outdoor climates.</p>
+                        </div>
+                        <a href="contact.html"
+                            class="text-[11px] uppercase tracking-[0.16em] text-plum hover:text-champagne font-semibold transition-colors">Specify
+                            System &rarr;</a>
+                    </article>
+
+                    <article
+                        class="bg-white border border-plum/10 radius-strict p-6 shadow-sm hover:shadow-xl hover:border-champagne/60 transition-all duration-300 flex flex-col justify-between">
+                        <div>
+                            <div class="flex justify-between items-center mb-3">
+                                <span
+                                    class="text-[10px] uppercase tracking-[0.2em] px-3 py-1 bg-ivory text-plum border border-plum/10 radius-strict font-semibold">Modified
+                                    Timber</span>
+                                <span class="text-xs font-manrope text-champagne font-medium">04</span>
+                            </div>
+                            <h4 class="font-manrope text-xl font-medium text-plum mb-2">Natwood</h4>
+                            <p class="font-inter text-xs text-charcoal/75 font-light leading-relaxed mb-4">Sustainable
+                                thermo-modified real wood planks and facade battens calibrated for enduring
+                                architectural warmth outdoors.</p>
+                        </div>
+                        <a href="contact.html"
+                            class="text-[11px] uppercase tracking-[0.16em] text-plum hover:text-champagne font-semibold transition-colors">Specify
+                            System &rarr;</a>
+                    </article>
+
+                    <article
+                        class="bg-white border border-plum/10 radius-strict p-6 shadow-sm hover:shadow-xl hover:border-champagne/60 transition-all duration-300 flex flex-col justify-between md:col-span-2 lg:col-span-1">
+                        <div>
+                            <div class="flex justify-between items-center mb-3">
+                                <span
+                                    class="text-[10px] uppercase tracking-[0.2em] px-3 py-1 bg-ivory text-plum border border-plum/10 radius-strict font-semibold">Aluminium
+                                    &amp; Wood Skin</span>
+                                <span class="text-xs font-manrope text-champagne font-medium">05</span>
+                            </div>
+                            <h4 class="font-manrope text-xl font-medium text-plum mb-2">Metaskin</h4>
+                            <p class="font-inter text-xs text-charcoal/75 font-light leading-relaxed mb-4">
+                                Zero-maintenance aluminium facade profiles wrapped in Japanese wood-fibre
+                                skins—combining natural timber warmth with Class-A fire safety.</p>
+                        </div>
+                        <a href="contact.html"
+                            class="text-[11px] uppercase tracking-[0.16em] text-plum hover:text-champagne font-semibold transition-colors">Specify
+                            System &rarr;</a>
+                    </article>
+                </div>
+            </div>
+
+            <!-- b) Acoustic & c) Wallpaper -->
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 gs-fade-up">
+                <!-- b) Acoustic -->
+                <div
+                    class="bg-white border border-plum/10 radius-strict p-8 shadow-sm hover:shadow-xl hover:border-champagne/60 transition-all duration-300 flex flex-col justify-between">
+                    <div>
+                        <div class="flex justify-between items-center pb-4 mb-6 border-b border-plum/10">
+                            <div>
+                                <span
+                                    class="text-[11px] font-inter uppercase tracking-[0.25em] text-champagne font-semibold block mb-1">b)
+                                    Sound Calibration</span>
+                                <h3 class="font-manrope text-2xl md:text-3xl text-plum font-light">Acoustic</h3>
+                            </div>
+                            <span
+                                class="px-3 py-1 text-[10px] uppercase tracking-[0.18em] bg-plum text-ivory radius-strict">0.85
+                                NRC</span>
+                        </div>
+                        <div class="mb-6">
+                            <h4 class="font-manrope text-2xl font-medium text-plum mb-2">Senses</h4>
+                            <p class="font-inter text-sm text-charcoal/75 font-light leading-relaxed">
+                                Senses Akustik architectural slat and fluted timber panels engineered to dampen
+                                reverberation in boardrooms, auditoriums, hospitality lobbies, and residences without
+                                compromising visual warmth.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="flex items-center justify-between pt-4 border-t border-plum/10">
+                        <span class="text-[11px] uppercase tracking-[0.14em] text-charcoal/60">Senses Akustik
+                            Systems</span>
+                        <a href="contact.html"
+                            class="text-[11px] uppercase tracking-[0.16em] text-plum hover:text-champagne font-semibold transition-colors">Request
+                            Acoustic Spec &rarr;</a>
+                    </div>
+                </div>
+
+                <!-- c) Wallpaper -->
+                <div
+                    class="bg-white border border-plum/10 radius-strict p-8 shadow-sm hover:shadow-xl hover:border-champagne/60 transition-all duration-300 flex flex-col justify-between">
+                    <div>
+                        <div class="flex justify-between items-center pb-4 mb-6 border-b border-plum/10">
+                            <div>
+                                <span
+                                    class="text-[11px] font-inter uppercase tracking-[0.25em] text-champagne font-semibold block mb-1">c)
+                                    Designer Wallcoverings</span>
+                                <h3 class="font-manrope text-2xl md:text-3xl text-plum font-light">Wallpaper</h3>
+                            </div>
+                            <span
+                                class="px-3 py-1 text-[10px] uppercase tracking-[0.18em] bg-plum text-ivory radius-strict">Belgium</span>
+                        </div>
+                        <div class="mb-6">
+                            <h4 class="font-manrope text-2xl font-medium text-plum mb-2">Arte</h4>
+                            <p class="font-inter text-sm text-charcoal/75 font-light leading-relaxed">
+                                World-renowned luxury wallcoverings crafted in textiles, embossed vinyls, natural
+                                grasses, and acoustic-backed finishes—bringing rich tactile depth and couture artistry
+                                to feature walls.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="flex items-center justify-between pt-4 border-t border-plum/10">
+                        <span class="text-[11px] uppercase tracking-[0.14em] text-charcoal/60">Arte Wallcoverings</span>
+                        <a href="contact.html"
+                            class="text-[11px] uppercase tracking-[0.16em] text-plum hover:text-champagne font-semibold transition-colors">Request
+                            Swatch Book &rarr;</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
     <!-- 3. Interactive Solutions Matrix (Tabs) -->
     <section class="py-32 px-6 md:px-12 bg-stone/40 relative z-20 border-y border-champagne/25">
         <div class="max-w-7xl mx-auto flex flex-col md:flex-row gap-12 lg:gap-24">
-            
+
             <!-- Left: Tab Navigation -->
             <div class="w-full md:w-1/3 flex flex-col justify-center gap-6 gs-fade-up">
-                <span class="text-xs font-inter uppercase tracking-[0.25em] text-champagne font-medium mb-2 block">Our Expertise Matrix</span>
-                
-                <button class="matrix-tab active-tab text-left font-manrope text-2xl lg:text-3xl text-plum/50 font-light border-l-2 border-transparent pl-4 py-2 transition-all duration-300 hover:text-plum" data-target="acoustic">
-                    Acoustic Engineering
+                <span class="text-xs font-inter uppercase tracking-[0.25em] text-champagne font-medium mb-2 block">Our
+                    Expertise Matrix</span>
+
+                <button
+                    class="matrix-tab active-tab text-left font-manrope text-2xl lg:text-3xl text-plum/50 font-light border-l-2 border-transparent pl-4 py-2 transition-all duration-300 hover:text-plum"
+                    data-target="facades">
+                    Fa&ccedil;ade Solutions
                 </button>
-                <button class="matrix-tab text-left font-manrope text-2xl lg:text-3xl text-plum/50 font-light border-l-2 border-transparent pl-4 py-2 transition-all duration-300 hover:text-plum" data-target="millwork">
+                <button
+                    class="matrix-tab text-left font-manrope text-2xl lg:text-3xl text-plum/50 font-light border-l-2 border-transparent pl-4 py-2 transition-all duration-300 hover:text-plum"
+                    data-target="acoustic">
+                    Acoustic (Senses)
+                </button>
+                <button
+                    class="matrix-tab text-left font-manrope text-2xl lg:text-3xl text-plum/50 font-light border-l-2 border-transparent pl-4 py-2 transition-all duration-300 hover:text-plum"
+                    data-target="wallpaper">
+                    Wallpaper (Arte)
+                </button>
+                <button
+                    class="matrix-tab text-left font-manrope text-2xl lg:text-3xl text-plum/50 font-light border-l-2 border-transparent pl-4 py-2 transition-all duration-300 hover:text-plum"
+                    data-target="millwork">
                     Bespoke Millwork
-                </button>
-                <button class="matrix-tab text-left font-manrope text-2xl lg:text-3xl text-plum/50 font-light border-l-2 border-transparent pl-4 py-2 transition-all duration-300 hover:text-plum" data-target="procurement">
-                    Volume Procurement
-                </button>
-                <button class="matrix-tab text-left font-manrope text-2xl lg:text-3xl text-plum/50 font-light border-l-2 border-transparent pl-4 py-2 transition-all duration-300 hover:text-plum" data-target="facades">
-                    Turnkey Facades
                 </button>
             </div>
 
             <!-- Right: Dynamic Glass Content Area -->
             <div class="w-full md:w-2/3 h-[520px] lg:h-[600px] relative gs-fade-up">
-                <div class="absolute inset-0 glass-heavy radius-strict overflow-hidden shadow-xl p-3 flex flex-col border border-champagne/30">
-                    
+                <div
+                    class="absolute inset-0 glass-heavy radius-strict overflow-hidden shadow-xl p-3 flex flex-col border border-champagne/30">
+
                     <!-- Image Wrapper -->
                     <div class="w-full h-3/5 radius-strict overflow-hidden relative">
-                        <img id="matrix-image" src="https://images.unsplash.com/photo-1615529182904-14819c35db37?auto=format&fit=crop&q=80&w=1200" alt="Acoustic Solution" class="w-full h-full object-cover">
+                        <img id="matrix-image"
+                            src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&q=80&w=1200"
+                            alt="Façade Solution" class="w-full h-full object-cover">
                         <div class="absolute inset-0 bg-plum/20"></div>
                     </div>
-                    
+
                     <!-- Text Content Wrapper -->
-                    <div id="matrix-content" class="flex-grow p-8 flex flex-col justify-center bg-ivory/60 radius-strict mt-3 border border-champagne/20">
-                        <span class="text-[0.65rem] uppercase tracking-widest text-champagne mb-2 font-medium" id="matrix-subtitle">Senses Akustik</span>
-                        <h3 class="font-manrope text-3xl text-plum font-light mb-3" id="matrix-title">Sound Calibration</h3>
-                        <p class="font-inter text-sm text-charcoal/80 font-light leading-relaxed max-w-lg" id="matrix-desc">
-                            Integrating high-performance sound absorption seamlessly into architectural timber. We engineer NRC-rated panels that preserve the monolithic aesthetic of open-plan spaces.
+                    <div id="matrix-content"
+                        class="flex-grow p-8 flex flex-col justify-center bg-ivory/60 radius-strict mt-3 border border-champagne/20">
+                        <span class="text-[0.65rem] uppercase tracking-widest text-champagne mb-2 font-medium"
+                            id="matrix-subtitle">Fef x &bull; Ventura &bull; Lunawood &bull; Natwood &bull;
+                            Metaskin</span>
+                        <h3 class="font-manrope text-3xl text-plum font-light mb-3" id="matrix-title">Fa&ccedil;ade
+                            Solutions</h3>
+                        <p class="font-inter text-sm text-charcoal/80 font-light leading-relaxed max-w-lg"
+                            id="matrix-desc">
+                            Weather-resistant, UV-stable exterior architectural systems. We engineer substructures,
+                            thermal wood battens, and metal-wrapped cladding for uncompromising building envelopes.
                         </p>
                     </div>
 
@@ -263,34 +524,50 @@
     <section class="py-32 px-6 md:px-12 bg-ivory relative z-20">
         <div class="max-w-6xl mx-auto gs-fade-up">
             <div class="text-center mb-16">
-                <span class="text-xs font-inter uppercase tracking-[0.25em] text-champagne font-medium mb-3 block">Before &amp; After Scrubber</span>
+                <span
+                    class="text-xs font-inter uppercase tracking-[0.25em] text-champagne font-medium mb-3 block">Before
+                    &amp; After Scrubber</span>
                 <h2 class="font-manrope text-4xl md:text-5xl text-plum font-light">The Deco House Effect</h2>
-                <p class="font-inter text-sm text-charcoal/70 max-w-md mx-auto mt-4 font-light">Drag or move your cursor across the frame to reveal how specified materials transform a raw architectural volume into an enduring, tactile space.</p>
+                <p class="font-inter text-sm text-charcoal/70 max-w-md mx-auto mt-4 font-light">Drag or move your cursor
+                    across the frame to reveal how specified materials transform a raw architectural volume into an
+                    enduring, tactile space.</p>
             </div>
 
             <!-- Scrubber Container -->
-            <div class="scrubber-container relative w-full h-[50vh] md:h-[70vh] radius-strict overflow-hidden shadow-2xl cursor-ew-resize border border-champagne/40 bg-stone/30 select-none">
-                
+            <div
+                class="scrubber-container relative w-full h-[50vh] md:h-[70vh] radius-strict overflow-hidden shadow-2xl cursor-ew-resize border border-champagne/40 bg-stone/30 select-none">
+
                 <!-- Background Image (After / Finished Space) -->
-                <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&q=80&w=1600" alt="Finished Space" class="absolute inset-0 w-full h-full object-cover pointer-events-none">
-                
-                <div class="absolute top-6 right-6 glass-heavy px-4 py-2 text-xs uppercase tracking-widest text-plum radius-strict pointer-events-none border border-champagne/30">
+                <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&q=80&w=1600"
+                    alt="Finished Space" class="absolute inset-0 w-full h-full object-cover pointer-events-none">
+
+                <div
+                    class="absolute top-6 right-6 glass-heavy px-4 py-2 text-xs uppercase tracking-widest text-plum radius-strict pointer-events-none border border-champagne/30">
                     Finished Reality
                 </div>
 
                 <!-- Foreground Image (Before / Raw Space) mapped with clip-path -->
-                <div class="scrubber-before absolute inset-0 w-full h-full pointer-events-none" style="clip-path: polygon(0 0, 50% 0, 50% 100%, 0 100%);">
-                    <img src="https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&q=80&w=1600" alt="Raw Space" class="absolute inset-0 w-full h-full object-cover grayscale opacity-90 contrast-125">
-                    <div class="absolute top-6 left-6 glass-heavy px-4 py-2 text-xs uppercase tracking-widest text-plum radius-strict shadow-sm border border-champagne/30">
+                <div class="scrubber-before absolute inset-0 w-full h-full pointer-events-none"
+                    style="clip-path: polygon(0 0, 50% 0, 50% 100%, 0 100%);">
+                    <img src="https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&q=80&w=1600"
+                        alt="Raw Space"
+                        class="absolute inset-0 w-full h-full object-cover grayscale opacity-90 contrast-125">
+                    <div
+                        class="absolute top-6 left-6 glass-heavy px-4 py-2 text-xs uppercase tracking-widest text-plum radius-strict shadow-sm border border-champagne/30">
                         Raw Architectural Volume
                     </div>
                 </div>
 
                 <!-- Divider Line & Handle -->
-                <div class="scrubber-handle absolute top-0 bottom-0 w-[2px] bg-ivory z-10 shadow-[0_0_15px_rgba(0,0,0,0.5)] pointer-events-none" style="left: 50%;">
+                <div class="scrubber-handle absolute top-0 bottom-0 w-[2px] bg-ivory z-10 shadow-[0_0_15px_rgba(0,0,0,0.5)] pointer-events-none"
+                    style="left: 50%;">
                     <!-- Handle Knob -->
-                    <div class="absolute top-1/2 -translate-y-1/2 -translate-x-1/2 w-12 h-12 bg-champagne radius-strict shadow-lg border-2 border-ivory flex items-center justify-center">
-                        <svg class="w-5 h-5 text-ivory" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 9l-4 4 4 4m8-8l4 4-4 4"></path></svg>
+                    <div
+                        class="absolute top-1/2 -translate-y-1/2 -translate-x-1/2 w-12 h-12 bg-champagne radius-strict shadow-lg border-2 border-ivory flex items-center justify-center">
+                        <svg class="w-5 h-5 text-ivory" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M8 9l-4 4 4 4m8-8l4 4-4 4"></path>
+                        </svg>
                     </div>
                 </div>
             </div>
@@ -301,30 +578,48 @@
     <section class="py-24 px-6 md:px-12 bg-stone/20 relative z-20 border-t border-champagne/20">
         <div class="max-w-6xl mx-auto gs-fade-up">
             <div class="text-center mb-16">
-                <span class="text-xs font-inter uppercase tracking-[0.25em] text-champagne font-medium mb-3 block">Tactile Spotlight</span>
+                <span
+                    class="text-xs font-inter uppercase tracking-[0.25em] text-champagne font-medium mb-3 block">Tactile
+                    Spotlight</span>
                 <h2 class="font-manrope text-4xl md:text-5xl text-plum font-light">Interactive Material Reveal</h2>
-                <p class="font-inter text-sm text-charcoal/70 max-w-md mx-auto mt-4 font-light">Hover anywhere over the raw framework to illuminate the tactile richness of the completed room in real-time.</p>
+                <p class="font-inter text-sm text-charcoal/70 max-w-md mx-auto mt-4 font-light">Hover anywhere over the
+                    raw framework to illuminate the tactile richness of the completed room in real-time.</p>
             </div>
 
             <!-- Spotlight Container -->
-            <div class="spotlight-container relative w-full h-[50vh] md:h-[70vh] radius-strict overflow-hidden shadow-2xl border border-champagne/40 bg-plum cursor-crosshair">
-                
+            <div
+                class="spotlight-container relative w-full h-[50vh] md:h-[70vh] radius-strict overflow-hidden shadow-2xl border border-champagne/40 bg-plum cursor-crosshair">
+
                 <!-- Background Image (Before / Raw Space) -->
-                <img src="https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&q=80&w=1600" alt="Raw Space" class="absolute inset-0 w-full h-full object-cover grayscale opacity-50 contrast-125">
-                <div class="absolute top-6 left-6 glass-heavy px-4 py-2 text-xs uppercase tracking-widest text-plum radius-strict pointer-events-none border border-champagne/30">Raw Substructure</div>
+                <img src="https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&q=80&w=1600"
+                    alt="Raw Space"
+                    class="absolute inset-0 w-full h-full object-cover grayscale opacity-50 contrast-125">
+                <div
+                    class="absolute top-6 left-6 glass-heavy px-4 py-2 text-xs uppercase tracking-widest text-plum radius-strict pointer-events-none border border-champagne/30">
+                    Raw Substructure</div>
 
                 <!-- Foreground Image (After / Finished Space) with Spotlight Mask -->
                 <div class="spotlight-reveal absolute inset-0 w-full h-full pointer-events-none">
-                    <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&q=80&w=1600" alt="Finished Space" class="absolute inset-0 w-full h-full object-cover">
-                    <div class="absolute top-6 right-6 glass-heavy px-4 py-2 text-xs uppercase tracking-widest text-plum radius-strict pointer-events-none shadow-lg border-champagne/30">Cured Curation</div>
+                    <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&q=80&w=1600"
+                        alt="Finished Space" class="absolute inset-0 w-full h-full object-cover">
+                    <div
+                        class="absolute top-6 right-6 glass-heavy px-4 py-2 text-xs uppercase tracking-widest text-plum radius-strict pointer-events-none shadow-lg border-champagne/30">
+                        Cured Curation</div>
                 </div>
-                
+
                 <!-- Initial Helper Text (Fades on hover) -->
-                <div class="spotlight-helper absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 flex flex-col items-center pointer-events-none transition-opacity duration-300">
-                    <div class="w-12 h-12 rounded-full border-2 border-champagne/60 bg-plum/60 backdrop-blur-md flex items-center justify-center animate-pulse mb-3">
-                        <svg class="w-5 h-5 text-champagne" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path></svg>
+                <div
+                    class="spotlight-helper absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 flex flex-col items-center pointer-events-none transition-opacity duration-300">
+                    <div
+                        class="w-12 h-12 rounded-full border-2 border-champagne/60 bg-plum/60 backdrop-blur-md flex items-center justify-center animate-pulse mb-3">
+                        <svg class="w-5 h-5 text-champagne" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
+                                d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path>
+                        </svg>
                     </div>
-                    <span class="text-xs font-inter uppercase tracking-[0.2em] text-ivory/90 bg-plum/70 px-4 py-1.5 rounded-full border border-champagne/30">Hover to Reveal</span>
+                    <span
+                        class="text-xs font-inter uppercase tracking-[0.2em] text-ivory/90 bg-plum/70 px-4 py-1.5 rounded-full border border-champagne/30">Hover
+                        to Reveal</span>
                 </div>
             </div>
         </div>
@@ -333,16 +628,21 @@
     <!-- 5. Split-Screen Sticky Stacking Methodology -->
     <section class="bg-plum relative z-20 drafting-grid py-28">
         <div class="max-w-7xl mx-auto px-6 md:px-12 flex flex-col md:flex-row relative">
-            
+
             <!-- Left: Sticky Title Side -->
-            <div class="w-full md:w-2/5 md:sticky top-0 h-auto md:h-screen flex flex-col justify-center pt-12 pb-12 md:py-0 z-10 gs-fade-up">
-                <span class="text-xs font-inter uppercase tracking-[0.25em] text-champagne mb-4 block font-medium">The Methodology</span>
-                <h2 class="font-manrope text-5xl lg:text-7xl text-ivory font-light mb-6">Rigorous.<br><span class="text-champagne font-cormorant italic">Execution.</span></h2>
+            <div
+                class="w-full md:w-2/5 md:sticky top-0 h-auto md:h-screen flex flex-col justify-center pt-12 pb-12 md:py-0 z-10 gs-fade-up">
+                <span class="text-xs font-inter uppercase tracking-[0.25em] text-champagne mb-4 block font-medium">The
+                    Methodology</span>
+                <h2 class="font-manrope text-5xl lg:text-7xl text-ivory font-light mb-6">Rigorous.<br><span
+                        class="text-champagne font-cormorant italic">Execution.</span></h2>
                 <p class="font-inter text-ivory/60 text-sm max-w-sm font-light leading-relaxed">
-                    A phase-driven architecture from initial blueprint analysis to final on-site installation, ensuring zero-defect realization of your design intent.
+                    A phase-driven architecture from initial blueprint analysis to final on-site installation, ensuring
+                    zero-defect realization of your design intent.
                 </p>
                 <div class="mt-8">
-                    <a href="contact.html" class="inline-flex items-center gap-2 text-xs font-inter uppercase tracking-widest text-champagne border-b border-champagne/60 pb-1 hover:text-ivory transition-colors">
+                    <a href="contact.html"
+                        class="inline-flex items-center gap-2 text-xs font-inter uppercase tracking-widest text-champagne border-b border-champagne/60 pb-1 hover:text-ivory transition-colors">
                         <span>Review Project Specifications</span> &rarr;
                     </a>
                 </div>
@@ -350,71 +650,115 @@
 
             <!-- Right: Stacking Cards -->
             <div class="w-full md:w-3/5 flex flex-col pb-32 pt-12 md:pt-[20vh] relative z-20">
-                
+
                 <!-- Card 1 -->
                 <div class="sticky top-[15vh] w-full mb-12 gs-stack-card">
-                    <div class="glass-plum p-8 md:p-12 radius-strict shadow-2xl w-full border border-champagne/30 flex flex-col gap-6">
+                    <div
+                        class="glass-plum p-8 md:p-12 radius-strict shadow-2xl w-full border border-champagne/30 flex flex-col gap-6">
                         <div class="flex justify-between items-start">
                             <span class="font-manrope text-5xl text-champagne/40 font-light">01</span>
-                            <div class="w-12 h-12 radius-strict border border-champagne/30 bg-plum/60 flex items-center justify-center">
-                                <svg class="w-5 h-5 text-champagne" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"></path></svg>
+                            <div
+                                class="w-12 h-12 radius-strict border border-champagne/30 bg-plum/60 flex items-center justify-center">
+                                <svg class="w-5 h-5 text-champagne" fill="none" stroke="currentColor"
+                                    viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
+                                        d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"></path>
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
+                                        d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z">
+                                    </path>
+                                </svg>
                             </div>
                         </div>
                         <div>
                             <h4 class="font-manrope text-3xl text-ivory font-light mb-3">Consultation &amp; Vision</h4>
-                            <p class="font-inter text-sm text-ivory/70 font-light leading-relaxed">We begin by deeply analyzing architectural blueprints, understanding spatial intent, lux levels, reverberation metrics, and specific environmental requirements to formulate a comprehensive material strategy.</p>
+                            <p class="font-inter text-sm text-ivory/70 font-light leading-relaxed">We begin by deeply
+                                analyzing architectural blueprints, understanding spatial intent, lux levels,
+                                reverberation metrics, and specific environmental requirements to formulate a
+                                comprehensive material strategy.</p>
                         </div>
                     </div>
                 </div>
 
                 <!-- Card 2 -->
                 <div class="sticky top-[22vh] w-full mb-12 gs-stack-card">
-                    <div class="glass-plum p-8 md:p-12 radius-strict shadow-2xl w-full border border-champagne/30 flex flex-col gap-6">
+                    <div
+                        class="glass-plum p-8 md:p-12 radius-strict shadow-2xl w-full border border-champagne/30 flex flex-col gap-6">
                         <div class="flex justify-between items-start">
                             <span class="font-manrope text-5xl text-champagne/40 font-light">02</span>
-                            <div class="w-12 h-12 radius-strict border border-champagne/30 bg-plum/60 flex items-center justify-center">
-                                <svg class="w-5 h-5 text-champagne" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path></svg>
+                            <div
+                                class="w-12 h-12 radius-strict border border-champagne/30 bg-plum/60 flex items-center justify-center">
+                                <svg class="w-5 h-5 text-champagne" fill="none" stroke="currentColor"
+                                    viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
+                                        d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z">
+                                    </path>
+                                </svg>
                             </div>
                         </div>
                         <div>
                             <h4 class="font-manrope text-3xl text-ivory font-light mb-3">Material Specification</h4>
-                            <p class="font-inter text-sm text-ivory/70 font-light leading-relaxed">Drawing from our curated archive of Fenix, Valchromat, Alpi, and Senses Akustik, we compile precise material schedules. We account for critical details including millwork expansion tolerances, fire ratings, and sustainability codes.</p>
+                            <p class="font-inter text-sm text-ivory/70 font-light leading-relaxed">Drawing from our
+                                curated archive of Fenix, Valchromat, Alpi, and Senses Akustik, we compile precise
+                                material schedules. We account for critical details including millwork expansion
+                                tolerances, fire ratings, and sustainability codes.</p>
                         </div>
                     </div>
                 </div>
 
                 <!-- Card 3 -->
                 <div class="sticky top-[29vh] w-full mb-12 gs-stack-card">
-                    <div class="glass-plum p-8 md:p-12 radius-strict shadow-2xl w-full border border-champagne/30 flex flex-col gap-6">
+                    <div
+                        class="glass-plum p-8 md:p-12 radius-strict shadow-2xl w-full border border-champagne/30 flex flex-col gap-6">
                         <div class="flex justify-between items-start">
                             <span class="font-manrope text-5xl text-champagne/40 font-light">03</span>
-                            <div class="w-12 h-12 radius-strict border border-champagne/30 bg-plum/60 flex items-center justify-center">
-                                <svg class="w-5 h-5 text-champagne" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+                            <div
+                                class="w-12 h-12 radius-strict border border-champagne/30 bg-plum/60 flex items-center justify-center">
+                                <svg class="w-5 h-5 text-champagne" fill="none" stroke="currentColor"
+                                    viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
+                                        d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z">
+                                    </path>
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
+                                        d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"></path>
+                                </svg>
                             </div>
                         </div>
                         <div>
                             <h4 class="font-manrope text-3xl text-ivory font-light mb-3">Custom Fabrication</h4>
-                            <p class="font-inter text-sm text-ivory/70 font-light leading-relaxed">Materials are precision-milled, pressed, and acoustically treated to exact CAD/BIM specifications by our specialized fabrication partners. This off-site preparation guarantees unparalleled quality control.</p>
+                            <p class="font-inter text-sm text-ivory/70 font-light leading-relaxed">Materials are
+                                precision-milled, pressed, and acoustically treated to exact CAD/BIM specifications by
+                                our specialized fabrication partners. This off-site preparation guarantees unparalleled
+                                quality control.</p>
                         </div>
                     </div>
                 </div>
 
                 <!-- Card 4 -->
                 <div class="sticky top-[36vh] w-full gs-stack-card pb-12">
-                    <div class="glass-plum p-8 md:p-12 radius-strict shadow-2xl w-full border border-champagne/30 flex flex-col gap-6">
+                    <div
+                        class="glass-plum p-8 md:p-12 radius-strict shadow-2xl w-full border border-champagne/30 flex flex-col gap-6">
                         <div class="flex justify-between items-start">
                             <span class="font-manrope text-5xl text-champagne/40 font-light">04</span>
-                            <div class="w-12 h-12 radius-strict border border-champagne/30 bg-plum/60 flex items-center justify-center">
-                                <svg class="w-5 h-5 text-champagne" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M5 8h14M5 8a2 2 0 110-4h14a2 2 0 110 4M5 8v10a2 2 0 002 2h10a2 2 0 002-2V8m-9 4h4"></path></svg>
+                            <div
+                                class="w-12 h-12 radius-strict border border-champagne/30 bg-plum/60 flex items-center justify-center">
+                                <svg class="w-5 h-5 text-champagne" fill="none" stroke="currentColor"
+                                    viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
+                                        d="M5 8h14M5 8a2 2 0 110-4h14a2 2 0 110 4M5 8v10a2 2 0 002 2h10a2 2 0 002-2V8m-9 4h4">
+                                    </path>
+                                </svg>
                             </div>
                         </div>
                         <div>
-                            <h4 class="font-manrope text-3xl text-ivory font-light mb-3">Phased Delivery &amp; Site Support</h4>
-                            <p class="font-inter text-sm text-ivory/70 font-light leading-relaxed">We orchestrate the logistics of large-scale procurement, delivering finished panels and architectural components directly to site, aligned seamlessly with construction staging.</p>
+                            <h4 class="font-manrope text-3xl text-ivory font-light mb-3">Phased Delivery &amp; Site
+                                Support</h4>
+                            <p class="font-inter text-sm text-ivory/70 font-light leading-relaxed">We orchestrate the
+                                logistics of large-scale procurement, delivering finished panels and architectural
+                                components directly to site, aligned seamlessly with construction staging.</p>
                         </div>
                     </div>
                 </div>
-                
+
             </div>
         </div>
     </section>
@@ -423,44 +767,52 @@
     <!-- Footer (Matches Home Page Identically) -->
     <footer class="bg-plum pt-32 pb-12 px-6 md:px-12 text-ivory">
         <div class="max-w-7xl mx-auto">
-            <div class="flex flex-col md:flex-row justify-between items-start gap-16 md:gap-0 pb-20 border-b border-champagne/20">
+            <div
+                class="flex flex-col md:flex-row justify-between items-start gap-16 md:gap-0 pb-20 border-b border-champagne/20">
                 <div class="w-full md:w-1/2">
                     <div class="mb-8">
-                        <a href="index.html" class="inline-block transition-opacity duration-300 hover:opacity-80" aria-label="The Deco House">
-                            <img loading="lazy" decoding="async" src="assets/the_deco_house_logo_dark.png" alt="The Deco House | Surfaces, Materials, Solutions" class="h-11 md:h-14 w-auto object-contain">
+                        <a href="index.html" class="inline-block transition-opacity duration-300 hover:opacity-80"
+                            aria-label="The Deco House">
+                            <img loading="lazy" decoding="async" src="assets/the_deco_house_logo_dark.png"
+                                alt="The Deco House | Surfaces, Materials, Solutions"
+                                class="h-11 md:h-14 w-auto object-contain">
                         </a>
                     </div>
                     <p class="font-inter text-ivory/70 max-w-sm font-light leading-relaxed">
-                        A thoughtfully curated material experience, supported by product knowledge, dependable guidance and a cohesive design point of view.
+                        A thoughtfully curated material experience, supported by product knowledge, dependable guidance
+                        and a cohesive design point of view.
                     </p>
                 </div>
-                
+
                 <div class="w-full md:w-1/2 flex flex-col md:flex-row gap-12 md:gap-24 justify-end font-inter">
                     <div>
                         <h4 class="text-champagne text-xs uppercase tracking-widest mb-6 font-medium">Directory</h4>
                         <ul class="flex flex-col gap-4 text-ivory/80 font-light text-sm">
                             <li><a href="index.html" class="hover:text-champagne transition-colors">Home</a></li>
-                            <li><a href="products.html" class="hover:text-champagne transition-colors">Products</a></li>
                             <li><a href="about.html" class="hover:text-champagne transition-colors">About Us</a></li>
-                            <li><a href="materials.html" class="hover:text-champagne transition-colors">Materials</a></li>
-                            <li><a href="projects.html" class="hover:text-champagne transition-colors">Projects</a></li>
-                            <li><a href="solutions.html" class="hover:text-champagne transition-colors">Solutions</a></li>
-                            <li><a href="partners.html" class="hover:text-champagne transition-colors">Partners</a></li>
-                            <li><a href="contact.html" class="hover:text-champagne transition-colors">Contact Studio</a></li>
+                            <li><a href="products.html" class="hover:text-champagne transition-colors">Products</a></li>
+                            <li><a href="solutions.html" class="text-champagne font-medium">Solutions</a></li>
+                            <li><a href="premium-collections.html" class="hover:text-champagne transition-colors">Premium Collections</a></li>
+                            <li><a href="contact.html" class="hover:text-champagne transition-colors">Contact Studio</a>
+                            </li>
                         </ul>
                     </div>
                     <div>
                         <h4 class="text-champagne text-xs uppercase tracking-widest mb-6 font-medium">Connect</h4>
                         <ul class="flex flex-col gap-4 text-ivory/80 font-light text-sm">
-                            <li><a href="https://instagram.com" target="_blank" rel="noopener" class="hover:text-champagne transition-colors">Instagram</a></li>
-                            <li><a href="https://pinterest.com" target="_blank" rel="noopener" class="hover:text-champagne transition-colors">Pinterest</a></li>
-                            <li><a href="https://linkedin.com" target="_blank" rel="noopener" class="hover:text-champagne transition-colors">LinkedIn</a></li>
+                            <li><a href="https://instagram.com" target="_blank" rel="noopener"
+                                    class="hover:text-champagne transition-colors">Instagram</a></li>
+                            <li><a href="https://pinterest.com" target="_blank" rel="noopener"
+                                    class="hover:text-champagne transition-colors">Pinterest</a></li>
+                            <li><a href="https://linkedin.com" target="_blank" rel="noopener"
+                                    class="hover:text-champagne transition-colors">LinkedIn</a></li>
                         </ul>
                     </div>
                 </div>
             </div>
-            
-            <div class="flex flex-col md:flex-row justify-between items-center mt-8 font-inter text-xs text-taupe/80 uppercase tracking-widest">
+
+            <div
+                class="flex flex-col md:flex-row justify-between items-center mt-8 font-inter text-xs text-taupe/80 uppercase tracking-widest">
                 <p>&copy; 2026 The Deco House. All Rights Reserved.</p>
                 <p class="mt-4 md:mt-0">Revised Edition</p>
             </div>
@@ -471,10 +823,10 @@
     <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
     <script src="https://cdn.jsdelivr.net/gh/studio-freight/lenis@1.0.27/bundled/lenis.min.js"></script>
-    
+
     <script>
         document.addEventListener('DOMContentLoaded', () => {
-            
+
             // --- 1. Mobile Menu Toggle ---
             const mobileBtn = document.getElementById('mobile-menu-btn');
             const mobileMenu = document.getElementById('mobile-menu');
@@ -534,7 +886,7 @@
 
             // --- 3. Global Entrance Animations ---
             gsap.utils.toArray('.gs-fade-up').forEach(element => {
-                gsap.fromTo(element, 
+                gsap.fromTo(element,
                     { y: 35, opacity: 0 },
                     {
                         y: 0, opacity: 1, duration: 1.1, ease: 'power3.out',
@@ -564,29 +916,29 @@
 
             // --- 4. Interactive Solutions Matrix (Tabs) ---
             const tabData = {
+                'facades': {
+                    img: 'https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&q=80&w=1200',
+                    subtitle: 'Fef x • Ventura • Lunawood • Natwood • Metaskin',
+                    title: 'Façade Solutions',
+                    desc: 'Weather-resistant, UV-stable exterior architectural systems. We engineer substructures, thermal wood battens, and metal-wrapped cladding for uncompromising building envelopes.'
+                },
                 'acoustic': {
                     img: 'https://images.unsplash.com/photo-1615529182904-14819c35db37?auto=format&fit=crop&q=80&w=1200',
                     subtitle: 'Senses Akustik',
                     title: 'Sound Calibration',
-                    desc: 'Integrating high-performance sound absorption seamlessly into architectural timber. We engineer NRC-rated panels that preserve the monolithic aesthetic of open-plan spaces.'
+                    desc: 'Integrating high-performance sound absorption seamlessly into architectural timber. We engineer NRC-rated Senses panels that preserve the monolithic aesthetic of open-plan spaces.'
+                },
+                'wallpaper': {
+                    img: 'https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&q=80&w=1200',
+                    subtitle: 'Arte Wallcoverings',
+                    title: 'Architectural Wallpaper',
+                    desc: 'Tactile luxury wallcoverings by Arte combining textile craftsmanship, sculpted 3D relief, and acoustic backing for elevated residential and hospitality interiors.'
                 },
                 'millwork': {
                     img: 'https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&q=80&w=1200',
                     subtitle: 'Mikasa & Alpi',
                     title: 'Bespoke Millwork',
                     desc: 'Precision-milled cabinetry and panelling using flawless reconstituted veneers. We supply processed components ready for seamless site integration, ensuring zero natural defects.'
-                },
-                'procurement': {
-                    img: 'https://images.unsplash.com/photo-1546484396-fb3fc6f95f98?auto=format&fit=crop&q=80&w=1200',
-                    subtitle: 'Global Supply',
-                    title: 'Volume Procurement',
-                    desc: 'Value-engineering without aesthetic compromise for large-scale developments. We manage bulk lot-matching, timeline logistics, and direct mill-to-site delivery.'
-                },
-                'facades': {
-                    img: 'https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&q=80&w=1200',
-                    subtitle: 'Exterior Grade',
-                    title: 'Turnkey Facades',
-                    desc: 'Weather-resistant, UV-stable architectural panels. We provide full substructure engineering and cutting schedules to envelop exteriors in uncompromising tactile surfaces.'
                 }
             };
 
@@ -611,13 +963,13 @@
                     // GSAP Crossfade
                     const tl = gsap.timeline();
                     tl.to([mImage, mContentWrap], { opacity: 0, duration: 0.25, ease: 'power2.inOut' })
-                      .call(() => {
-                          mImage.src = data.img;
-                          mSubtitle.textContent = data.subtitle;
-                          mTitle.textContent = data.title;
-                          mDesc.textContent = data.desc;
-                      })
-                      .to([mImage, mContentWrap], { opacity: 1, duration: 0.35, ease: 'power2.out' });
+                        .call(() => {
+                            mImage.src = data.img;
+                            mSubtitle.textContent = data.subtitle;
+                            mTitle.textContent = data.title;
+                            mDesc.textContent = data.desc;
+                        })
+                        .to([mImage, mContentWrap], { opacity: 1, duration: 0.35, ease: 'power2.out' });
                 });
             });
 
@@ -702,9 +1054,9 @@
             });
 
         });
-    
+
         // --- Mobile Navigation Handler ---
-        (function() {
+        (function () {
             const mobileBtn = document.getElementById('mobile-menu-btn');
             const mobileMenu = document.getElementById('mobile-menu');
             const hamburgerIcon = document.getElementById('hamburger-icon');
@@ -748,4 +1100,5 @@
 
     </script>
 </body>
+
 </html>

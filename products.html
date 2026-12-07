@@ -1,225 +1,273 @@
 <!DOCTYPE html>
 <html lang="en" class="scroll-smooth">
+
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Products | The Deco House</title>
-    <meta name="description" content="Discover The Deco House complete portfolio of 35 global architectural product brands across six technical categories.">
-    <link rel="icon" type="image/png" href="the_deco_house_logo_transparent.png">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Products | The Deco House</title>
+  <meta name="description"
+    content="Discover The Deco House complete portfolio of 35 global architectural product brands across six technical categories.">
+  <link rel="icon" type="image/png" href="the_deco_house_logo_transparent.png">
 
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,400&family=Inter:wght@300;400;500;600&family=Manrope:wght@200;300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,400&family=Inter:wght@300;400;500;600&family=Manrope:wght@200;300;400;500;600;700&display=swap"
+    rel="stylesheet">
 
-    <script src="https://cdn.tailwindcss.com"></script>
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    colors: {
-                        plum: '#241923',
-                        'deep-plum': '#241923',
-                        espresso: '#34252F',
-                        champagne: '#B4A17A',
-                        brass: '#B4A17A',
-                        taupe: '#A79A8B',
-                        stone: '#D0C5B7',
-                        ivory: '#F4F0E9',
-                        charcoal: '#37332F',
-                    },
-                    fontFamily: {
-                        manrope: ['Manrope', 'sans-serif'],
-                        inter: ['Inter', 'sans-serif'],
-                        cormorant: ['Cormorant Garamond', 'serif'],
-                        display: ['Manrope', 'sans-serif'],
-                        serif: ['Cormorant Garamond', 'serif'],
-                        sans: ['Inter', 'sans-serif'],
-                    },
-                    borderRadius: {
-                        deco: '15px',
-                    }
-                }
-            }
-        };
-    </script>
-
-    <link rel="stylesheet" href="css/style.css">
-
-    <style>
-        :root {
-            --ivory: #F4F0E9;
-            --stone: #D0C5B7;
-            --charcoal: #37332F;
-            --plum: #241923;
-            --brass: #B4A17A;
-            --champagne: #B4A17A;
-            --radius-strict: 15px;
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            plum: '#241923',
+            'deep-plum': '#241923',
+            espresso: '#34252F',
+            champagne: '#B4A17A',
+            brass: '#B4A17A',
+            taupe: '#A79A8B',
+            stone: '#D0C5B7',
+            ivory: '#F4F0E9',
+            charcoal: '#37332F',
+          },
+          fontFamily: {
+            manrope: ['Manrope', 'sans-serif'],
+            inter: ['Inter', 'sans-serif'],
+            cormorant: ['Cormorant Garamond', 'serif'],
+            display: ['Manrope', 'sans-serif'],
+            serif: ['Cormorant Garamond', 'serif'],
+            sans: ['Inter', 'sans-serif'],
+          },
+          borderRadius: {
+            deco: '15px',
+          }
         }
+      }
+    };
+  </script>
 
-        *, *::before, *::after { box-sizing: border-box; }
+  <link rel="stylesheet" href="css/style.css">
 
-        html.lenis, html.lenis body { height: auto; }
-        .lenis.lenis-smooth { scroll-behavior: auto !important; }
-        .lenis.lenis-smooth [data-lenis-prevent] { overscroll-behavior: contain; }
-        .lenis.lenis-stopped { overflow: hidden; }
+  <style>
+    :root {
+      --ivory: #F4F0E9;
+      --stone: #D0C5B7;
+      --charcoal: #37332F;
+      --plum: #241923;
+      --brass: #B4A17A;
+      --champagne: #B4A17A;
+      --radius-strict: 15px;
+    }
 
-        body {
-            margin: 0;
-            background-color: var(--ivory);
-            color: var(--charcoal);
-            font-family: 'Inter', sans-serif;
-            overflow-x: hidden;
-            -webkit-font-smoothing: antialiased;
-        }
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+    }
 
-        .deco-radius { border-radius: 15px !important; }
+    html.lenis,
+    html.lenis body {
+      height: auto;
+    }
 
-        .scroll-progress-bar {
-            position: fixed;
-            top: 0; left: 0;
-            width: 100%; height: 3px;
-            background: linear-gradient(90deg, var(--champagne) 0%, #DFC6A0 50%, var(--champagne) 100%);
-            transform: scaleX(0);
-            transform-origin: left center;
-            z-index: 1100;
-            pointer-events: none;
-        }
+    .lenis.lenis-smooth {
+      scroll-behavior: auto !important;
+    }
 
-        .filter-dock-inner {
-            background: rgba(244, 240, 233, 0.55);
-            backdrop-filter: blur(12px);
-            -webkit-backdrop-filter: blur(12px);
-            border: 1px solid rgba(36, 25, 35, 0.06);
-            border-radius: 15px;
-            transition: background-color 0.35s ease, box-shadow 0.35s ease, border-color 0.35s ease;
-        }
+    .lenis.lenis-smooth [data-lenis-prevent] {
+      overscroll-behavior: contain;
+    }
 
-        .filter-dock.is-stuck .filter-dock-inner {
-            background: rgba(244, 240, 233, 0.92);
-            backdrop-filter: blur(22px);
-            -webkit-backdrop-filter: blur(22px);
-            border-color: rgba(36, 25, 35, 0.12);
-            box-shadow: 0 16px 38px -14px rgba(36, 25, 35, 0.16);
-        }
+    .lenis.lenis-stopped {
+      overflow: hidden;
+    }
 
-        .glass-pill {
-            background: rgba(255, 255, 255, 0.78);
-            color: var(--charcoal);
-            border: 1px solid rgba(36, 25, 35, 0.12);
-            border-radius: 15px;
-            cursor: pointer;
-            transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease, transform 0.25s ease, box-shadow 0.3s ease;
-        }
-        .glass-pill:hover {
-            border-color: var(--champagne);
-            color: var(--plum);
-            transform: translateY(-1px);
-        }
-        .glass-pill.active {
-            background: var(--plum);
-            color: var(--ivory);
-            border-color: var(--plum);
-            box-shadow: 0 8px 20px -6px rgba(36, 25, 35, 0.32);
-        }
+    body {
+      margin: 0;
+      background-color: var(--ivory);
+      color: var(--charcoal);
+      font-family: 'Inter', sans-serif;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
 
-        .product-card {
-            background: #FFFFFF;
-            border: 1px solid rgba(36, 25, 35, 0.08);
-            border-radius: 15px;
-            overflow: hidden;
-            transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1),
-                        box-shadow 0.45s cubic-bezier(0.22, 1, 0.36, 1),
-                        border-color 0.35s ease;
-        }
-        .product-card:hover {
-            transform: translateY(-5px);
-            box-shadow: 0 22px 44px -16px rgba(36, 25, 35, 0.15);
-            border-color: rgba(180, 161, 122, 0.7);
-        }
+    .deco-radius {
+      border-radius: 15px !important;
+    }
 
-        .card-img-hover-wrap {
-            width: 100%; height: 100%;
-            transition: transform 0.75s cubic-bezier(0.22, 1, 0.36, 1);
-            will-change: transform;
-        }
-        .product-card:hover .card-img-hover-wrap { transform: scale(1.06); }
+    .scroll-progress-bar {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 3px;
+      background: linear-gradient(90deg, var(--champagne) 0%, #DFC6A0 50%, var(--champagne) 100%);
+      transform: scaleX(0);
+      transform-origin: left center;
+      z-index: 1100;
+      pointer-events: none;
+    }
 
-        .card-parallax-img {
-            width: 100%; height: 100%;
-            object-fit: cover;
-            display: block;
-            will-change: transform;
-        }
+    .filter-dock-inner {
+      background: rgba(244, 240, 233, 0.55);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border: 1px solid rgba(36, 25, 35, 0.06);
+      border-radius: 15px;
+      transition: background-color 0.35s ease, box-shadow 0.35s ease, border-color 0.35s ease;
+    }
 
-        .spec-tag {
-            display: inline-flex;
-            align-items: center;
-            font-size: 11px;
-            letter-spacing: 0.04em;
-            padding: 4px 11px;
-            border-radius: 15px;
-            background: var(--ivory);
-            color: var(--charcoal);
-            border: 1px solid rgba(36, 25, 35, 0.09);
-            white-space: nowrap;
-        }
+    .filter-dock.is-stuck .filter-dock-inner {
+      background: rgba(244, 240, 233, 0.92);
+      backdrop-filter: blur(22px);
+      -webkit-backdrop-filter: blur(22px);
+      border-color: rgba(36, 25, 35, 0.12);
+      box-shadow: 0 16px 38px -14px rgba(36, 25, 35, 0.16);
+    }
 
-        .modal-backdrop {
-            background: rgba(36, 25, 35, 0.52);
-            backdrop-filter: blur(10px);
-            -webkit-backdrop-filter: blur(10px);
-        }
-        .modal-glass {
-            background: rgba(244, 240, 233, 0.94);
-            backdrop-filter: blur(26px);
-            -webkit-backdrop-filter: blur(26px);
-            border: 1px solid rgba(180, 161, 122, 0.38);
-            border-radius: 15px;
-            box-shadow: 0 32px 72px -18px rgba(36, 25, 35, 0.42);
-        }
+    .glass-pill {
+      background: rgba(255, 255, 255, 0.78);
+      color: var(--charcoal);
+      border: 1px solid rgba(36, 25, 35, 0.12);
+      border-radius: 15px;
+      cursor: pointer;
+      transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease, transform 0.25s ease, box-shadow 0.3s ease;
+    }
 
-        .deco-input {
-            width: 100%;
-            background: rgba(255, 255, 255, 0.85);
-            border: 1px solid rgba(36, 25, 35, 0.14);
-            border-radius: 15px;
-            padding: 0.75rem 1rem;
-            font-size: 0.875rem;
-            color: var(--charcoal);
-            transition: border-color 0.25s ease, box-shadow 0.25s ease, background-color 0.25s ease;
-        }
-        .deco-input:focus {
-            outline: none;
-            border-color: var(--champagne);
-            background: #FFFFFF;
-            box-shadow: 0 0 0 3px rgba(180, 161, 122, 0.2);
-        }
+    .glass-pill:hover {
+      border-color: var(--champagne);
+      color: var(--plum);
+      transform: translateY(-1px);
+    }
 
-        .category-section.hidden-section { display: none; }
+    .glass-pill.active {
+      background: var(--plum);
+      color: var(--ivory);
+      border-color: var(--plum);
+      box-shadow: 0 8px 20px -6px rgba(36, 25, 35, 0.32);
+    }
 
-        ::-webkit-scrollbar { width: 8px; }
-        ::-webkit-scrollbar-track { background: var(--ivory); }
-        ::-webkit-scrollbar-thumb { background: var(--champagne); border-radius: 15px; }
-        ::selection { background: var(--champagne); color: var(--ivory); }
-    </style>
+    .product-card {
+      background: #FFFFFF;
+      border: 1px solid rgba(36, 25, 35, 0.08);
+      border-radius: 15px;
+      overflow: hidden;
+      transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1),
+        box-shadow 0.45s cubic-bezier(0.22, 1, 0.36, 1),
+        border-color 0.35s ease;
+    }
+
+    .product-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 22px 44px -16px rgba(36, 25, 35, 0.15);
+      border-color: rgba(180, 161, 122, 0.7);
+    }
+
+    .card-img-hover-wrap {
+      width: 100%;
+      height: 100%;
+      transition: transform 0.75s cubic-bezier(0.22, 1, 0.36, 1);
+      will-change: transform;
+    }
+
+    .product-card:hover .card-img-hover-wrap {
+      transform: scale(1.06);
+    }
+
+    .card-parallax-img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      will-change: transform;
+    }
+
+    .spec-tag {
+      display: inline-flex;
+      align-items: center;
+      font-size: 11px;
+      letter-spacing: 0.04em;
+      padding: 4px 11px;
+      border-radius: 15px;
+      background: var(--ivory);
+      color: var(--charcoal);
+      border: 1px solid rgba(36, 25, 35, 0.09);
+      white-space: nowrap;
+    }
+
+    .modal-backdrop {
+      background: rgba(36, 25, 35, 0.52);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+    }
+
+    .modal-glass {
+      background: rgba(244, 240, 233, 0.94);
+      backdrop-filter: blur(26px);
+      -webkit-backdrop-filter: blur(26px);
+      border: 1px solid rgba(180, 161, 122, 0.38);
+      border-radius: 15px;
+      box-shadow: 0 32px 72px -18px rgba(36, 25, 35, 0.42);
+    }
+
+    .deco-input {
+      width: 100%;
+      background: rgba(255, 255, 255, 0.85);
+      border: 1px solid rgba(36, 25, 35, 0.14);
+      border-radius: 15px;
+      padding: 0.75rem 1rem;
+      font-size: 0.875rem;
+      color: var(--charcoal);
+      transition: border-color 0.25s ease, box-shadow 0.25s ease, background-color 0.25s ease;
+    }
+
+    .deco-input:focus {
+      outline: none;
+      border-color: var(--champagne);
+      background: #FFFFFF;
+      box-shadow: 0 0 0 3px rgba(180, 161, 122, 0.2);
+    }
+
+    .category-section.hidden-section {
+      display: none;
+    }
+
+    ::-webkit-scrollbar {
+      width: 8px;
+    }
+
+    ::-webkit-scrollbar-track {
+      background: var(--ivory);
+    }
+
+    ::-webkit-scrollbar-thumb {
+      background: var(--champagne);
+      border-radius: 15px;
+    }
+
+    ::selection {
+      background: var(--champagne);
+      color: var(--ivory);
+    }
+  </style>
 </head>
+
 <body class="font-inter antialiased selection:bg-champagne selection:text-plum bg-ivory text-charcoal">
 
-    <div id="scrollProgress" class="scroll-progress-bar" aria-hidden="true"></div>
+  <div id="scrollProgress" class="scroll-progress-bar" aria-hidden="true"></div>
 
     <!-- Header / Navigation -->
     <header class="fixed top-0 left-0 w-full z-50 glass-nav px-6 md:px-12 py-4 md:py-5 flex justify-between items-center transition-all duration-300" style="z-index: 1000 !important;">
-        <a href="index.html" class="flex items-center transition-opacity duration-300 hover:opacity-80" aria-label="The Deco House">
+        <a href="index.html" class="flex items-center transition-opacity duration-300 hover:opacity-80 shrink-0" aria-label="The Deco House">
             <img src="the_deco_house_logo_transparent.png" alt="The Deco House | Surfaces, Materials, Solutions" class="h-10 md:h-12 w-auto object-contain">
         </a>
-        <nav class="hidden md:flex gap-6 lg:gap-8 font-inter text-xs text-plum uppercase tracking-[0.12em] lg:tracking-[0.15em] font-medium items-center">
+        <nav class="hidden md:flex gap-6 lg:gap-8 font-inter text-xs text-plum uppercase tracking-[0.12em] lg:tracking-[0.15em] font-medium items-center whitespace-nowrap">
             <a href="index.html" class="hover:text-champagne transition-colors duration-300">Home</a>
-            <a href="products.html" class="text-champagne border-b border-champagne pb-0.5 font-semibold">Products</a>
             <a href="about.html" class="hover:text-champagne transition-colors duration-300">About</a>
-            <a href="materials.html" class="hover:text-champagne transition-colors duration-300">Materials</a>
-            <a href="projects.html" class="hover:text-champagne transition-colors duration-300">Projects</a>
+            <a href="products.html" class="text-champagne border-b border-champagne pb-0.5 font-semibold">Products</a>
             <a href="solutions.html" class="hover:text-champagne transition-colors duration-300">Solutions</a>
-            <a href="partners.html" class="hover:text-champagne transition-colors duration-300">Partners</a>
+            <a href="premium-collections.html" class="hover:text-champagne transition-colors duration-300">Premium Collections</a>
             <a href="contact.html" class="hover:text-champagne transition-colors duration-300">Contact</a>
         </nav>
         <button id="mobile-menu-btn" class="md:hidden text-plum p-1 focus:outline-none" aria-label="Toggle navigation menu">
@@ -231,46 +279,51 @@
     <!-- Mobile Navigation Drawer -->
     <div id="mobile-menu" class="fixed inset-0 top-[72px] bg-ivory/95 backdrop-blur-lg z-40 flex flex-col px-8 py-8 gap-4 md:hidden transition-all duration-300 opacity-0 pointer-events-none transform -translate-y-4 overflow-y-auto">
         <a href="index.html" class="mobile-nav-link text-plum font-light hover:text-champagne text-lg uppercase tracking-widest">Home</a>
-        <a href="products.html" class="mobile-nav-link text-champagne font-medium text-lg uppercase tracking-widest">Products</a>
         <a href="about.html" class="mobile-nav-link text-plum font-light hover:text-champagne text-lg uppercase tracking-widest">About</a>
-        <a href="materials.html" class="mobile-nav-link text-plum font-light hover:text-champagne text-lg uppercase tracking-widest">Materials</a>
-        <a href="projects.html" class="mobile-nav-link text-plum font-light hover:text-champagne text-lg uppercase tracking-widest">Projects</a>
+        <a href="products.html" class="mobile-nav-link text-champagne font-medium text-lg uppercase tracking-widest">Products</a>
         <a href="solutions.html" class="mobile-nav-link text-plum font-light hover:text-champagne text-lg uppercase tracking-widest">Solutions</a>
-        <a href="partners.html" class="mobile-nav-link text-plum font-light hover:text-champagne text-lg uppercase tracking-widest">Partners</a>
+        <a href="premium-collections.html" class="mobile-nav-link text-plum font-light hover:text-champagne text-lg uppercase tracking-widest">Premium Collections</a>
         <a href="contact.html" class="mobile-nav-link text-plum font-light hover:text-champagne text-lg uppercase tracking-widest">Contact</a>
     </div>
+  </section>
 
-    <!-- Centered Editorial Hero -->
-    <section id="heroSection" class="pt-36 md:pt-44 pb-10 px-5 md:px-8 overflow-hidden">
-        <div class="hero-parallax-content max-w-4xl mx-auto text-center will-change-transform">
-            <p class="hero-anim text-[11px] sm:text-xs uppercase tracking-[0.3em] text-champagne font-semibold mb-4">
-                Curated Architectural Material Library
-            </p>
-            <h1 class="hero-anim font-manrope text-5xl sm:text-6xl md:text-7xl font-light tracking-[0.12em] text-plum uppercase leading-[1.05] mb-5">
-                Products
-            </h1>
-            <p class="hero-anim text-sm md:text-base text-charcoal/70 max-w-2xl mx-auto leading-relaxed font-light">
-                Discover our complete portfolio of 35 global architectural product brands—organized across six technical categories for seamless residential, hospitality, and commercial specification.
-            </p>
-        </div>
-    </section>
-
-    <!-- Sticky Category Filter -->
-    <div id="filterDock" class="filter-dock sticky top-[72px] md:top-[80px] z-40 px-4 md:px-8 mb-14">
-        <div class="filter-dock-inner max-w-5xl mx-auto px-3 py-3">
-            <div class="hero-anim flex flex-wrap items-center justify-center gap-2" id="filterBar" role="tablist" aria-label="Filter product categories">
-                <button type="button" class="filter-btn glass-pill active px-4 py-2 text-[11px] sm:text-xs uppercase tracking-[0.12em] font-medium" data-filter="all">All <span class="opacity-70 ml-0.5">(35)</span></button>
-                <button type="button" class="filter-btn glass-pill px-4 py-2 text-[11px] sm:text-xs uppercase tracking-[0.12em] font-medium" data-filter="plywood">Plywood</button>
-                <button type="button" class="filter-btn glass-pill px-4 py-2 text-[11px] sm:text-xs uppercase tracking-[0.12em] font-medium" data-filter="laminates">Laminates</button>
-                <button type="button" class="filter-btn glass-pill px-4 py-2 text-[11px] sm:text-xs uppercase tracking-[0.12em] font-medium" data-filter="veneers">Veneers</button>
-                <button type="button" class="filter-btn glass-pill px-4 py-2 text-[11px] sm:text-xs uppercase tracking-[0.12em] font-medium" data-filter="panels">Boards &amp; Panels</button>
-                <button type="button" class="filter-btn glass-pill px-4 py-2 text-[11px] sm:text-xs uppercase tracking-[0.12em] font-medium" data-filter="flooring">Flooring &amp; WPC</button>
-                <button type="button" class="filter-btn glass-pill px-4 py-2 text-[11px] sm:text-xs uppercase tracking-[0.12em] font-medium" data-filter="specialty">Specialty &amp; Acoustic</button>
-            </div>
-        </div>
+  <!-- Sticky Category Filter -->
+  <div id="filterDock" class="filter-dock sticky top-[72px] md:top-[80px] z-40 px-4 md:px-8 mb-14">
+    <div class="filter-dock-inner max-w-6xl mx-auto px-3 py-3">
+      <div class="hero-anim flex flex-wrap items-center justify-center gap-2" id="filterBar" role="tablist"
+        aria-label="Filter product categories">
+        <button type="button"
+          class="filter-btn glass-pill active px-4 py-2 text-[11px] sm:text-xs uppercase tracking-[0.12em] font-medium"
+          data-filter="all">All</button>
+        <button type="button"
+          class="filter-btn glass-pill px-4 py-2 text-[11px] sm:text-xs uppercase tracking-[0.12em] font-medium"
+          data-filter="laminates">Laminates</button>
+        <button type="button"
+          class="filter-btn glass-pill px-4 py-2 text-[11px] sm:text-xs uppercase tracking-[0.12em] font-medium"
+          data-filter="veneers">Veneer</button>
+        <button type="button"
+          class="filter-btn glass-pill px-4 py-2 text-[11px] sm:text-xs uppercase tracking-[0.12em] font-medium"
+          data-filter="plywood">Plywood</button>
+        <button type="button"
+          class="filter-btn glass-pill px-4 py-2 text-[11px] sm:text-xs uppercase tracking-[0.12em] font-medium"
+          data-filter="flooring">Flooring</button>
+        <button type="button"
+          class="filter-btn glass-pill px-4 py-2 text-[11px] sm:text-xs uppercase tracking-[0.12em] font-medium"
+          data-filter="composite-panel">Composite Panel</button>
+        <button type="button"
+          class="filter-btn glass-pill px-4 py-2 text-[11px] sm:text-xs uppercase tracking-[0.12em] font-medium"
+          data-filter="nfc">NFC</button>
+        <button type="button"
+          class="filter-btn glass-pill px-4 py-2 text-[11px] sm:text-xs uppercase tracking-[0.12em] font-medium"
+          data-filter="louvers">Louvers</button>
+        <button type="button"
+          class="filter-btn glass-pill px-4 py-2 text-[11px] sm:text-xs uppercase tracking-[0.12em] font-medium"
+          data-filter="specialty">Boards &amp; Specialty</button>
+      </div>
     </div>
+  </div>
 
-    <main id="catalogContainer" class="max-w-6xl mx-auto px-5 md:px-8 pb-28 space-y-24"></main>
+  <main id="catalogContainer" class="max-w-6xl mx-auto px-5 md:px-8 pb-28 space-y-24"></main>
 
     <!-- Footer (Matches Home Page Identically) -->
     <footer id="siteFooter" class="bg-plum pt-32 pb-12 px-6 md:px-12 text-ivory">
@@ -291,12 +344,10 @@
                         <h4 class="text-champagne text-xs uppercase tracking-widest mb-6 font-medium">Directory</h4>
                         <ul class="flex flex-col gap-4 text-ivory/80 font-light text-sm">
                             <li><a href="index.html" class="hover:text-champagne transition-colors">Home</a></li>
-                            <li><a href="products.html" class="hover:text-champagne transition-colors">Products</a></li>
                             <li><a href="about.html" class="hover:text-champagne transition-colors">About Us</a></li>
-                            <li><a href="materials.html" class="hover:text-champagne transition-colors">Materials</a></li>
-                            <li><a href="projects.html" class="hover:text-champagne transition-colors">Projects</a></li>
+                            <li><a href="products.html" class="text-champagne font-medium">Products</a></li>
                             <li><a href="solutions.html" class="hover:text-champagne transition-colors">Solutions</a></li>
-                            <li><a href="partners.html" class="hover:text-champagne transition-colors">Partners</a></li>
+                            <li><a href="premium-collections.html" class="hover:text-champagne transition-colors">Premium Collections</a></li>
                             <li><a href="contact.html" class="hover:text-champagne transition-colors">Contact Studio</a></li>
                         </ul>
                     </div>
@@ -315,133 +366,240 @@
                 <p class="mt-4 md:mt-0">Revised Edition</p>
             </div>
         </div>
-    </footer>
-
-    <!-- Inquiry Modal -->
-    <div id="inquiryModal" class="modal-backdrop fixed inset-0 z-[1100] hidden items-center justify-center p-4 sm:p-6" role="dialog" aria-modal="true" aria-labelledby="modalHeading">
-        <div id="modalPanel" class="modal-glass w-full max-w-lg p-6 sm:p-8 relative text-charcoal">
-            <button type="button" id="closeModalBtn" class="absolute top-5 right-5 w-9 h-9 flex items-center justify-center deco-radius bg-stone/80 text-plum hover:bg-plum hover:text-ivory transition-colors" aria-label="Close inquiry modal">
-                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" /></svg>
-            </button>
-            <div class="mb-6 pr-10">
-                <span class="text-[10px] uppercase tracking-[0.28em] text-champagne font-semibold block mb-1.5">Material Specification Desk</span>
-                <h3 id="modalHeading" class="font-manrope text-2xl font-medium text-plum tracking-tight">Request Samples &amp; Info</h3>
-                <p class="text-xs text-charcoal/65 mt-1.5 leading-relaxed">Connect with our architectural material consultants for technical datasheets, finish samples, or trade pricing.</p>
-            </div>
-            <form id="inquiryForm" class="space-y-4">
-                <div>
-                    <label for="inquiryProduct" class="block text-[11px] uppercase tracking-[0.14em] font-semibold text-plum/80 mb-1.5">Selected Surface / Brand</label>
-                    <input id="inquiryProduct" name="product" type="text" readonly class="deco-input font-medium text-plum bg-stone/70" />
-                </div>
-                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
-                    <div>
-                        <label for="inquiryName" class="block text-[11px] uppercase tracking-[0.14em] font-semibold text-plum/80 mb-1.5">Full Name</label>
-                        <input id="inquiryName" name="name" type="text" required placeholder="Ar. Meera Shah" class="deco-input" />
-                    </div>
-                    <div>
-                        <label for="inquiryEmail" class="block text-[11px] uppercase tracking-[0.14em] font-semibold text-plum/80 mb-1.5">Work Email</label>
-                        <input id="inquiryEmail" name="email" type="email" required placeholder="studio@architects.com" class="deco-input" />
-                    </div>
-                </div>
-                <div>
-                    <label for="inquiryNotes" class="block text-[11px] uppercase tracking-[0.14em] font-semibold text-plum/80 mb-1.5">Project Scope / Sample Notes</label>
-                    <textarea id="inquiryNotes" name="notes" rows="3" placeholder="Share required thicknesses, finishes, or project timeline..." class="deco-input resize-none"></textarea>
-                </div>
-                <div id="inquiryFeedback" class="hidden p-3.5 deco-radius bg-plum/10 border border-champagne/50 text-xs text-plum leading-relaxed"></div>
-                <button type="submit" class="w-full py-3.5 bg-plum text-ivory text-xs uppercase tracking-[0.16em] font-semibold deco-radius hover:bg-champagne hover:text-plum transition-colors duration-300">Submit Specification Request &rarr;</button>
-            </form>
+        <div class="w-full md:w-1/2 flex flex-col md:flex-row gap-12 md:gap-24 justify-end font-inter">
+          <div class="footer-reveal">
+            <h4 class="text-champagne text-xs uppercase tracking-widest mb-6 font-medium">Directory</h4>
+            <ul class="flex flex-col gap-4 text-ivory/80 font-light text-sm">
+              <li><a href="index.html" class="hover:text-champagne transition-colors">Home</a></li>
+              <li><a href="about.html" class="hover:text-champagne transition-colors">About Us</a></li>
+              <li><a href="products.html" class="text-champagne font-medium">Products</a></li>
+              <li><a href="solutions.html" class="hover:text-champagne transition-colors">Solutions</a></li>
+              <li><a href="premium-collections.html" class="hover:text-champagne transition-colors">Premium
+                  Collections</a></li>
+              <li><a href="materials.html" class="hover:text-champagne transition-colors">Materials</a></li>
+              <li><a href="projects.html" class="hover:text-champagne transition-colors">Projects</a></li>
+              <li><a href="partners.html" class="hover:text-champagne transition-colors">Partners</a></li>
+              <li><a href="contact.html" class="hover:text-champagne transition-colors">Contact Studio</a></li>
+            </ul>
+          </div>
+          <div class="footer-reveal">
+            <h4 class="text-champagne text-xs uppercase tracking-widest mb-6 font-medium">Connect</h4>
+            <ul class="flex flex-col gap-4 text-ivory/80 font-light text-sm">
+              <li><a href="https://instagram.com" target="_blank" rel="noopener"
+                  class="hover:text-champagne transition-colors">Instagram</a></li>
+              <li><a href="https://pinterest.com" target="_blank" rel="noopener"
+                  class="hover:text-champagne transition-colors">Pinterest</a></li>
+              <li><a href="https://linkedin.com" target="_blank" rel="noopener"
+                  class="hover:text-champagne transition-colors">LinkedIn</a></li>
+            </ul>
+          </div>
         </div>
+      </div>
+      <div
+        class="footer-reveal flex flex-col md:flex-row justify-between items-center mt-8 font-inter text-xs text-taupe/80 uppercase tracking-widest">
+        <p>&copy; 2026 The Deco House. All Rights Reserved.</p>
+        <p class="mt-4 md:mt-0">Revised Edition</p>
+      </div>
     </div>
+  </footer>
+
+  <!-- Inquiry Modal -->
+  <div id="inquiryModal" class="modal-backdrop fixed inset-0 z-[1100] hidden items-center justify-center p-4 sm:p-6"
+    role="dialog" aria-modal="true" aria-labelledby="modalHeading">
+    <div id="modalPanel" class="modal-glass w-full max-w-lg p-6 sm:p-8 relative text-charcoal">
+      <button type="button" id="closeModalBtn"
+        class="absolute top-5 right-5 w-9 h-9 flex items-center justify-center deco-radius bg-stone/80 text-plum hover:bg-plum hover:text-ivory transition-colors"
+        aria-label="Close inquiry modal">
+        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+        </svg>
+      </button>
+      <div class="mb-6 pr-10">
+        <span class="text-[10px] uppercase tracking-[0.28em] text-champagne font-semibold block mb-1.5">Material
+          Specification Desk</span>
+        <h3 id="modalHeading" class="font-manrope text-2xl font-medium text-plum tracking-tight">Request Samples &amp;
+          Info</h3>
+        <p class="text-xs text-charcoal/65 mt-1.5 leading-relaxed">Connect with our architectural material consultants
+          for technical datasheets, finish samples, or trade pricing.</p>
+      </div>
+      <form id="inquiryForm" class="space-y-4">
+        <div>
+          <label for="inquiryProduct"
+            class="block text-[11px] uppercase tracking-[0.14em] font-semibold text-plum/80 mb-1.5">Selected Surface /
+            Brand</label>
+          <input id="inquiryProduct" name="product" type="text" readonly
+            class="deco-input font-medium text-plum bg-stone/70" />
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+          <div>
+            <label for="inquiryName"
+              class="block text-[11px] uppercase tracking-[0.14em] font-semibold text-plum/80 mb-1.5">Full Name</label>
+            <input id="inquiryName" name="name" type="text" required placeholder="Ar. Meera Shah" class="deco-input" />
+          </div>
+          <div>
+            <label for="inquiryEmail"
+              class="block text-[11px] uppercase tracking-[0.14em] font-semibold text-plum/80 mb-1.5">Work Email</label>
+            <input id="inquiryEmail" name="email" type="email" required placeholder="studio@architects.com"
+              class="deco-input" />
+          </div>
+        </div>
+        <div>
+          <label for="inquiryNotes"
+            class="block text-[11px] uppercase tracking-[0.14em] font-semibold text-plum/80 mb-1.5">Project Scope /
+            Sample Notes</label>
+          <textarea id="inquiryNotes" name="notes" rows="3"
+            placeholder="Share required thicknesses, finishes, or project timeline..."
+            class="deco-input resize-none"></textarea>
+        </div>
+        <div id="inquiryFeedback"
+          class="hidden p-3.5 deco-radius bg-plum/10 border border-champagne/50 text-xs text-plum leading-relaxed">
+        </div>
+        <button type="submit"
+          class="w-full py-3.5 bg-plum text-ivory text-xs uppercase tracking-[0.16em] font-semibold deco-radius hover:bg-champagne hover:text-plum transition-colors duration-300">Submit
+          Specification Request &rarr;</button>
+      </form>
+    </div>
+  </div>
 
 
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
-    <script src="https://cdn.jsdelivr.net/gh/studio-freight/lenis@1.0.42/bundled/lenis.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/gh/studio-freight/lenis@1.0.42/bundled/lenis.min.js"></script>
 
-    <script>
+  <script>
     (function () {
       'use strict';
 
       const catalogData = [
         {
-          id: 'plywood',
-          eyebrow: '01 / Structural Core',
-          title: 'Plywood',
-          subtitle: 'High-density architectural plywood engineered for structural stability, moisture resistance, and lasting millwork.',
-          items: [
-            { name: 'Greenply', origin: 'India', desc: 'Calibrated, zero-emission architectural plywood offering superior screw-holding strength and dimensional precision.', tags: ['BWP Grade', 'Calibrated'], img: 'https://images.unsplash.com/photo-1610701596007-11502861dcfa?auto=format&fit=crop&w=700&q=80' },
-            { name: 'Mikasa Ply', origin: 'India', desc: 'Precision-engineered plywood crafted for luxury cabinetry and distortion-free large-format wall panelling.', tags: ['Moisture Resistant', 'Zero Core Gap'], img: 'https://images.unsplash.com/photo-1589939705384-5185137a7f0f?auto=format&fit=crop&w=700&q=80' },
-            { name: 'Teak World Ply', origin: 'India', desc: 'Select-grade hardwood plywood engineered for heavy-duty interior architecture and bespoke furniture.', tags: ['Hardwood Core', 'Termite Proof'], img: 'https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=700&q=80' },
-            { name: 'Vanmply', origin: 'India', desc: 'Dependable structural plywood delivering uniform thickness and smooth face veneers for clean laminations.', tags: ['IS:710 Grade', 'High Density'], img: 'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=700&q=80' },
-          ],
-        },
-        {
           id: 'laminates',
-          eyebrow: '02 / Decorative Surfaces',
+          eyebrow: 'a) Decorative Surfaces',
           title: 'Laminates',
           subtitle: 'High-pressure, anti-fingerprint, and tactile decorative laminates from leading global manufacturers.',
           items: [
-            { name: 'Mikasa Laminate', origin: 'India', desc: 'Refined matte, woodgrain, and stone-inspired high-pressure laminates tailored for contemporary interiors.', tags: ['HPL', 'Anti-Bacterial'], img: 'https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=700&q=80' },
-            { name: 'Greenlam', origin: 'Global', desc: 'Comprehensive architectural laminate collection featuring synchronized textures, rich solids, and metallics.', tags: ['Scratch Resistant', '1mm / 1.25mm'], img: 'https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=700&q=80' },
-            { name: 'Merinolam', origin: 'Global', desc: 'Versatile decorative laminates combining high surface resilience with curated architectural palettes.', tags: ['High Gloss', 'Suede Matte'], img: 'https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=700&q=80' },
+            { name: 'Mikasa', origin: 'India', desc: 'Refined matte, woodgrain, and stone-inspired high-pressure laminates tailored for contemporary interiors.', tags: ['Mikasa Laminate', 'HPL', 'Anti-Bacterial'], img: 'https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=700&q=80' },
+            { name: 'Merino', origin: 'Global', desc: 'Versatile decorative laminates combining high surface resilience with curated architectural palettes.', tags: ['Merinolam', 'High Gloss', 'Suede Matte'], img: 'https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=700&q=80' },
+            { name: 'Greenlam', origin: 'Global', desc: 'Comprehensive architectural laminate collection featuring synchronized textures, rich solids, and metallics.', tags: ['Green Lam', 'Scratch Resistant', '1mm / 1.25mm'], img: 'https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=700&q=80' },
+            { name: 'Luminaq / SCS', origin: 'Global', desc: 'Luminous acrylic surfaces and contemporary decorative HPL finishes engineered for sleek cabinetry and feature elevations.', tags: ['Luminaq', 'SCS Laminate', 'Scratch Guard'], img: 'https://images.unsplash.com/photo-1600585152220-90363fe7e115?auto=format&fit=crop&w=700&q=80' },
+            { name: 'KD', origin: 'India', desc: 'Curated interior laminate finishes delivering clean aesthetics and dependable everyday surface performance.', tags: ['KD Laminate', 'Matte & Suede', 'Interior Grade'], img: 'https://images.unsplash.com/photo-1600210491892-03d54c0aaf87?auto=format&fit=crop&w=700&q=80' },
+            { name: 'Ventura', origin: 'Global', desc: 'Designer architectural laminates and specialty surface textures curated for bespoke millwork and feature panelling.', tags: ['Architectural', 'Tactile Finish'], img: 'https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=700&q=80' },
             { name: 'Fenix', origin: 'Italy', desc: 'Super-matte nanotech surface featuring thermal healing of micro-scratches and a velvety soft-touch finish.', tags: ['Anti-Fingerprint', 'Thermal Healing'], img: 'https://images.unsplash.com/photo-1600566753376-12c8ab7fb75b?auto=format&fit=crop&w=700&q=80' },
             { name: 'Abet Laminati', origin: 'Italy', desc: 'Iconic Italian decorative laminates celebrated worldwide for design innovation and expressive tactile relief.', tags: ['Italian Design', 'HPL'], img: 'https://images.unsplash.com/photo-1600585154526-990dced4db0d?auto=format&fit=crop&w=700&q=80' },
             { name: 'Decomica - Formica', origin: 'Global', desc: 'Timeless architectural laminates engineered for high-traffic commercial and luxury residential spaces.', tags: ['Impact Resistant', 'Classic Range'], img: 'https://images.unsplash.com/photo-1600573472591-ee6b68d14c68?auto=format&fit=crop&w=700&q=80' },
-            { name: 'SCS Laminate', origin: 'India', desc: 'Contemporary decorative laminates designed for bespoke millwork, wardrobes, and architectural wall cladding.', tags: ['Decorative HPL', 'Durable'], img: 'https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=700&q=80' },
-            { name: 'KD Laminate', origin: 'India', desc: 'Curated interior laminate finishes delivering clean aesthetics and dependable everyday surface performance.', tags: ['Matte & Suede', 'Interior Grade'], img: 'https://images.unsplash.com/photo-1600210491892-03d54c0aaf87?auto=format&fit=crop&w=700&q=80' },
             { name: 'Acrymica', origin: 'Global', desc: 'Mirror-like acrylic laminate sheets delivering deep optical gloss and long-term UV colour stability.', tags: ['High Gloss', 'UV Stable'], img: 'https://images.unsplash.com/photo-1600607687644-c7171b42498f?auto=format&fit=crop&w=700&q=80' },
-            { name: 'Luminaq', origin: 'Global', desc: 'Luminous architectural surfacing designed for sleek kitchen cabinetry and reflective feature elevations.', tags: ['Acrylic Surface', 'Scratch Guard'], img: 'https://images.unsplash.com/photo-1600585152220-90363fe7e115?auto=format&fit=crop&w=700&q=80' },
           ],
         },
         {
           id: 'veneers',
-          eyebrow: '03 / Natural & Engineered Wood',
-          title: 'Veneers',
-          subtitle: 'Exotic natural wood species and precision-reconstituted Italian veneers for bespoke architectural warmth.',
+          eyebrow: 'b) Natural & Engineered Wood',
+          title: 'Veneer',
+          subtitle: 'Exotic natural wood species and precision-reconstituted architectural veneers for bespoke warmth.',
           items: [
-            { name: 'Mikasa Decowood Veneer', origin: 'Global', desc: 'Handpicked natural veneers sourced from across the globe, celebrating organic grain depth and character.', tags: ['Natural Wood', 'Exotic Species'], img: 'https://images.unsplash.com/photo-1615873968403-89e068629265?auto=format&fit=crop&w=700&q=80' },
-            { name: 'Alpi Veneer', origin: 'Italy', desc: 'World-renowned reconstituted wood veneers offering repeatable grain perfection and ecological stewardship.', tags: ['Italian Craft', 'FSC Certified'], img: 'https://images.unsplash.com/photo-1615529182904-14819c35db37?auto=format&fit=crop&w=700&q=80' },
-            { name: 'Teak World Veneer', origin: 'India', desc: 'Rich, warm teak and select hardwood veneers curated for timeless architectural joinery and panelling.', tags: ['Premium Teak', 'Natural Grain'], img: 'https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=700&q=80' },
-            { name: 'Ventura', origin: 'Global', desc: 'Architectural wood veneers, smoked timbers, and designer surface collections for signature interiors.', tags: ['Smoked & Dyed', 'Architectural'], img: 'https://images.unsplash.com/photo-1616137466211-f939a420be84?auto=format&fit=crop&w=700&q=80' },
+            { name: 'Mikasa', origin: 'Global', desc: 'Handpicked Mikasa Decowood natural veneers sourced globally, celebrating organic grain depth and character.', tags: ['Natural Wood', 'Exotic Species'], img: 'https://images.unsplash.com/photo-1615873968403-89e068629265?auto=format&fit=crop&w=700&q=80' },
+            { name: 'Green', origin: 'India', desc: 'Architectural natural wood veneers calibrated for rich tone consistency across luxury cabinetry and wall panelling.', tags: ['Natural Veneer', 'Architectural Grade'], img: 'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=700&q=80' },
+            { name: 'Alpi', origin: 'Italy', desc: 'World-renowned reconstituted wood veneers offering repeatable grain perfection and ecological stewardship.', tags: ['Italian Craft', 'FSC Certified'], img: 'https://images.unsplash.com/photo-1615529182904-14819c35db37?auto=format&fit=crop&w=700&q=80' },
+            { name: 'Teak World', origin: 'India', desc: 'Rich, warm teak and select hardwood veneers curated for timeless architectural joinery and panelling.', tags: ['Premium Teak', 'Natural Grain'], img: 'https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=700&q=80' },
+            { name: 'Timex', origin: 'India', desc: 'Precision-sliced decorative timber veneers engineered for refined interior joinery, doors, and feature walls.', tags: ['Decorative Veneer', 'Fine Grain'], img: 'https://images.unsplash.com/photo-1616137466211-f939a420be84?auto=format&fit=crop&w=700&q=80' },
           ],
         },
         {
-          id: 'panels',
-          eyebrow: '04 / Engineered Boards & Cladding',
-          title: 'Boards & Architectural Panels',
-          subtitle: 'Coloured-through wood fibre panels, cement-wood boards, and high-performance exterior/interior cladding.',
+          id: 'plywood',
+          eyebrow: 'c) Structural Core',
+          title: 'Plywood',
+          subtitle: 'High-density architectural plywood engineered for structural stability, moisture resistance, and lasting millwork.',
           items: [
-            { name: 'Valchromat', origin: 'Portugal', desc: 'Wood fibre panels coloured throughout with organic dyes, ideal for 3D CNC routing and exposed architectural edges.', tags: ['Coloured-Through', 'Moisture Resistant'], img: 'https://images.unsplash.com/photo-1600585154363-67eb9e2e2099?auto=format&fit=crop&w=700&q=80' },
-            { name: 'Viroc', origin: 'Portugal', desc: 'Composite cement-bonded particle board pairing raw concrete aesthetics with timber workability.', tags: ['Cement-Wood', 'Raw Concrete'], img: 'https://images.unsplash.com/photo-1600566752355-35792bedcfea?auto=format&fit=crop&w=700&q=80' },
-            { name: 'Fundermax', origin: 'Austria', desc: 'High-pressure compact exterior and interior panels engineered for extreme weather and UV resistance.', tags: ['Exterior Facade', 'UV Resistant'], img: 'https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=700&q=80' },
-            { name: 'Aludecor', origin: 'India', desc: 'Premium metal composite panels designed for crisp contemporary architectural facades and elevations.', tags: ['Metal ACP', 'Fire Retardant'], img: 'https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=700&q=80' },
-            { name: 'Shera', origin: 'Thailand', desc: 'Fibre cement planks and architectural boards replicating warm timber with zero rot or termite vulnerability.', tags: ['Fibre Cement', 'Weatherproof'], img: 'https://images.unsplash.com/photo-1600585152915-d208bec867a1?auto=format&fit=crop&w=700&q=80' },
-            { name: 'Bison Panel', origin: 'India', desc: 'Cement-bonded particle boards delivering fire resistance, acoustic mass, and structural strength.', tags: ['Fire Resistant', 'Structural'], img: 'https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=700&q=80' },
+            { name: 'Green Ply', origin: 'India', desc: 'Calibrated, zero-emission architectural plywood offering superior screw-holding strength and dimensional precision.', tags: ['BWP Grade', 'Calibrated'], img: 'https://images.unsplash.com/photo-1610701596007-11502861dcfa?auto=format&fit=crop&w=700&q=80' },
+            { name: 'Mikasa', origin: 'India', desc: 'Precision-engineered Mikasa Ply crafted for luxury cabinetry and distortion-free large-format wall panelling.', tags: ['Moisture Resistant', 'Zero Core Gap'], img: 'https://images.unsplash.com/photo-1589939705384-5185137a7f0f?auto=format&fit=crop&w=700&q=80' },
+            { name: 'Vanm', origin: 'India', desc: 'Dependable Vanmply structural plywood delivering uniform thickness and smooth face veneers for clean laminations.', tags: ['IS:710 Grade', 'High Density'], img: 'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=700&q=80' },
+            { name: 'Teakworld', origin: 'India', desc: 'Select-grade hardwood plywood engineered for heavy-duty interior architecture and bespoke furniture.', tags: ['Hardwood Core', 'Termite Proof'], img: 'https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=700&q=80' },
+            { name: 'Birch Ply', origin: 'Europe / Global', desc: 'Multi-ply architectural Baltic birch panels renowned for clean exposed edges, high load strength, and CNC precision.', tags: ['Multi-Ply Core', 'CNC Ready'], img: 'https://images.unsplash.com/photo-1546484396-fb3fc6f95f98?auto=format&fit=crop&w=700&q=80' },
           ],
         },
         {
           id: 'flooring',
-          eyebrow: '05 / Grounded Surfaces',
-          title: 'Flooring & WPC',
-          subtitle: 'Precision-milled wooden flooring, waterproof laminates, and wood-plastic composite decking systems.',
+          eyebrow: 'd) Grounded Surfaces',
+          title: 'Flooring',
+          subtitle: 'Laminated, Engineered, Deck, and Pure Wood flooring systems built for residential and commercial longevity.',
+          subgroups: [
+            {
+              heading: 'Laminated',
+              items: [
+                { name: 'Quick-Step', origin: 'Belgium', desc: 'Industry-leading laminate flooring featuring HydroSeal waterproof joints and realistic timber embossing.', tags: ['Laminated', 'Waterproof'], img: 'https://images.unsplash.com/photo-1581858726788-75bc0f6a952d?auto=format&fit=crop&w=700&q=80' },
+                { name: 'Inovar', origin: 'Malaysia', desc: 'High-density HDF laminated flooring engineered to withstand tropical humidity, abrasion, and heavy footfall.', tags: ['Laminated', 'Termite Resistant'], img: 'https://images.unsplash.com/photo-1600585154084-4e5fe7c39198?auto=format&fit=crop&w=700&q=80' },
+                { name: 'Green Ply', origin: 'India', desc: 'Precision-locked architectural laminated floor planks balancing acoustic comfort and enduring grain finishes.', tags: ['Laminated', 'AC4 / AC5'], img: 'https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=700&q=80' },
+                { name: 'Action - Tesa', origin: 'India', desc: 'High-density HDF laminated flooring designed for fast click-lock installation and clean residential interiors.', tags: ['Laminated', 'HDF Core'], img: 'https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=700&q=80' },
+              ],
+            },
+            {
+              heading: 'Engineered Flooring',
+              items: [
+                { name: 'Mikasa', origin: 'India', desc: 'Multi-layer real hardwood engineered planks offering dimensional stability and timeless natural timber character.', tags: ['Engineered', 'Real Hardwood'], img: 'https://images.unsplash.com/photo-1615873968403-89e068629265?auto=format&fit=crop&w=700&q=80' },
+                { name: 'Quick-Step', origin: 'Belgium', desc: 'Precision-milled European engineered timber flooring with protective matte lacquers and seamless bevels.', tags: ['Engineered', 'European Oak'], img: 'https://images.unsplash.com/photo-1581858726788-75bc0f6a952d?auto=format&fit=crop&w=700&q=80' },
+                { name: 'Inovar', origin: 'Malaysia', desc: 'Multi-ply engineered wood flooring engineered for climate stability across luxury residential and hospitality suites.', tags: ['Engineered', 'Click System'], img: 'https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=700&q=80' },
+              ],
+            },
+            {
+              heading: 'Deck',
+              items: [
+                { name: 'Inovar', origin: 'Malaysia', desc: 'Weather-resistant WPC and outdoor architectural decking built for poolside terraces, patios, and sky lounges.', tags: ['Deck', 'WPC Outdoor'], img: 'https://images.unsplash.com/photo-1600585154084-4e5fe7c39198?auto=format&fit=crop&w=700&q=80' },
+                { name: 'Ventura', origin: 'Global', desc: 'Architectural exterior decking profiles offering natural timber warmth, slip resistance, and UV durability.', tags: ['Deck', 'UV Stable'], img: 'https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=700&q=80' },
+              ],
+            },
+            {
+              heading: 'Pure Wood',
+              items: [
+                { name: 'Inovar', origin: 'Malaysia', desc: 'Solid pure-wood timber planks celebrating authentic grain, richness, and enduring refinishable longevity.', tags: ['Pure Wood', 'Solid Timber'], img: 'https://images.unsplash.com/photo-1546484396-fb3fc6f95f98?auto=format&fit=crop&w=700&q=80' },
+              ],
+            },
+          ],
+        },
+        {
+          id: 'composite-panel',
+          eyebrow: 'e) Exterior & Elevation Cladding',
+          title: 'Composite Panel',
+          subtitle: 'Architectural aluminium and metal composite panels engineered for sharp facades and clean elevations.',
           items: [
-            { name: 'Quick-Step', origin: 'Belgium', desc: 'Industry-leading laminate, vinyl, and engineered timber flooring with HydroSeal waterproof technology.', tags: ['Waterproof', 'Scratch Guard'], img: 'https://images.unsplash.com/photo-1581858726788-75bc0f6a952d?auto=format&fit=crop&w=700&q=80' },
-            { name: 'Inovar - WPC', origin: 'Malaysia', desc: 'High-density Wood Plastic Composite flooring and outdoor decking built for demanding tropical climates.', tags: ['WPC Decking', 'Termite Proof'], img: 'https://images.unsplash.com/photo-1600585154084-4e5fe7c39198?auto=format&fit=crop&w=700&q=80' },
+            { name: 'Aludecor', origin: 'India', desc: 'Premium metal composite panels designed for crisp contemporary architectural facades, canopies, and corporate elevations.', tags: ['Metal ACP', 'Fire Retardant', 'Facade Grade'], img: 'https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=700&q=80' },
+          ],
+        },
+        {
+          id: 'nfc',
+          eyebrow: 'f) Natural Fibre Composite',
+          title: 'NFC',
+          subtitle: 'Eco-engineered, 100% waterproof and termite-proof woodless natural fibre composite boards.',
+          items: [
+            { name: 'Vegawood', origin: 'India', desc: 'Zero-wood Natural Fibre Composite (NFC) panels crafted from agricultural fibres—waterproof, termite-proof, and VOC-free for kitchens, wardrobes, and architectural partitions.', tags: ['NFC Board', 'Waterproof', 'Zero Termite'], img: 'https://images.unsplash.com/photo-1600585154363-67eb9e2e2099?auto=format&fit=crop&w=700&q=80' },
+          ],
+        },
+        {
+          id: 'louvers',
+          eyebrow: 'g) Architectural Linear Profiles',
+          title: 'Louvers',
+          subtitle: 'Sculptural interior and exterior louver battens bringing rhythm, solar shading, and warmth to facades and walls.',
+          items: [
+            { name: 'Monoso', origin: 'Global', desc: 'Minimalist architectural louver profiles crafted for rhythmic interior feature walls and contemporary spatial detailing.', tags: ['Interior Louvers', 'Modern Finish'], img: 'https://images.unsplash.com/photo-1600607688969-a5bfcd646154?auto=format&fit=crop&w=700&q=80' },
+            { name: 'Ventura', origin: 'Global', desc: 'Architectural timber and composite louver systems offering clean shadow lines for ceilings, partitions, and elevations.', tags: ['Linear Profiles', 'Architectural'], img: 'https://images.unsplash.com/photo-1616137466211-f939a420be84?auto=format&fit=crop&w=700&q=80' },
+            { name: 'Lunawood', origin: 'Finland', desc: 'Sustainably produced Nordic ThermoWood® louvers—chemical-free, dimensionally stable real timber for exterior facades and interiors.', tags: ['ThermoWood', 'Nordic Timber'], img: 'https://images.unsplash.com/photo-1615874959474-d609969a20ed?auto=format&fit=crop&w=700&q=80' },
+            { name: 'Natwood', origin: 'Global', desc: 'Thermally modified real wood louvers and solid planks delivering high weather resistance and rich natural grain.', tags: ['Thermo Ash & Oak', 'Weatherproof'], img: 'https://images.unsplash.com/photo-1618220179428-22790b461013?auto=format&fit=crop&w=700&q=80' },
           ],
         },
         {
           id: 'specialty',
-          eyebrow: '06 / Acoustics, Fluted & Designer Films',
-          title: 'Specialty & Acoustic Solutions',
-          subtitle: 'Tactile architectural accents, sound-absorbing timber panels, flexible stone, and German edge-banding.',
+          eyebrow: 'h) Architectural Boards, Acoustics & Specialty',
+          title: 'Boards & Specialty Surfaces',
+          subtitle: 'Additional curated boards, flexible stone, architectural films, and specialist finishes (see also Premium Collections & Solutions).',
           items: [
+            { name: 'Valchromat', origin: 'Portugal', desc: 'Wood fibre panels coloured throughout with organic dyes, ideal for 3D CNC routing and exposed architectural edges.', tags: ['Coloured-Through', 'Moisture Resistant'], img: 'https://images.unsplash.com/photo-1600585154363-67eb9e2e2099?auto=format&fit=crop&w=700&q=80' },
+            { name: 'Viroc', origin: 'Portugal', desc: 'Composite cement-bonded particle board pairing raw concrete aesthetics with timber workability.', tags: ['Cement-Wood', 'Raw Concrete'], img: 'https://images.unsplash.com/photo-1600566752355-35792bedcfea?auto=format&fit=crop&w=700&q=80' },
+            { name: 'Fundermax', origin: 'Austria', desc: 'High-pressure compact exterior and interior panels engineered for extreme weather and UV resistance.', tags: ['Exterior Facade', 'UV Resistant'], img: 'https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=700&q=80' },
+            { name: 'Shera', origin: 'Thailand', desc: 'Fibre cement planks and architectural boards replicating warm timber with zero rot or termite vulnerability.', tags: ['Fibre Cement', 'Weatherproof'], img: 'https://images.unsplash.com/photo-1600585152915-d208bec867a1?auto=format&fit=crop&w=700&q=80' },
+            { name: 'Bison Panel', origin: 'India', desc: 'Cement-bonded particle boards delivering fire resistance, acoustic mass, and structural strength.', tags: ['Fire Resistant', 'Structural'], img: 'https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=700&q=80' },
             { name: 'Sences Akustik', origin: 'Global', desc: 'Architectural acoustic slat panels blending refined wood aesthetics with certified NRC sound absorption.', tags: ['Acoustic Solution', 'NRC Rated'], img: 'https://images.unsplash.com/photo-1618220179428-22790b461013?auto=format&fit=crop&w=700&q=80' },
             { name: 'Holz', origin: 'Global', desc: 'Solidwood fluted panels precision-milled for sculptural shadow play and tactile feature walls.', tags: ['Solidwood Fluted', '3D Texture'], img: 'https://images.unsplash.com/photo-1615874959474-d609969a20ed?auto=format&fit=crop&w=700&q=80' },
             { name: 'Sibu Design', origin: 'Austria', desc: 'Luxury 3D, metallic, leather, and mirror-effect decorative sheets crafted for statement interiors.', tags: ['Austrian Design', '3D Surfaces'], img: 'https://images.unsplash.com/photo-1618219908412-a29a1bb7b86e?auto=format&fit=crop&w=700&q=80' },
             { name: 'Flexstone', origin: 'Global', desc: 'Ultra-thin, flexible real stone veneer sheets capable of seamlessly wrapping curved architectural forms.', tags: ['Natural Stone', 'Flexible'], img: 'https://images.unsplash.com/photo-1600585153490-76fb20a32601?auto=format&fit=crop&w=700&q=80' },
             { name: 'Hyundai - Bodaq', origin: 'South Korea', desc: 'Self-adhesive architectural interior films for seamless refurbishment of walls, doors, and columns.', tags: ['Interior Film', 'Thermoformable'], img: 'https://images.unsplash.com/photo-1600210491369-e753d80a41f3?auto=format&fit=crop&w=700&q=80' },
             { name: 'Rehau', origin: 'Germany', desc: 'Polymer-based architectural surfaces, glass laminates, and seamless laser edge-banding systems.', tags: ['German Engineering', 'Edgeband'], img: 'https://images.unsplash.com/photo-1600566752734-2a0cd66c42f1?auto=format&fit=crop&w=700&q=80' },
-            { name: 'Monoso', origin: 'Global', desc: 'Minimalist architectural surfacing designed for cohesive, quiet, contemporary spatial detailing.', tags: ['Modern Finish', 'Bespoke'], img: 'https://images.unsplash.com/photo-1600607688969-a5bfcd646154?auto=format&fit=crop&w=700&q=80' },
             { name: 'Zare', origin: 'Global', desc: 'Curated designer panels and decorative finishes crafted for luxury residential and hospitality spaces.', tags: ['Designer Panel', 'Tactile'], img: 'https://images.unsplash.com/photo-1600585152512-0c7025216f18?auto=format&fit=crop&w=700&q=80' },
             { name: 'Smile', origin: 'Global', desc: 'Versatile decorative surfacing solutions balancing refined colour palettes with effortless care.', tags: ['Interior Surface', 'Easy Care'], img: 'https://images.unsplash.com/photo-1600573472550-8090b5e0745e?auto=format&fit=crop&w=700&q=80' },
           ],
@@ -463,6 +621,45 @@
         return el;
       }
 
+      function renderCard(item, idx) {
+        const card = createEl('article', 'product-card flex flex-col sm:flex-row items-stretch');
+        card.dataset.col = idx % 2 === 0 ? 'left' : 'right';
+
+        const mediaOuter = createEl('div', 'sm:w-44 md:w-48 h-52 sm:h-auto shrink-0 p-2.5 bg-stone/60');
+        const mediaInner = createEl('div', 'w-full h-full overflow-hidden deco-radius relative bg-stone');
+        const hoverWrap = createEl('div', 'card-img-hover-wrap');
+        const img = document.createElement('img');
+        img.src = item.img;
+        img.alt = item.name + ' architectural surface';
+        img.loading = 'lazy';
+        img.className = 'card-parallax-img deco-radius';
+        img.addEventListener('error', function () {
+          this.src = 'https://placehold.co/600x600/D0C5B7/241923?text=' + encodeURIComponent(item.name);
+        }, { once: true });
+        hoverWrap.appendChild(img);
+        mediaInner.appendChild(hoverWrap);
+        mediaInner.appendChild(createEl('span', 'absolute top-2.5 left-2.5 px-2.5 py-1 text-[10px] uppercase tracking-[0.12em] font-semibold bg-ivory/95 text-plum deco-radius backdrop-blur-sm border border-plum/10 shadow-sm z-10', item.origin));
+        mediaOuter.appendChild(mediaInner);
+
+        const body = createEl('div', 'p-5 sm:p-6 flex flex-col justify-between flex-1');
+        const topCopy = createEl('div');
+        topCopy.appendChild(createEl('h3', 'font-manrope text-lg font-semibold text-plum tracking-tight mb-1.5', item.name));
+        topCopy.appendChild(createEl('p', 'text-xs text-charcoal/70 leading-relaxed mb-4 font-light', item.desc));
+        const footerRow = createEl('div', 'flex items-center justify-between gap-2 pt-3.5 border-t border-plum/10');
+        const tagsWrap = createEl('div', 'flex flex-wrap gap-1.5');
+        item.tags.forEach((tagText) => tagsWrap.appendChild(createEl('span', 'spec-tag', tagText)));
+        const inquireBtn = createEl('button', 'text-[11px] uppercase tracking-[0.14em] font-semibold text-plum hover:text-champagne transition-colors shrink-0 ml-2 py-1 px-2 deco-radius cursor-pointer', 'Inquire \u2192');
+        inquireBtn.type = 'button';
+        inquireBtn.addEventListener('click', () => openInquiryModal(item.name));
+        footerRow.appendChild(tagsWrap);
+        footerRow.appendChild(inquireBtn);
+        body.appendChild(topCopy);
+        body.appendChild(footerRow);
+        card.appendChild(mediaOuter);
+        card.appendChild(body);
+        return card;
+      }
+
       function buildCatalogDOM() {
         const fragment = document.createDocumentFragment();
         catalogData.forEach((cat) => {
@@ -482,47 +679,28 @@
           header.appendChild(divider);
           section.appendChild(header);
 
-          const grid = createEl('div', 'grid grid-cols-1 md:grid-cols-2 gap-6');
-          cat.items.forEach((item, idx) => {
-            const card = createEl('article', 'product-card flex flex-col sm:flex-row items-stretch');
-            card.dataset.col = idx % 2 === 0 ? 'left' : 'right';
+          if (cat.subgroups) {
+            const subWrap = createEl('div', 'space-y-12');
+            cat.subgroups.forEach((sg, sgIdx) => {
+              const sgBlock = createEl('div');
+              const sgHeader = createEl('div', 'flex items-center gap-4 mb-6');
+              sgHeader.appendChild(createEl('span', 'text-xs font-inter uppercase tracking-[0.22em] text-champagne font-semibold', '0' + (sgIdx + 1)));
+              sgHeader.appendChild(createEl('h3', 'font-manrope text-xl font-medium text-plum tracking-wide', sg.heading));
+              sgHeader.appendChild(createEl('div', 'h-[1px] flex-1 bg-plum/10'));
+              sgBlock.appendChild(sgHeader);
 
-            const mediaOuter = createEl('div', 'sm:w-44 md:w-48 h-52 sm:h-auto shrink-0 p-2.5 bg-stone/60');
-            const mediaInner = createEl('div', 'w-full h-full overflow-hidden deco-radius relative bg-stone');
-            const hoverWrap = createEl('div', 'card-img-hover-wrap');
-            const img = document.createElement('img');
-            img.src = item.img;
-            img.alt = item.name + ' architectural surface';
-            img.loading = 'lazy';
-            img.className = 'card-parallax-img deco-radius';
-            img.addEventListener('error', function () {
-              this.src = 'https://placehold.co/600x600/D0C5B7/241923?text=' + encodeURIComponent(item.name);
-            }, { once: true });
-            hoverWrap.appendChild(img);
-            mediaInner.appendChild(hoverWrap);
-            mediaInner.appendChild(createEl('span', 'absolute top-2.5 left-2.5 px-2.5 py-1 text-[10px] uppercase tracking-[0.12em] font-semibold bg-ivory/95 text-plum deco-radius backdrop-blur-sm border border-plum/10 shadow-sm z-10', item.origin));
-            mediaOuter.appendChild(mediaInner);
+              const grid = createEl('div', 'grid grid-cols-1 md:grid-cols-2 gap-6');
+              sg.items.forEach((item, idx) => grid.appendChild(renderCard(item, idx)));
+              sgBlock.appendChild(grid);
+              subWrap.appendChild(sgBlock);
+            });
+            section.appendChild(subWrap);
+          } else {
+            const grid = createEl('div', 'grid grid-cols-1 md:grid-cols-2 gap-6');
+            cat.items.forEach((item, idx) => grid.appendChild(renderCard(item, idx)));
+            section.appendChild(grid);
+          }
 
-            const body = createEl('div', 'p-5 sm:p-6 flex flex-col justify-between flex-1');
-            const topCopy = createEl('div');
-            topCopy.appendChild(createEl('h3', 'font-manrope text-lg font-semibold text-plum tracking-tight mb-1.5', item.name));
-            topCopy.appendChild(createEl('p', 'text-xs text-charcoal/70 leading-relaxed mb-4 font-light', item.desc));
-            const footerRow = createEl('div', 'flex items-center justify-between gap-2 pt-3.5 border-t border-plum/10');
-            const tagsWrap = createEl('div', 'flex flex-wrap gap-1.5');
-            item.tags.forEach((tagText) => tagsWrap.appendChild(createEl('span', 'spec-tag', tagText)));
-            const inquireBtn = createEl('button', 'text-[11px] uppercase tracking-[0.14em] font-semibold text-plum hover:text-champagne transition-colors shrink-0 ml-2 py-1 px-2 deco-radius cursor-pointer', 'Inquire \u2192');
-            inquireBtn.type = 'button';
-            inquireBtn.addEventListener('click', () => openInquiryModal(item.name));
-            footerRow.appendChild(tagsWrap);
-            footerRow.appendChild(inquireBtn);
-            body.appendChild(topCopy);
-            body.appendChild(footerRow);
-            card.appendChild(mediaOuter);
-            card.appendChild(body);
-            grid.appendChild(card);
-          });
-
-          section.appendChild(grid);
           fragment.appendChild(section);
         });
         catalogContainer.innerHTML = '';
@@ -711,6 +889,7 @@
         });
       });
     })();
-    </script>
+  </script>
 </body>
+
 </html>
