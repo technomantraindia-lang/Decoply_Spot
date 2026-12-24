@@ -442,9 +442,9 @@
             <div
                 class="w-full h-[60vh] md:h-[70vh] radius-strict overflow-hidden shadow-2xl border border-plum/10 relative group gs-scroll-card">
                 <img loading="lazy" decoding="async"
-                    src="https://images.unsplash.com/photo-1600585154526-990dced4db0d?auto=format&fit=crop&q=80&w=1200"
+                    src="assets/solutions/facade-ventura.webp"
                     alt="Façade Solutions"
-                    class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-105">
+                    class="w-full h-full object-cover object-[62%_center] transition-transform duration-1000 group-hover:scale-105">
                 <div class="absolute inset-0 bg-gradient-to-t from-plum/85 via-plum/30 to-transparent"></div>
                 <div class="absolute bottom-8 left-8 right-8">
                     <span
@@ -461,7 +461,7 @@
             <div
                 class="w-full h-[60vh] md:h-[70vh] radius-strict overflow-hidden shadow-2xl border border-plum/10 relative group gs-scroll-card">
                 <img loading="lazy" decoding="async"
-                    src="https://images.unsplash.com/photo-1615529182904-14819c35db37?auto=format&fit=crop&q=80&w=1200"
+                    src="assets/solutions/acoustic-senses.webp"
                     alt="Acoustic"
                     class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-105">
                 <div class="absolute inset-0 bg-gradient-to-t from-plum/85 via-plum/30 to-transparent"></div>
@@ -479,7 +479,7 @@
             <div
                 class="w-full h-[60vh] md:h-[70vh] radius-strict overflow-hidden shadow-2xl border border-plum/10 relative group gs-scroll-card">
                 <img loading="lazy" decoding="async"
-                    src="https://images.unsplash.com/photo-1546484396-fb3fc6f95f98?auto=format&fit=crop&q=80&w=1200"
+                    src="assets/solutions/wallpaper-arte.jpg"
                     alt="Wallpaper"
                     class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-105">
                 <div class="absolute inset-0 bg-gradient-to-t from-plum/85 via-plum/30 to-transparent"></div>
@@ -554,7 +554,7 @@
                 class="spotlight-container relative w-full h-[50vh] md:h-[70vh] radius-strict overflow-hidden shadow-2xl border border-champagne/40 bg-plum cursor-crosshair">
 
                 <!-- Background Image (Before / Raw Space) -->
-                <img src="https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&q=80&w=1600"
+                <img src="assets/solutions/reveal-ventura-room.webp"
                     alt="Raw Space"
                     class="absolute inset-0 w-full h-full object-cover grayscale opacity-50 contrast-125">
                 <div
@@ -563,7 +563,7 @@
 
                 <!-- Foreground Image (After / Finished Space) with Spotlight Mask -->
                 <div class="spotlight-reveal absolute inset-0 w-full h-full pointer-events-none">
-                    <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&q=80&w=1600"
+                    <img src="assets/solutions/reveal-ventura-room.webp"
                         alt="Finished Space" class="absolute inset-0 w-full h-full object-cover">
                     <div
                         class="absolute top-6 right-6 glass-heavy px-4 py-2 text-xs uppercase tracking-widest text-plum radius-strict pointer-events-none shadow-lg border-champagne/30">
@@ -783,68 +783,6 @@
         </div>
     </footer>
 
-    <!-- Inquiry Modal -->
-    <div id="inquiryModal" class="modal-backdrop fixed inset-0 z-[1100] hidden items-center justify-center p-4 sm:p-6"
-        role="dialog" aria-modal="true" aria-labelledby="modalHeading">
-        <div id="modalPanel" class="modal-glass w-full max-w-lg p-6 sm:p-8 relative text-charcoal">
-            <button type="button" id="closeModalBtn"
-                class="absolute top-5 right-5 w-9 h-9 flex items-center justify-center deco-radius bg-stone/80 text-plum hover:bg-plum hover:text-ivory transition-colors"
-                aria-label="Close inquiry modal">
-                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
-                </svg>
-            </button>
-            <div class="mb-6 pr-10">
-                <span class="text-[10px] uppercase tracking-[0.28em] text-champagne font-semibold block mb-1.5">Material
-                    Specification Desk</span>
-                <h3 id="modalHeading" class="font-manrope text-2xl font-medium text-plum tracking-tight">Request Samples
-                    &amp; Info</h3>
-                <p class="text-xs text-charcoal/65 mt-1.5 leading-relaxed">Connect with our architectural material
-                    consultants for technical datasheets, finish samples, or trade pricing.</p>
-            </div>
-            <form id="inquiryForm" class="space-y-4">
-                <div>
-                    <label for="inquiryProduct"
-                        class="block text-[11px] uppercase tracking-[0.14em] font-semibold text-plum/80 mb-1.5">Selected
-                        Solution / Brand</label>
-                    <input id="inquiryProduct" name="product" type="text" readonly
-                        class="deco-input font-medium text-plum bg-stone/70" />
-                </div>
-                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
-                    <div>
-                        <label for="inquiryName"
-                            class="block text-[11px] uppercase tracking-[0.14em] font-semibold text-plum/80 mb-1.5">Full
-                            Name</label>
-                        <input id="inquiryName" name="name" type="text" required placeholder="Ar. Meera Shah"
-                            class="deco-input" />
-                    </div>
-                    <div>
-                        <label for="inquiryEmail"
-                            class="block text-[11px] uppercase tracking-[0.14em] font-semibold text-plum/80 mb-1.5">Work
-                            Email</label>
-                        <input id="inquiryEmail" name="email" type="email" required placeholder="studio@architects.com"
-                            class="deco-input" />
-                    </div>
-                </div>
-                <div>
-                    <label for="inquiryNotes"
-                        class="block text-[11px] uppercase tracking-[0.14em] font-semibold text-plum/80 mb-1.5">Project
-                        Scope / Sample Notes</label>
-                    <textarea id="inquiryNotes" name="notes" rows="3"
-                        placeholder="Share required thicknesses, finishes, or project timeline..."
-                        class="deco-input resize-none"></textarea>
-                </div>
-                <div id="inquiryFeedback"
-                    class="hidden p-3.5 deco-radius bg-plum/10 border border-champagne/50 text-xs text-plum leading-relaxed">
-                </div>
-                <button type="submit"
-                    class="w-full py-3.5 bg-plum text-ivory text-xs uppercase tracking-[0.16em] font-semibold deco-radius hover:bg-champagne hover:text-plum transition-colors duration-300 cursor-pointer">Submit
-                    Specification Request &rarr;</button>
-            </form>
-        </div>
-    </div>
-
-    <!-- Scripts -->
     <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
     <script src="https://cdn.jsdelivr.net/gh/studio-freight/lenis@1.0.27/bundled/lenis.min.js"></script>
@@ -860,30 +798,35 @@
                     items: [
                         {
                             name: 'Fef x',
+                            url: 'https://www.flexstoneinc.com/',
                             desc: 'FlexStone Exterior Facade System (FEFS\u00ae)\u2014a fiber-reinforced architectural exterior insulation and finish system pairing lightweight foam cores with weatherproof FlexNano mineral coatings.',
                             tags: ['FEFS\u00ae Facade', 'Weatherproof EIFS'],
-                            img: 'https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=700&q=80'
+                            img: 'assets/products/flexstone-flexible-stone-illustration.webp'
                         },
                         {
                             name: 'Ventura',
+                            url: 'https://www.venturaindia.com/',
                             desc: 'Ventura International exterior Legnoklad WPC cladding and architectural facade profiles delivering crisp linear geometry, solar shading, and UV stability.',
                             tags: ['Legnoklad', 'UV Stable'],
-                            img: 'https://images.unsplash.com/photo-1600585154526-990dced4db0d?auto=format&fit=crop&w=700&q=80'
+                            img: 'assets/brands/venturaindia-7.png'
                         },
                         {
                             name: 'Lunawood',
+                            url: 'https://lunawood.com/',
                             desc: 'Finnish Nordic ThermoWood\u00ae cladding and batten systems thermally modified strictly with heat and steam for chemical-free, dimensionally stable outdoor elevations.',
                             tags: ['Finland', 'ThermoWood\u00ae'],
-                            img: 'https://images.unsplash.com/photo-1615874959474-d609969a20ed?auto=format&fit=crop&w=700&q=80'
+                            img: 'assets/products/lunawood-louvers.webp'
                         },
                         {
                             name: 'Natwood',
+                            url: 'https://luxewoodindia.co.in/',
                             desc: 'Sustainable thermowood and WPC exterior cladding battens via Luxewood India, engineered for weatherproof dimensional stability and rich outdoor timber grain.',
                             tags: ['Thermowood', 'Weatherproof'],
-                            img: 'https://images.unsplash.com/photo-1618220179428-22790b461013?auto=format&fit=crop&w=700&q=80'
+                            img: 'assets/products/natwood-louvers-illustration.webp'
                         },
                         {
                             name: 'Metaskin',
+                            url: 'https://luxewoodindia.co.in/',
                             desc: 'MetaSkin aluminium wood-finish exterior facade and vertical cladding profiles by Luxewood India\u2014combining natural timber aesthetics with zero-maintenance durability.',
                             tags: ['Aluminium Wood-Finish', 'Exterior Facade'],
                             img: 'https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=700&q=80'
@@ -898,9 +841,10 @@
                     items: [
                         {
                             name: 'Senses',
+                            url: 'https://sensesakustik.com/',
                             desc: 'Senses Akustik architectural sound-absorbing wall panels, wooden slats, acoustic ceilings, and baffles engineered for refined spatial clarity across auditoriums, offices, and residences.',
                             tags: ['Senses Akustik', 'NRC Rated'],
-                            img: 'https://images.unsplash.com/photo-1615529182904-14819c35db37?auto=format&fit=crop&w=700&q=80'
+                            img: 'assets/brands/sensesakustik-1.jpg'
                         }
                     ]
                 },
@@ -912,20 +856,16 @@
                     items: [
                         {
                             name: 'Arte',
+                            url: 'https://www.arte-international.com/',
                             desc: 'Arte International Belgian luxury wallcoverings crafted in woven textiles, embossed finishes, natural fibres, and architectural relief for signature feature walls.',
                             tags: ['Arte International', 'Belgium'],
-                            img: 'https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=700&q=80'
+                            img: 'assets/brands/arte-international-8.jpg'
                         }
                     ]
                 }
             ];
 
             const catalogContainer = document.getElementById('solutionsCatalogContainer');
-            const inquiryModal = document.getElementById('inquiryModal');
-            const modalPanel = document.getElementById('modalPanel');
-            const inquiryProductInput = document.getElementById('inquiryProduct');
-            const inquiryForm = document.getElementById('inquiryForm');
-            const inquiryFeedback = document.getElementById('inquiryFeedback');
             let lenisInstance = null;
 
             function createEl(tag, className, text) {
@@ -958,14 +898,18 @@
                 const topCopy = createEl('div');
                 topCopy.appendChild(createEl('h3', 'font-manrope text-lg font-semibold text-plum tracking-tight mb-1.5', item.name));
                 topCopy.appendChild(createEl('p', 'text-xs text-charcoal/70 leading-relaxed mb-4 font-light', item.desc));
-                const footerRow = createEl('div', 'flex items-center justify-between gap-2 pt-3.5 border-t border-plum/10');
+                const footerRow = createEl('div', 'flex flex-col items-start gap-3 pt-3.5 border-t border-plum/10');
                 const tagsWrap = createEl('div', 'flex flex-wrap gap-1.5');
                 item.tags.forEach((tagText) => tagsWrap.appendChild(createEl('span', 'spec-tag', tagText)));
-                const inquireBtn = createEl('button', 'text-[11px] uppercase tracking-[0.14em] font-semibold text-plum hover:text-champagne transition-colors shrink-0 ml-2 py-1 px-2 deco-radius cursor-pointer', 'Inquire \u2192');
-                inquireBtn.type = 'button';
-                inquireBtn.addEventListener('click', () => openInquiryModal(item.name));
                 footerRow.appendChild(tagsWrap);
-                footerRow.appendChild(inquireBtn);
+                if (item.url) {
+                  const siteLink = createEl('a', 'text-[11px] font-semibold text-plum hover:text-champagne transition-colors break-all', new URL(item.url).hostname + ' \u2197');
+                  siteLink.href = item.url;
+                  siteLink.target = '_blank';
+                  siteLink.rel = 'noopener noreferrer';
+                  siteLink.setAttribute('aria-label', 'Visit ' + item.name + ' website (opens in a new tab)');
+                  footerRow.appendChild(siteLink);
+                }
                 body.appendChild(topCopy);
                 body.appendChild(footerRow);
                 card.appendChild(mediaOuter);
@@ -1000,49 +944,6 @@
                 catalogContainer.innerHTML = '';
                 catalogContainer.appendChild(fragment);
             }
-
-            function openInquiryModal(productName) {
-                inquiryProductInput.value = productName || 'General Solution Specification';
-                inquiryFeedback.classList.add('hidden');
-                inquiryFeedback.textContent = '';
-                inquiryModal.classList.remove('hidden');
-                inquiryModal.classList.add('flex');
-                document.body.style.overflow = 'hidden';
-                if (lenisInstance) lenisInstance.stop();
-                if (typeof gsap !== 'undefined') {
-                    gsap.fromTo(modalPanel, { y: 22, opacity: 0, scale: 0.96 }, { y: 0, opacity: 1, scale: 1, duration: 0.35, ease: 'power3.out' });
-                }
-            }
-
-            function closeInquiryModal() {
-                const finishClose = () => {
-                    inquiryModal.classList.add('hidden');
-                    inquiryModal.classList.remove('flex');
-                    document.body.style.overflow = '';
-                    if (lenisInstance) lenisInstance.start();
-                };
-                if (typeof gsap !== 'undefined') {
-                    gsap.to(modalPanel, { y: 16, opacity: 0, scale: 0.97, duration: 0.22, ease: 'power2.in', onComplete: finishClose });
-                } else {
-                    finishClose();
-                }
-            }
-
-            document.getElementById('closeModalBtn').addEventListener('click', closeInquiryModal);
-            inquiryModal.addEventListener('click', (e) => { if (e.target === inquiryModal) closeInquiryModal(); });
-            document.addEventListener('keydown', (e) => {
-                if (e.key === 'Escape' && !inquiryModal.classList.contains('hidden')) closeInquiryModal();
-            });
-
-            inquiryForm.addEventListener('submit', (e) => {
-                e.preventDefault();
-                const selectedProduct = inquiryProductInput.value;
-                const senderName = document.getElementById('inquiryName').value.trim() || 'Specifier';
-                inquiryFeedback.textContent = 'Thank you, ' + senderName + '. Your specification request for "' + selectedProduct + '" has been logged with The Deco House concierge. Our material advisor will respond shortly.';
-                inquiryFeedback.classList.remove('hidden');
-                inquiryForm.reset();
-                inquiryProductInput.value = selectedProduct;
-            });
 
             buildSolutionsCatalogDOM();
 

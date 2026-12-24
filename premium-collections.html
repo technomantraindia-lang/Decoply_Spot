@@ -423,15 +423,15 @@
           Curated Swatches for <span class="font-serif italic text-brass font-normal">Bespoke Commissions.</span>
         </h2>
         <p class="font-sans text-sm md:text-base text-charcoal/80 font-light leading-relaxed">
-          Request physical sample boards, architectural CAD details, and technical datasheets across Valchromat, Alpi,
+          Explore physical sample boards, architectural CAD details, and technical datasheets across Valchromat, Alpi,
           Sibu, Banker, Viroc, Smile, Holz, Fundermax, Fenix, and Abet.
         </p>
       </div>
       <div class="flex flex-wrap gap-4 shrink-0">
-        <button type="button" id="openGeneralModalBtn"
-          class="px-8 py-4 rounded-[15px] bg-plum text-ivory text-xs uppercase tracking-[0.18em] font-semibold hover:bg-brass hover:text-plum transition-colors duration-300 shadow-lg cursor-pointer">
-          Request Sample Box &rarr;
-        </button>
+        <a href="contact.html"
+          class="px-8 py-4 rounded-[15px] bg-plum text-ivory text-xs uppercase tracking-[0.18em] font-semibold hover:bg-brass hover:text-plum transition-colors duration-300 shadow-lg">
+          Contact Studio &rarr;
+        </a>
         <a href="products.html"
           class="px-8 py-4 rounded-[15px] border border-brass/70 bg-white/70 text-plum text-xs uppercase tracking-[0.18em] font-medium hover:bg-white transition-colors duration-300">
           Full Product Library
@@ -492,92 +492,6 @@
     </div>
   </footer>
 
-  <!-- 5. Glassmorphic Request Sample Modal -->
-  <div id="sampleModal"
-    class="modal-backdrop fixed inset-0 z-[1200] hidden items-center justify-center overflow-y-auto p-4 sm:p-6"
-    role="dialog" aria-modal="true" aria-labelledby="modalHeading">
-    <div id="modalPanel" data-lenis-prevent
-      class="modal-glass max-h-full w-full max-w-lg overflow-y-auto p-6 sm:p-8 relative text-charcoal">
-      <button type="button" id="closeModalBtn"
-        class="absolute top-5 right-5 w-9 h-9 flex items-center justify-center deco-radius bg-stone/85 text-plum hover:bg-plum hover:text-ivory transition-colors cursor-pointer"
-        aria-label="Close modal">
-        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
-        </svg>
-      </button>
-
-      <div class="mb-6 pr-10">
-        <span class="text-[10px] uppercase tracking-[0.28em] text-brass font-semibold block mb-1.5">
-          Material Specification Desk
-        </span>
-        <h3 id="modalHeading" class="font-display text-2xl font-medium text-plum tracking-tight">
-          Request Architectural Sample
-        </h3>
-        <p class="text-xs text-charcoal/65 mt-1.5 leading-relaxed">
-          Receive curated physical swatches, technical datasheets, and specification guidance from The Deco House.
-        </p>
-      </div>
-
-      <form id="sampleForm" class="space-y-4">
-        <div>
-          <label for="selectedBrandInput"
-            class="block text-[11px] uppercase tracking-[0.14em] font-semibold text-plum/80 mb-1.5">
-            Selected Brand
-          </label>
-          <input id="selectedBrandInput" name="brand" type="text" readonly
-            class="deco-input font-medium text-plum bg-stone/70" />
-        </div>
-
-        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
-          <div>
-            <label for="clientName"
-              class="block text-[11px] uppercase tracking-[0.14em] font-semibold text-plum/80 mb-1.5">
-              Name
-            </label>
-            <input id="clientName" name="name" type="text" required placeholder="Ar. Meera Shah" class="deco-input" />
-          </div>
-          <div>
-            <label for="clientEmail"
-              class="block text-[11px] uppercase tracking-[0.14em] font-semibold text-plum/80 mb-1.5">
-              Email
-            </label>
-            <input id="clientEmail" name="email" type="email" required placeholder="studio@architects.com"
-              class="deco-input" />
-          </div>
-        </div>
-
-        <div>
-          <label for="clientFirm"
-            class="block text-[11px] uppercase tracking-[0.14em] font-semibold text-plum/80 mb-1.5">
-            Firm / Project
-          </label>
-          <input id="clientFirm" name="firm" type="text" placeholder="Studio Name or Project Reference"
-            class="deco-input" />
-        </div>
-
-        <div>
-          <label for="clientNotes"
-            class="block text-[11px] uppercase tracking-[0.14em] font-semibold text-plum/80 mb-1.5">
-            Notes
-          </label>
-          <textarea id="clientNotes" name="notes" rows="3"
-            placeholder="Share required thicknesses, finishes, or sample box preferences..."
-            class="deco-input resize-none"></textarea>
-        </div>
-
-        <!-- Inline Confirmation Banner -->
-        <div id="modalFeedback"
-          class="hidden p-3.5 deco-radius bg-plum/10 border border-brass/50 text-xs text-plum leading-relaxed"></div>
-
-        <button type="submit"
-          class="w-full py-3.5 bg-plum text-ivory text-xs uppercase tracking-[0.16em] font-semibold deco-radius hover:bg-brass hover:text-plum transition-colors duration-300 cursor-pointer">
-          Submit Sample Request &rarr;
-        </button>
-      </form>
-    </div>
-  </div>
-
-  <!-- GSAP 3.12.5, ScrollTrigger & Lenis 1.0.42 -->
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
   <script src="https://cdn.jsdelivr.net/gh/studio-freight/lenis@1.0.42/bundled/lenis.min.js"></script>
@@ -595,6 +509,7 @@
           id: 'valchromat',
           shortName: 'Valchromat',
           name: 'Valchromat',
+          url: 'https://www.valchromat.pt/',
           origin: 'Portugal',
           tagline: 'Coloured-Through Wood Fibre Panels',
           description:
@@ -606,12 +521,13 @@
             applications: '3D Feature Walls, Custom Millwork, Doors & Cabinetry',
             origin: 'Portugal',
           },
-          img: 'https://images.unsplash.com/photo-1600585154363-67eb9e2e2099?auto=format&fit=crop&w=1000&q=85',
+          img: 'assets/brands/valchromat-0.jpg',
         },
         {
           id: 'alpi',
           shortName: 'Alpi',
           name: 'Alpi',
+          url: 'https://www.alpi.it/',
           origin: 'Italy',
           tagline: 'Reconstituted Architectural Wood Veneers',
           description:
@@ -623,12 +539,13 @@
             applications: 'Luxury Joinery, Executive Suites, Continuous Elevations',
             origin: 'Italy',
           },
-          img: 'https://images.unsplash.com/photo-1615529182904-14819c35db37?auto=format&fit=crop&w=1000&q=85',
+          img: 'assets/brands/alpi-1.webp',
         },
         {
           id: 'sibu',
           shortName: 'Sibu',
           name: 'Sibu',
+          url: 'https://www.sibu.at/',
           origin: 'Austria',
           tagline: '3D, Metallic & Designer Decorative Sheets',
           description:
@@ -640,7 +557,7 @@
             applications: 'Boutique Hospitality, Feature Columns, Luxury Retail',
             origin: 'Austria',
           },
-          img: 'https://images.unsplash.com/photo-1618219908412-a29a1bb7b86e?auto=format&fit=crop&w=1000&q=85',
+          img: 'assets/brands/sibu-10.jpg',
         },
         {
           id: 'banker',
@@ -663,6 +580,7 @@
           id: 'viroc',
           shortName: 'Viroc',
           name: 'Viroc',
+          url: 'https://www.viroc.pt/',
           origin: 'Portugal',
           tagline: 'Cement-Bonded Particle Boards',
           description:
@@ -674,7 +592,7 @@
             applications: 'Ventilated Facades, Monolithic Walls, Flooring & Furniture',
             origin: 'Portugal',
           },
-          img: 'https://images.unsplash.com/photo-1600566752355-35792bedcfea?auto=format&fit=crop&w=1000&q=85',
+          img: 'assets/brands/viroc-0.jpg',
         },
         {
           id: 'smile',
@@ -691,12 +609,13 @@
             applications: 'Residential Interiors, Workspaces, Bespoke Cabinetry',
             origin: 'Global',
           },
-          img: 'https://images.unsplash.com/photo-1600573472550-8090b5e0745e?auto=format&fit=crop&w=1000&q=85',
+          img: 'assets/products/smile-decorative-surface-illustration.webp',
         },
         {
           id: 'holz',
           shortName: 'Holz',
           name: 'Holz',
+          url: 'https://holz.co.in/',
           origin: 'India / UAE',
           tagline: 'Solidwood Fluted & Synchronized Architectural Panels',
           description:
@@ -708,12 +627,13 @@
             applications: 'Feature Walls, Custom Wardrobes, Kitchen Cabinetry',
             origin: 'India / UAE',
           },
-          img: 'https://images.unsplash.com/photo-1615874959474-d609969a20ed?auto=format&fit=crop&w=1000&q=85',
+          img: 'assets/products/holz-fluted-panel-illustration.webp',
         },
         {
           id: 'fundermax',
           shortName: 'Fundermax',
           name: 'Fundermax',
+          url: 'https://www.fundermax.com/',
           origin: 'Austria',
           tagline: 'Exterior & Interior Compact HPL Cladding',
           description:
@@ -725,12 +645,13 @@
             applications: 'Ventilated Facades, Balconies, Wet Rooms & Interiors',
             origin: 'Austria',
           },
-          img: 'https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1000&q=85',
+          img: 'assets/brands/fundermax-0.jpg',
         },
         {
           id: 'fenix',
           shortName: 'Fenix',
           name: 'Fenix',
+          url: 'https://www.fenixforinteriors.com/',
           origin: 'Italy',
           tagline: 'Super-Matte Nanotech Thermal-Healing Surfaces',
           description:
@@ -742,12 +663,13 @@
             applications: 'Monolithic Kitchens, Minimalist Cabinetry, Workspaces',
             origin: 'Italy',
           },
-          img: 'https://images.unsplash.com/photo-1600566753376-12c8ab7fb75b?auto=format&fit=crop&w=1000&q=85',
+          img: 'assets/brands/fenixforinteriors-5.jpg',
         },
         {
           id: 'abet',
           shortName: 'Abet',
           name: 'Abet',
+          url: 'https://www.abetlaminati.com/',
           origin: 'Italy',
           tagline: 'Iconic Italian Decorative HPL Laminates',
           description:
@@ -759,7 +681,7 @@
             applications: 'Bespoke Furniture, Wall Cladding, Hospitality Spaces',
             origin: 'Italy',
           },
-          img: 'https://images.unsplash.com/photo-1600585154526-990dced4db0d?auto=format&fit=crop&w=1000&q=85',
+          img: 'assets/brands/abetlaminati-6.jpg',
         },
       ];
 
@@ -767,11 +689,6 @@
          2. SAFE DOM BUILDER (10 EDITORIAL SHOWCASES)
          ===================================================================== */
       const collectionsEl = document.getElementById('collectionsContainer');
-      const sampleModal = document.getElementById('sampleModal');
-      const modalPanel = document.getElementById('modalPanel');
-      const selectedBrandInput = document.getElementById('selectedBrandInput');
-      const sampleForm = document.getElementById('sampleForm');
-      const modalFeedback = document.getElementById('modalFeedback');
       let lenisInstance = null;
 
       function createEl(tag, className, text) {
@@ -920,15 +837,19 @@
             }
           });
 
-          const ctaWrap = createEl('div', 'flex items-center gap-4');
-          const sampleBtn = createEl(
-            'button',
-            'inline-flex items-center gap-2.5 px-6 py-3.5 bg-plum text-ivory text-xs uppercase tracking-[0.16em] font-semibold deco-radius hover:bg-brass hover:text-plum transition-colors duration-300 shadow-md cursor-pointer',
-            'Request Sample \u2192'
-          );
-          sampleBtn.type = 'button';
-          sampleBtn.addEventListener('click', () => openSampleModal(brand.name + ' (' + brand.origin + ')'));
-          ctaWrap.appendChild(sampleBtn);
+          const ctaWrap = createEl('div', 'flex flex-wrap items-center gap-4');
+          if (brand.url) {
+            const siteLink = createEl(
+              'a',
+              'inline-flex items-center gap-2.5 px-6 py-3.5 border border-plum/30 text-plum text-xs tracking-[0.06em] font-semibold deco-radius hover:border-brass hover:text-brass transition-colors duration-300',
+              new URL(brand.url).hostname + ' \u2197'
+            );
+            siteLink.href = brand.url;
+            siteLink.target = '_blank';
+            siteLink.rel = 'noopener noreferrer';
+            siteLink.setAttribute('aria-label', 'Visit ' + brand.name + ' website (opens in a new tab)');
+            ctaWrap.appendChild(siteLink);
+          }
 
           contentCol.appendChild(title);
           contentCol.appendChild(tagline);
@@ -946,80 +867,6 @@
         collectionsEl.innerHTML = '';
         collectionsEl.appendChild(frag);
       }
-
-      /* =====================================================================
-         3. MODAL INTERACTIONS
-         ===================================================================== */
-      function openSampleModal(brandLabel) {
-        selectedBrandInput.value = brandLabel || 'Premium Collections';
-        modalFeedback.classList.add('hidden');
-        modalFeedback.textContent = '';
-
-        sampleModal.classList.remove('hidden');
-        sampleModal.classList.add('flex');
-        document.body.style.overflow = 'hidden';
-        if (lenisInstance) lenisInstance.stop();
-
-        if (typeof gsap !== 'undefined') {
-          gsap.fromTo(
-            modalPanel,
-            { y: 24, opacity: 0, scale: 0.96 },
-            { y: 0, opacity: 1, scale: 1, duration: 0.36, ease: 'power3.out' }
-          );
-        }
-      }
-
-      function closeSampleModal() {
-        const finish = () => {
-          sampleModal.classList.add('hidden');
-          sampleModal.classList.remove('flex');
-          document.body.style.overflow = '';
-          if (lenisInstance) lenisInstance.start();
-        };
-
-        if (typeof gsap !== 'undefined') {
-          gsap.to(modalPanel, {
-            y: 16,
-            opacity: 0,
-            scale: 0.97,
-            duration: 0.22,
-            ease: 'power2.in',
-            onComplete: finish,
-          });
-        } else {
-          finish();
-        }
-      }
-
-      document.getElementById('closeModalBtn').addEventListener('click', closeSampleModal);
-      document.getElementById('openGeneralModalBtn').addEventListener('click', () => {
-        openSampleModal('Premium Collections Sample Box');
-      });
-
-      sampleModal.addEventListener('click', (e) => {
-        if (e.target === sampleModal) closeSampleModal();
-      });
-
-      document.addEventListener('keydown', (e) => {
-        if (e.key === 'Escape' && !sampleModal.classList.contains('hidden')) {
-          closeSampleModal();
-        }
-      });
-
-      sampleForm.addEventListener('submit', (e) => {
-        e.preventDefault();
-        const brandVal = selectedBrandInput.value;
-        const clientVal = document.getElementById('clientName').value.trim() || 'Specifier';
-        modalFeedback.textContent =
-          'Thank you, ' +
-          clientVal +
-          '. Your sample request for "' +
-          brandVal +
-          '" has been logged with The Deco House. Our material advisor will connect with you shortly.';
-        modalFeedback.classList.remove('hidden');
-        sampleForm.reset();
-        selectedBrandInput.value = brandVal;
-      });
 
       /* =====================================================================
          4. SYNCED LENIS + GSAP SCROLLTRIGGER CHOREOGRAPHY
