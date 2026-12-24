@@ -1,17 +1,20 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="scroll-smooth">
+
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Premium Collections | The Deco House</title>
   <meta name="description"
-    content="Explore The Deco House Premium Collections — Valchromat, Alpi, Sibu, Banker, Viroc, Smile, Holz, Fundermax, Fenix, and Abet.">
-  <link rel="icon" type="image/png" href="the_deco_house_logo_transparent.png">
+    content="Explore The Deco House Premium Collections — Valchromat, Alpi, Sibu, Banker, Viroc, Smile, Holz, Fundermax, Fenix, and Abet." />
+  <link rel="icon" type="image/png" href="the_deco_house_logo_transparent.png" />
 
   <!-- Google Fonts: Manrope, Cormorant Garamond, Inter -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@300;400;500;600&family=Manrope:wght@200;300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@300;400;500;600&family=Manrope:wght@200;300;400;500;600;700&display=swap"
+    rel="stylesheet" />
 
   <!-- Tailwind CSS CDN -->
   <script src="https://cdn.tailwindcss.com"></script>
@@ -20,11 +23,13 @@
       theme: {
         extend: {
           colors: {
-            ivory: '#F7F5F0',
-            stone: '#EFECE6',
-            charcoal: '#2A2829',
-            plum: '#2D1B2E',
-            brass: '#C5A880',
+            ivory: '#F4F0E9',
+            stone: '#D0C5B7',
+            charcoal: '#37332F',
+            plum: '#241923',
+            espresso: '#34252F',
+            brass: '#B4A17A',
+            champagne: '#B4A17A',
             taupe: '#A79A8B',
           },
           fontFamily: {
@@ -40,21 +45,16 @@
     };
   </script>
 
-  <!-- GSAP 3.12.5, ScrollTrigger & Lenis 1.0.42 -->
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
-  <script src="https://unpkg.com/@studio-freight/lenis@1.0.42/dist/lenis.min.js"></script>
-
-  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/style.css" />
 
   <!-- Architectural Styles & Strict 15px Radius System -->
   <style>
     :root {
-      --ivory: #F7F5F0;
-      --stone: #EFECE6;
-      --charcoal: #2A2829;
-      --plum: #2D1B2E;
-      --brass: #C5A880;
+      --ivory: #F4F0E9;
+      --stone: #D0C5B7;
+      --charcoal: #37332F;
+      --plum: #241923;
+      --brass: #B4A17A;
       --radius-strict: 15px;
     }
 
@@ -110,51 +110,11 @@
       pointer-events: none;
     }
 
-    /* Sticky Floating Quick-Jump Brand Index Bar */
-    .index-dock-inner {
-      background: rgba(247, 245, 240, 0.72);
-      backdrop-filter: blur(16px);
-      -webkit-backdrop-filter: blur(16px);
-      border: 1px solid rgba(45, 27, 46, 0.08);
-      border-radius: 15px;
-      transition: background-color 0.35s ease, box-shadow 0.35s ease, border-color 0.35s ease;
-    }
-
-    .index-dock.is-stuck .index-dock-inner {
-      background: rgba(247, 245, 240, 0.92);
-      backdrop-filter: blur(24px);
-      -webkit-backdrop-filter: blur(24px);
-      border-color: rgba(45, 27, 46, 0.14);
-      box-shadow: 0 18px 40px -16px rgba(45, 27, 46, 0.18);
-    }
-
-    .index-pill {
-      background: rgba(255, 255, 255, 0.8);
-      color: var(--charcoal);
-      border: 1px solid rgba(45, 27, 46, 0.1);
-      border-radius: 15px;
-      cursor: pointer;
-      white-space: nowrap;
-      transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease, transform 0.25s ease, box-shadow 0.3s ease;
-    }
-
-    .index-pill:hover {
-      border-color: var(--brass);
-      color: var(--plum);
-      transform: translateY(-1px);
-    }
-
-    .index-pill.active {
-      background: var(--plum);
-      color: var(--ivory);
-      border-color: var(--plum);
-      box-shadow: 0 8px 20px -6px rgba(45, 27, 46, 0.32);
-    }
-
     /* Hide scrollbar for horizontal index bar on smaller viewports */
     .no-scrollbar::-webkit-scrollbar {
       display: none;
     }
+
     .no-scrollbar {
       -ms-overflow-style: none;
       scrollbar-width: none;
@@ -166,8 +126,8 @@
       overflow: hidden;
       position: relative;
       background-color: var(--stone);
-      border: 1px solid rgba(45, 27, 46, 0.08);
-      box-shadow: 0 24px 52px -22px rgba(45, 27, 46, 0.18);
+      border: 1px solid rgba(36, 25, 35, 0.08);
+      box-shadow: 0 24px 52px -22px rgba(36, 25, 35, 0.16);
     }
 
     /* Isolated Hover Zoom Wrapper so GSAP Scrubbed Parallax Never Conflicts */
@@ -190,16 +150,6 @@
       will-change: transform;
     }
 
-    /* Floating Glassmorphic Origin Badge */
-    .glass-badge {
-      background: rgba(247, 245, 240, 0.88);
-      backdrop-filter: blur(14px);
-      -webkit-backdrop-filter: blur(14px);
-      border: 1px solid rgba(45, 27, 46, 0.12);
-      border-radius: 15px;
-      box-shadow: 0 10px 24px -10px rgba(45, 27, 46, 0.22);
-    }
-
     /* Technical Spec Pills */
     .spec-pill {
       display: inline-flex;
@@ -209,9 +159,9 @@
       text-transform: uppercase;
       padding: 6px 13px;
       border-radius: 15px;
-      background: var(--stone);
+      background: rgba(208, 197, 183, 0.45);
       color: var(--plum);
-      border: 1px solid rgba(45, 27, 46, 0.1);
+      border: 1px solid rgba(36, 25, 35, 0.1);
       font-weight: 500;
     }
 
@@ -240,24 +190,24 @@
 
     /* Glassmorphic Request Sample Modal */
     .modal-backdrop {
-      background: rgba(45, 27, 46, 0.56);
+      background: rgba(36, 25, 35, 0.56);
       backdrop-filter: blur(12px);
       -webkit-backdrop-filter: blur(12px);
     }
 
     .modal-glass {
-      background: rgba(247, 245, 240, 0.96);
+      background: rgba(244, 240, 233, 0.96);
       backdrop-filter: blur(26px);
       -webkit-backdrop-filter: blur(26px);
-      border: 1px solid rgba(197, 168, 128, 0.42);
+      border: 1px solid rgba(180, 161, 122, 0.42);
       border-radius: 15px;
-      box-shadow: 0 34px 76px -18px rgba(45, 27, 46, 0.45);
+      box-shadow: 0 34px 76px -18px rgba(36, 25, 35, 0.45);
     }
 
     .deco-input {
       width: 100%;
       background: rgba(255, 255, 255, 0.9);
-      border: 1px solid rgba(45, 27, 46, 0.14);
+      border: 1px solid rgba(36, 25, 35, 0.14);
       border-radius: 15px;
       padding: 0.78rem 1rem;
       font-size: 0.875rem;
@@ -269,16 +219,18 @@
       outline: none;
       border-color: var(--brass);
       background: #FFFFFF;
-      box-shadow: 0 0 0 3px rgba(197, 168, 128, 0.22);
+      box-shadow: 0 0 0 3px rgba(180, 161, 122, 0.22);
     }
 
     /* Custom Scrollbar & Selection */
     ::-webkit-scrollbar {
       width: 8px;
     }
+
     ::-webkit-scrollbar-track {
       background: var(--ivory);
     }
+
     ::-webkit-scrollbar-thumb {
       background: var(--brass);
       border-radius: 15px;
@@ -290,157 +242,198 @@
     }
   </style>
 </head>
+
 <body class="bg-ivory text-charcoal antialiased">
 
   <!-- 1. Top 3px Champagne Brass Scroll Progress Bar -->
   <div id="scrollProgress" class="scroll-progress-bar" aria-hidden="true"></div>
 
-    <!-- Header / Navigation -->
-    <header class="fixed top-0 left-0 w-full z-50 glass-nav px-6 md:px-12 py-4 md:py-5 flex justify-between items-center transition-all duration-300" style="z-index: 1000 !important;">
-        <a href="index.html" class="flex items-center transition-opacity duration-300 hover:opacity-80 shrink-0" aria-label="The Deco House">
-            <img src="the_deco_house_logo_transparent.png" alt="The Deco House | Surfaces, Materials, Solutions" class="h-10 md:h-12 w-auto object-contain">
+  <!-- Header / Navigation -->
+  <header
+    class="fixed top-0 left-0 w-full z-50 glass-nav px-6 md:px-12 py-4 md:py-5 flex justify-between items-center transition-all duration-300"
+    style="z-index: 1000 !important;">
+    <a href="index.html" class="flex items-center transition-opacity duration-300 hover:opacity-80 shrink-0"
+      aria-label="The Deco House">
+      <img src="the_deco_house_logo_transparent.png" alt="The Deco House | Surfaces, Materials, Solutions"
+        class="h-10 md:h-12 w-auto object-contain" />
+    </a>
+    <nav
+      class="hidden md:flex gap-6 lg:gap-8 font-sans text-xs text-plum uppercase tracking-[0.12em] lg:tracking-[0.15em] font-medium items-center whitespace-nowrap">
+      <a href="index.html" class="hover:text-brass transition-colors duration-300">Home</a>
+      <a href="about.html" class="hover:text-brass transition-colors duration-300">About</a>
+      <div class="relative group">
+        <a href="products.html"
+          class="inline-flex items-center gap-1.5 hover:text-brass transition-colors duration-300">
+          <span>Products</span>
+          <svg class="w-3 h-3 transition-transform duration-300 group-hover:rotate-180" fill="none"
+            stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M19 9l-7 7-7-7" />
+          </svg>
         </a>
-        <nav class="hidden md:flex gap-6 lg:gap-8 font-sans text-xs text-plum uppercase tracking-[0.12em] lg:tracking-[0.15em] font-medium items-center whitespace-nowrap">
-            <a href="index.html" class="hover:text-brass transition-colors duration-300">Home</a>
-            <a href="about.html" class="hover:text-brass transition-colors duration-300">About</a>
-            <div class="relative group">
-                <a href="products.html" class="inline-flex items-center gap-1.5 hover:text-brass transition-colors duration-300">
-                    <span>Products</span>
-                    <svg class="w-3 h-3 transition-transform duration-300 group-hover:rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M19 9l-7 7-7-7"/></svg>
-                </a>
-                <div class="absolute left-1/2 -translate-x-1/2 top-full pt-3 opacity-0 invisible pointer-events-none group-hover:opacity-100 group-hover:visible group-hover:pointer-events-auto group-focus-within:opacity-100 group-focus-within:visible group-focus-within:pointer-events-auto transition-all duration-200 z-[1100]">
-                    <div class="w-72 bg-[#F4F0E9]/95 backdrop-blur-xl border border-brass/40 rounded-[15px] shadow-2xl p-2.5 flex flex-col gap-0.5 normal-case tracking-normal">
-                        <a href="products.html" class="flex items-center justify-between px-3.5 py-2 rounded-[10px] hover:bg-plum hover:text-ivory text-plum transition-colors">
-                            <span class="font-display text-xs font-semibold uppercase tracking-[0.14em]">All Products</span>
-                            <span class="text-[11px] text-brass">&rarr;</span>
-                        </a>
-                        <div class="h-[1px] bg-brass/25 my-1 mx-2"></div>
-                        <a href="products.html?category=laminates" class="px-3.5 py-2 rounded-[10px] hover:bg-plum/5 transition-colors group/item">
-                            <span class="block font-display text-xs font-semibold text-plum group-hover/item:text-brass">Laminate</span>
-                            <span class="block text-[10px] text-charcoal/60 truncate">Mikasa, Merino, Green Lam, Luminaq/SCS, KD, Ventura, Fenix</span>
-                        </a>
-                        <a href="products.html?category=veneers" class="px-3.5 py-2 rounded-[10px] hover:bg-plum/5 transition-colors group/item">
-                            <span class="block font-display text-xs font-semibold text-plum group-hover/item:text-brass">Veneer</span>
-                            <span class="block text-[10px] text-charcoal/60 truncate">Mikasa, Green, Alpi, Teak World, Timex</span>
-                        </a>
-                        <a href="products.html?category=plywood" class="px-3.5 py-2 rounded-[10px] hover:bg-plum/5 transition-colors group/item">
-                            <span class="block font-display text-xs font-semibold text-plum group-hover/item:text-brass">Plywood</span>
-                            <span class="block text-[10px] text-charcoal/60 truncate">Green Ply, Mikasa, Vanm, Teakworld, Birch Ply</span>
-                        </a>
-                        <a href="products.html?category=flooring" class="px-3.5 py-2 rounded-[10px] hover:bg-plum/5 transition-colors group/item">
-                            <span class="block font-display text-xs font-semibold text-plum group-hover/item:text-brass">Flooring</span>
-                            <span class="block text-[10px] text-charcoal/60 truncate">Laminated, Engineered, Deck, Pure Wood</span>
-                        </a>
-                        <a href="products.html?category=composite-panel" class="px-3.5 py-2 rounded-[10px] hover:bg-plum/5 transition-colors group/item">
-                            <span class="block font-display text-xs font-semibold text-plum group-hover/item:text-brass">Composite Panel</span>
-                            <span class="block text-[10px] text-charcoal/60 truncate">Aludecor</span>
-                        </a>
-                        <a href="products.html?category=nfc" class="px-3.5 py-2 rounded-[10px] hover:bg-plum/5 transition-colors group/item">
-                            <span class="block font-display text-xs font-semibold text-plum group-hover/item:text-brass">NFC</span>
-                            <span class="block text-[10px] text-charcoal/60 truncate">Vegawood</span>
-                        </a>
-                        <a href="products.html?category=louvers" class="px-3.5 py-2 rounded-[10px] hover:bg-plum/5 transition-colors group/item">
-                            <span class="block font-display text-xs font-semibold text-plum group-hover/item:text-brass">Louvers</span>
-                            <span class="block text-[10px] text-charcoal/60 truncate">Monoso, Ventura, Lunawood, Natwood</span>
-                        </a>
-                        <a href="products.html?category=specialty" class="px-3.5 py-2 rounded-[10px] hover:bg-plum/5 transition-colors group/item">
-                            <span class="block font-display text-xs font-semibold text-plum group-hover/item:text-brass">Boards &amp; Specialty</span>
-                            <span class="block text-[10px] text-charcoal/60 truncate">Valchromat, Viroc, Fundermax, Shera, Bison &amp; more</span>
-                        </a>
-                    </div>
-                </div>
-            </div>
-            <a href="solutions.html" class="hover:text-brass transition-colors duration-300">Solutions</a>
-            <a href="premium-collections.html" class="text-brass border-b border-brass pb-0.5 font-semibold">Premium Collections</a>
-            <a href="contact.html" class="hover:text-brass transition-colors duration-300">Contact</a>
-        </nav>
-        <button id="mobile-menu-btn" class="md:hidden text-plum p-1 focus:outline-none" aria-label="Toggle navigation menu">
-            <svg id="hamburger-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
-            <svg id="close-icon" class="hidden" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
-        </button>
-    </header>
-
-    <!-- Mobile Navigation Drawer -->
-    <div id="mobile-menu" class="fixed inset-0 top-[72px] bg-ivory/95 backdrop-blur-lg z-50 flex flex-col px-8 py-8 gap-4 md:hidden transition-all duration-300 opacity-0 pointer-events-none transform -translate-y-4 overflow-y-auto">
-        <a href="index.html" class="mobile-nav-link text-plum font-light hover:text-brass text-lg uppercase tracking-widest">Home</a>
-        <a href="about.html" class="mobile-nav-link text-plum font-light hover:text-brass text-lg uppercase tracking-widest">About</a>
-        <div class="flex flex-col gap-2">
-            <a href="products.html" class="mobile-nav-link text-plum font-light hover:text-brass text-lg uppercase tracking-widest">Products</a>
-            <div class="pl-4 flex flex-col gap-2 border-l border-brass/40 text-xs uppercase tracking-[0.16em] text-charcoal/75">
-                <a href="products.html?category=laminates" class="mobile-nav-link hover:text-brass py-0.5">Laminate</a>
-                <a href="products.html?category=veneers" class="mobile-nav-link hover:text-brass py-0.5">Veneer</a>
-                <a href="products.html?category=plywood" class="mobile-nav-link hover:text-brass py-0.5">Plywood</a>
-                <a href="products.html?category=flooring" class="mobile-nav-link hover:text-brass py-0.5">Flooring</a>
-                <a href="products.html?category=composite-panel" class="mobile-nav-link hover:text-brass py-0.5">Composite Panel</a>
-                <a href="products.html?category=nfc" class="mobile-nav-link hover:text-brass py-0.5">NFC</a>
-                <a href="products.html?category=louvers" class="mobile-nav-link hover:text-brass py-0.5">Louvers</a>
-                <a href="products.html?category=specialty" class="mobile-nav-link hover:text-brass py-0.5">Boards &amp; Specialty</a>
-            </div>
+        <div
+          class="absolute left-1/2 -translate-x-1/2 top-full pt-3 opacity-0 invisible pointer-events-none group-hover:opacity-100 group-hover:visible group-hover:pointer-events-auto group-focus-within:opacity-100 group-focus-within:visible group-focus-within:pointer-events-auto transition-all duration-200 z-[1100]">
+          <div
+            class="w-72 bg-[#F4F0E9]/95 backdrop-blur-xl border border-brass/40 rounded-[15px] shadow-2xl p-2.5 flex flex-col gap-0.5 normal-case tracking-normal">
+            <a href="products.html"
+              class="flex items-center justify-between px-3.5 py-2 rounded-[10px] hover:bg-plum hover:text-ivory text-plum transition-colors">
+              <span class="font-display text-xs font-semibold uppercase tracking-[0.14em]">All Products</span>
+              <span class="text-[11px] text-brass">&rarr;</span>
+            </a>
+            <div class="h-[1px] bg-brass/25 my-1 mx-2"></div>
+            <a href="products.html?category=laminates"
+              class="px-3.5 py-2 rounded-[10px] hover:bg-plum/5 transition-colors group/item">
+              <span
+                class="block font-display text-xs font-semibold text-plum group-hover/item:text-brass">Laminate</span>
+              <span class="block text-[10px] text-charcoal/60 truncate">Mikasa, Merino, Green Lam, Luminaq/SCS, KD,
+                Ventura, Fenix</span>
+            </a>
+            <a href="products.html?category=veneers"
+              class="px-3.5 py-2 rounded-[10px] hover:bg-plum/5 transition-colors group/item">
+              <span class="block font-display text-xs font-semibold text-plum group-hover/item:text-brass">Veneer</span>
+              <span class="block text-[10px] text-charcoal/60 truncate">Mikasa, Green, Alpi, Teak World, Timex</span>
+            </a>
+            <a href="products.html?category=plywood"
+              class="px-3.5 py-2 rounded-[10px] hover:bg-plum/5 transition-colors group/item">
+              <span
+                class="block font-display text-xs font-semibold text-plum group-hover/item:text-brass">Plywood</span>
+              <span class="block text-[10px] text-charcoal/60 truncate">Green Ply, Mikasa, Vanm, Teakworld, Birch
+                Ply</span>
+            </a>
+            <a href="products.html?category=flooring"
+              class="px-3.5 py-2 rounded-[10px] hover:bg-plum/5 transition-colors group/item">
+              <span
+                class="block font-display text-xs font-semibold text-plum group-hover/item:text-brass">Flooring</span>
+              <span class="block text-[10px] text-charcoal/60 truncate">Laminated, Engineered, Deck, Pure Wood</span>
+            </a>
+            <a href="products.html?category=composite-panel"
+              class="px-3.5 py-2 rounded-[10px] hover:bg-plum/5 transition-colors group/item">
+              <span class="block font-display text-xs font-semibold text-plum group-hover/item:text-brass">Composite
+                Panel</span>
+              <span class="block text-[10px] text-charcoal/60 truncate">Aludecor</span>
+            </a>
+            <a href="products.html?category=nfc"
+              class="px-3.5 py-2 rounded-[10px] hover:bg-plum/5 transition-colors group/item">
+              <span class="block font-display text-xs font-semibold text-plum group-hover/item:text-brass">NFC</span>
+              <span class="block text-[10px] text-charcoal/60 truncate">Vegawood</span>
+            </a>
+            <a href="products.html?category=louvers"
+              class="px-3.5 py-2 rounded-[10px] hover:bg-plum/5 transition-colors group/item">
+              <span
+                class="block font-display text-xs font-semibold text-plum group-hover/item:text-brass">Louvers</span>
+              <span class="block text-[10px] text-charcoal/60 truncate">Monoso, Ventura, Lunawood, Natwood</span>
+            </a>
+            <a href="products.html?category=specialty"
+              class="px-3.5 py-2 rounded-[10px] hover:bg-plum/5 transition-colors group/item">
+              <span class="block font-display text-xs font-semibold text-plum group-hover/item:text-brass">Boards &amp;
+                Specialty</span>
+              <span class="block text-[10px] text-charcoal/60 truncate">Valchromat, Viroc, Fundermax, Shera, Bison &amp;
+                more</span>
+            </a>
+          </div>
         </div>
-        <a href="solutions.html" class="mobile-nav-link text-plum font-light hover:text-brass text-lg uppercase tracking-widest">Solutions</a>
-        <a href="premium-collections.html" class="mobile-nav-link text-brass font-medium text-lg uppercase tracking-widest">Premium Collections</a>
-        <a href="contact.html" class="mobile-nav-link text-plum font-light hover:text-brass text-lg uppercase tracking-widest">Contact</a>
+      </div>
+      <a href="solutions.html" class="hover:text-brass transition-colors duration-300">Solutions</a>
+      <a href="premium-collections.html" class="text-brass border-b border-brass pb-0.5 font-semibold">Premium
+        Collections</a>
+      <a href="contact.html" class="hover:text-brass transition-colors duration-300">Contact</a>
+    </nav>
+    <button id="mobile-menu-btn" class="md:hidden text-plum p-1 focus:outline-none" aria-label="Toggle navigation menu">
+      <svg id="hamburger-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+        stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+        <line x1="3" y1="12" x2="21" y2="12"></line>
+        <line x1="3" y1="6" x2="21" y2="6"></line>
+        <line x1="3" y1="18" x2="21" y2="18"></line>
+      </svg>
+      <svg id="close-icon" class="hidden" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+        stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+        <line x1="18" y1="6" x2="6" y2="18"></line>
+        <line x1="6" y1="6" x2="18" y2="18"></line>
+      </svg>
+    </button>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div id="mobile-menu"
+    class="fixed inset-0 top-[72px] bg-ivory/95 backdrop-blur-lg z-50 flex flex-col px-8 py-8 gap-4 md:hidden transition-all duration-300 opacity-0 pointer-events-none transform -translate-y-4 overflow-y-auto">
+    <a href="index.html"
+      class="mobile-nav-link text-plum font-light hover:text-brass text-lg uppercase tracking-widest">Home</a>
+    <a href="about.html"
+      class="mobile-nav-link text-plum font-light hover:text-brass text-lg uppercase tracking-widest">About</a>
+    <div class="flex flex-col gap-2">
+      <a href="products.html"
+        class="mobile-nav-link text-plum font-light hover:text-brass text-lg uppercase tracking-widest">Products</a>
+      <div
+        class="pl-4 flex flex-col gap-2 border-l border-brass/40 text-xs uppercase tracking-[0.16em] text-charcoal/75">
+        <a href="products.html?category=laminates" class="mobile-nav-link hover:text-brass py-0.5">Laminate</a>
+        <a href="products.html?category=veneers" class="mobile-nav-link hover:text-brass py-0.5">Veneer</a>
+        <a href="products.html?category=plywood" class="mobile-nav-link hover:text-brass py-0.5">Plywood</a>
+        <a href="products.html?category=flooring" class="mobile-nav-link hover:text-brass py-0.5">Flooring</a>
+        <a href="products.html?category=composite-panel" class="mobile-nav-link hover:text-brass py-0.5">Composite
+          Panel</a>
+        <a href="products.html?category=nfc" class="mobile-nav-link hover:text-brass py-0.5">NFC</a>
+        <a href="products.html?category=louvers" class="mobile-nav-link hover:text-brass py-0.5">Louvers</a>
+        <a href="products.html?category=specialty" class="mobile-nav-link hover:text-brass py-0.5">Boards &amp;
+          Specialty</a>
+      </div>
     </div>
+    <a href="solutions.html"
+      class="mobile-nav-link text-plum font-light hover:text-brass text-lg uppercase tracking-widest">Solutions</a>
+    <a href="premium-collections.html"
+      class="mobile-nav-link text-brass font-medium text-lg uppercase tracking-widest">Premium Collections</a>
+    <a href="contact.html"
+      class="mobile-nav-link text-plum font-light hover:text-brass text-lg uppercase tracking-widest">Contact</a>
+  </div>
 
   <!-- 2. Minimalist Editorial Hero Section -->
-  <section id="heroSection" class="pt-32 md:pt-40 pb-12 px-5 md:px-8 overflow-hidden">
-    <div class="hero-parallax-content max-w-4xl mx-auto text-center will-change-transform">
+  <section id="heroSection" class="pt-36 md:pt-44 pb-16 md:pb-20 px-5 md:px-8 overflow-hidden relative">
+    <div
+      class="absolute inset-0 bg-[radial-gradient(#D0C5B7_1px,transparent_1px)] [background-size:28px_28px] opacity-35 pointer-events-none">
+    </div>
+    <div class="hero-parallax-content max-w-4xl mx-auto text-center relative z-10 will-change-transform">
       <p class="hero-anim text-[11px] sm:text-xs uppercase tracking-[0.32em] text-brass font-semibold mb-4">
         Curated Architectural Houses
       </p>
-      <h1 class="hero-anim font-display text-5xl sm:text-6xl md:text-7xl font-light tracking-[0.08em] text-plum uppercase leading-[1.04] mb-6">
+      <h1
+        class="hero-anim font-display text-5xl sm:text-6xl md:text-7xl font-light tracking-[0.08em] text-plum uppercase leading-[1.04] mb-6">
         PREMIUM
-        <span class="font-serif italic font-normal normal-case tracking-normal text-brass block sm:inline sm:ml-3">Collections</span>
+        <span
+          class="font-serif italic font-normal normal-case tracking-normal text-brass block sm:inline sm:ml-3">Collections</span>
       </h1>
-      <p class="hero-anim text-sm md:text-base text-charcoal/70 max-w-2xl mx-auto leading-relaxed font-light">
-        Ten distinguished international material houses curated by The Deco House—selected for tactile permanence, architectural restraint, and uncompromising technical performance.
+      <p class="hero-anim text-sm md:text-base text-charcoal/75 max-w-2xl mx-auto leading-relaxed font-light">
+        Ten distinguished international material houses curated by The Deco House—selected for tactile permanence,
+        architectural restraint, and uncompromising technical performance.
       </p>
     </div>
   </section>
 
-  <!-- 3. Sticky Quick-Jump Brand Index Bar -->
-  <div id="indexDock" class="index-dock sticky top-[72px] md:top-[88px] z-40 px-4 md:px-8 mb-16">
-    <div class="index-dock-inner max-w-6xl mx-auto px-3 py-2.5">
-      <div
-        id="brandIndexBar"
-        class="hero-anim flex items-center lg:justify-center gap-2 overflow-x-auto no-scrollbar py-0.5"
-        role="navigation"
-        aria-label="Premium Collection Brand Index"
-      >
-        <!-- Populated safely via DOM builder -->
-      </div>
-    </div>
-  </div>
-
-  <!-- 4. Alternating 12-Column Editorial Brand Showcases (10 Premium Brands) -->
+  <!-- 3. Alternating 12-Column Editorial Brand Showcases (10 Premium Brands) -->
   <main id="collectionsContainer" class="max-w-6xl mx-auto px-5 md:px-8 pb-24 space-y-24 md:space-y-32">
     <!-- Populated safely via DOM builder -->
   </main>
 
-  <!-- Flagship Specification Banner -->
-  <section class="py-24 px-6 md:px-12 bg-plum text-ivory border-t border-brass/25 relative overflow-hidden">
-    <div class="absolute -right-24 -bottom-24 w-96 h-96 rounded-full border border-brass/15 pointer-events-none">
-    </div>
+  <!-- Flagship Specification Concierge Banner (Architectural Ivory / Stone Beige Light Surface) -->
+  <section class="py-24 px-6 md:px-12 bg-stone/40 text-plum border-t border-brass/30 relative overflow-hidden">
+    <div class="absolute -right-24 -bottom-24 w-96 h-96 rounded-full border border-brass/20 pointer-events-none"></div>
     <div
       class="max-w-6xl mx-auto relative z-10 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-10">
       <div class="max-w-2xl">
-        <span class="text-xs font-sans uppercase tracking-[0.28em] text-brass font-medium block mb-3">Specification
+        <span class="text-xs font-sans uppercase tracking-[0.28em] text-brass font-semibold block mb-3">Specification
           Concierge</span>
-        <h2 class="font-display text-3xl md:text-5xl font-light leading-tight mb-4">
-          Curated Swatches for <span class="font-serif italic text-brass">Bespoke Commissions.</span>
+        <h2 class="font-display text-3xl md:text-5xl font-light leading-tight mb-4 text-plum">
+          Curated Swatches for <span class="font-serif italic text-brass font-normal">Bespoke Commissions.</span>
         </h2>
-        <p class="font-sans text-sm md:text-base text-ivory/75 font-light leading-relaxed">
+        <p class="font-sans text-sm md:text-base text-charcoal/80 font-light leading-relaxed">
           Request physical sample boards, architectural CAD details, and technical datasheets across Valchromat, Alpi,
           Sibu, Banker, Viroc, Smile, Holz, Fundermax, Fenix, and Abet.
         </p>
       </div>
       <div class="flex flex-wrap gap-4 shrink-0">
         <button type="button" id="openGeneralModalBtn"
-          class="px-8 py-4 rounded-[15px] bg-brass text-plum text-xs uppercase tracking-[0.18em] font-semibold hover:bg-ivory transition-colors duration-300 shadow-lg cursor-pointer">
+          class="px-8 py-4 rounded-[15px] bg-plum text-ivory text-xs uppercase tracking-[0.18em] font-semibold hover:bg-brass hover:text-plum transition-colors duration-300 shadow-lg cursor-pointer">
           Request Sample Box &rarr;
         </button>
         <a href="products.html"
-          class="px-8 py-4 rounded-[15px] border border-brass/50 text-ivory text-xs uppercase tracking-[0.18em] font-medium hover:bg-white/10 transition-colors duration-300">
+          class="px-8 py-4 rounded-[15px] border border-brass/70 bg-white/70 text-plum text-xs uppercase tracking-[0.18em] font-medium hover:bg-white transition-colors duration-300">
           Full Product Library
         </a>
       </div>
@@ -450,14 +443,13 @@
   <!-- Footer (Matches Home Page Identically) -->
   <footer id="siteFooter" class="bg-plum pt-28 pb-12 px-6 md:px-12 text-ivory border-t border-brass/15">
     <div class="max-w-7xl mx-auto">
-      <div
-        class="flex flex-col md:flex-row justify-between items-start gap-16 md:gap-0 pb-20 border-b border-brass/20">
+      <div class="flex flex-col md:flex-row justify-between items-start gap-16 md:gap-0 pb-20 border-b border-brass/20">
         <div class="w-full md:w-1/2 footer-reveal">
           <div class="mb-8">
             <a href="index.html" class="inline-block transition-opacity duration-300 hover:opacity-80"
               aria-label="The Deco House">
               <img loading="lazy" decoding="async" src="assets/the_deco_house_logo_dark.png"
-                alt="The Deco House | Surfaces, Materials, Solutions" class="h-11 md:h-14 w-auto object-contain">
+                alt="The Deco House | Surfaces, Materials, Solutions" class="h-11 md:h-14 w-auto object-contain" />
             </a>
           </div>
           <p class="font-sans text-ivory/70 max-w-sm font-light leading-relaxed">
@@ -501,20 +493,14 @@
   </footer>
 
   <!-- 5. Glassmorphic Request Sample Modal -->
-  <div
-    id="sampleModal"
+  <div id="sampleModal"
     class="modal-backdrop fixed inset-0 z-[1200] hidden items-center justify-center overflow-y-auto p-4 sm:p-6"
-    role="dialog"
-    aria-modal="true"
-    aria-labelledby="modalHeading"
-  >
-    <div id="modalPanel" data-lenis-prevent class="modal-glass max-h-full w-full max-w-lg overflow-y-auto p-6 sm:p-8 relative text-charcoal">
-      <button
-        type="button"
-        id="closeModalBtn"
+    role="dialog" aria-modal="true" aria-labelledby="modalHeading">
+    <div id="modalPanel" data-lenis-prevent
+      class="modal-glass max-h-full w-full max-w-lg overflow-y-auto p-6 sm:p-8 relative text-charcoal">
+      <button type="button" id="closeModalBtn"
         class="absolute top-5 right-5 w-9 h-9 flex items-center justify-center deco-radius bg-stone/85 text-plum hover:bg-plum hover:text-ivory transition-colors cursor-pointer"
-        aria-label="Close modal"
-      >
+        aria-label="Close modal">
         <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
           <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
         </svg>
@@ -534,53 +520,67 @@
 
       <form id="sampleForm" class="space-y-4">
         <div>
-          <label for="selectedBrandInput" class="block text-[11px] uppercase tracking-[0.14em] font-semibold text-plum/80 mb-1.5">
+          <label for="selectedBrandInput"
+            class="block text-[11px] uppercase tracking-[0.14em] font-semibold text-plum/80 mb-1.5">
             Selected Brand
           </label>
-          <input id="selectedBrandInput" name="brand" type="text" readonly class="deco-input font-medium text-plum bg-stone/70" />
+          <input id="selectedBrandInput" name="brand" type="text" readonly
+            class="deco-input font-medium text-plum bg-stone/70" />
         </div>
 
         <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
           <div>
-            <label for="clientName" class="block text-[11px] uppercase tracking-[0.14em] font-semibold text-plum/80 mb-1.5">
+            <label for="clientName"
+              class="block text-[11px] uppercase tracking-[0.14em] font-semibold text-plum/80 mb-1.5">
               Name
             </label>
             <input id="clientName" name="name" type="text" required placeholder="Ar. Meera Shah" class="deco-input" />
           </div>
           <div>
-            <label for="clientEmail" class="block text-[11px] uppercase tracking-[0.14em] font-semibold text-plum/80 mb-1.5">
+            <label for="clientEmail"
+              class="block text-[11px] uppercase tracking-[0.14em] font-semibold text-plum/80 mb-1.5">
               Email
             </label>
-            <input id="clientEmail" name="email" type="email" required placeholder="studio@architects.com" class="deco-input" />
+            <input id="clientEmail" name="email" type="email" required placeholder="studio@architects.com"
+              class="deco-input" />
           </div>
         </div>
 
         <div>
-          <label for="clientFirm" class="block text-[11px] uppercase tracking-[0.14em] font-semibold text-plum/80 mb-1.5">
+          <label for="clientFirm"
+            class="block text-[11px] uppercase tracking-[0.14em] font-semibold text-plum/80 mb-1.5">
             Firm / Project
           </label>
-          <input id="clientFirm" name="firm" type="text" placeholder="Studio Name or Project Reference" class="deco-input" />
+          <input id="clientFirm" name="firm" type="text" placeholder="Studio Name or Project Reference"
+            class="deco-input" />
         </div>
 
         <div>
-          <label for="clientNotes" class="block text-[11px] uppercase tracking-[0.14em] font-semibold text-plum/80 mb-1.5">
+          <label for="clientNotes"
+            class="block text-[11px] uppercase tracking-[0.14em] font-semibold text-plum/80 mb-1.5">
             Notes
           </label>
-          <textarea id="clientNotes" name="notes" rows="3" placeholder="Share required thicknesses, finishes, or sample box preferences..." class="deco-input resize-none"></textarea>
+          <textarea id="clientNotes" name="notes" rows="3"
+            placeholder="Share required thicknesses, finishes, or sample box preferences..."
+            class="deco-input resize-none"></textarea>
         </div>
 
         <!-- Inline Confirmation Banner -->
-        <div id="modalFeedback" class="hidden p-3.5 deco-radius bg-plum/10 border border-brass/50 text-xs text-plum leading-relaxed"></div>
+        <div id="modalFeedback"
+          class="hidden p-3.5 deco-radius bg-plum/10 border border-brass/50 text-xs text-plum leading-relaxed"></div>
 
-        <button
-          type="submit"
-          class="w-full py-3.5 bg-plum text-ivory text-xs uppercase tracking-[0.16em] font-semibold deco-radius hover:bg-brass hover:text-plum transition-colors duration-300 cursor-pointer"
-        >
+        <button type="submit"
+          class="w-full py-3.5 bg-plum text-ivory text-xs uppercase tracking-[0.16em] font-semibold deco-radius hover:bg-brass hover:text-plum transition-colors duration-300 cursor-pointer">
           Submit Sample Request &rarr;
         </button>
       </form>
     </div>
   </div>
+
+  <!-- GSAP 3.12.5, ScrollTrigger & Lenis 1.0.42 -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/gh/studio-freight/lenis@1.0.42/bundled/lenis.min.js"></script>
 
   <!-- Application Script: 10 Premium Brands, Safe DOM Builder, Lenis + GSAP ScrollTrigger -->
   <script>
@@ -593,32 +593,30 @@
       const premiumCollections = [
         {
           id: 'valchromat',
-          num: '01',
           shortName: 'Valchromat',
           name: 'Valchromat',
           origin: 'Portugal',
           tagline: 'Coloured-Through Wood Fibre Panels',
           description:
-            'Engineered in Portugal from sustainably harvested wood fibres infused throughout with organic dyes. Valchromat invites sculptural 3D CNC routing and exposed architectural edges without edge-banding, delivering rich, tactile depth.',
+            'An evolution of engineered MDF created by Investwood in Portugal, Valchromat\u00ae impregnates wood fibres throughout with organic dyes and special synthetic resins\u2014offering moisture resistance, load strength, and clean 3D CNC routing with exposed coloured edges.',
           pills: ['Coloured-Through', 'Moisture Resistant', 'CNC Routable'],
           specs: {
-            thickness: '8mm, 12mm, 16mm, 19mm, 30mm',
-            finish: 'Raw, Oiled, Waxed, or Matte Lacquered',
-            applications: 'Sculptural Wall Panelling, Bespoke Cabinetry, Millwork',
-            origin: 'Portugal (FSC Certified)',
+            thickness: '8mm, 12mm, 16mm, 19mm, 25mm, 30mm',
+            finish: 'Raw Matte, Oil-Waxed, or Clear Lacquer',
+            applications: '3D Feature Walls, Custom Millwork, Doors & Cabinetry',
+            origin: 'Portugal',
           },
           img: 'https://images.unsplash.com/photo-1600585154363-67eb9e2e2099?auto=format&fit=crop&w=1000&q=85',
         },
         {
           id: 'alpi',
-          num: '02',
           shortName: 'Alpi',
           name: 'Alpi',
           origin: 'Italy',
           tagline: 'Reconstituted Architectural Wood Veneers',
           description:
-            'Born from Italian design mastery, Alpi reconstituted wood veneers elevate natural timber into repeatable, defect-free architectural surfaces. Collaborating with renowned designers, Alpi unites FSC stewardship with bespoke grain artistry.',
-          pills: ['Italian Craft', 'FSC Certified', 'Repeatable Grain'],
+            'World leader in composite reconstituted wood veneer (ALPIlignum), ALPI breaks down and reassembles responsibly managed timber into customizable "Wood by Design" surfaces\u2014delivering FSC-certified, repeatable grain perfection with Italian craftsmanship.',
+          pills: ['ALPIlignum', 'FSC Certified', 'Wood by Design'],
           specs: {
             thickness: '0.6mm Veneer Sheets / Custom Pressed Panels',
             finish: 'Open-Pore Matte, Brushed, or Custom Lacquer',
@@ -629,17 +627,16 @@
         },
         {
           id: 'sibu',
-          num: '03',
           shortName: 'Sibu',
           name: 'Sibu',
           origin: 'Austria',
           tagline: '3D, Metallic & Designer Decorative Sheets',
           description:
-            'Crafted in Austria for statement interiors, Sibu Design transforms spatial surfaces with precision-embossed 3D geometries, brushed metallics, supple leather-looks, and mirror-effect sheets that capture and sculpt ambient light.',
-          pills: ['Austrian Design', '3D & Metallic', 'Statement Surfaces'],
+            'Manufactured in Austria for interior architecture and bespoke displays, Sibu Design specializes in PVC-free decorative sheets spanning SIBUGLAS high-gloss acrylic, Leather-Line, Structure-Line 3D thermoformed geometries, and mirror-finish Multistyle panels.',
+          pills: ['PVC-Free', 'SIBUGLAS & 3D', 'Austrian Design'],
           specs: {
-            thickness: '1.0mm – 3.5mm Lightweight Design Sheets',
-            finish: '3D Relief, Brushed Metal, Leather-Look, Mirror',
+            thickness: '1.0mm \u2013 3.5mm Lightweight Design Sheets',
+            finish: 'SIBUGLAS Acrylic, 3D Relief, Leather-Line, Multistyle Mirror',
             applications: 'Boutique Hospitality, Feature Columns, Luxury Retail',
             origin: 'Austria',
           },
@@ -647,13 +644,12 @@
         },
         {
           id: 'banker',
-          num: '04',
           shortName: 'Banker',
           name: 'Banker',
           origin: 'India / Global',
           tagline: 'Architectural Laminates & Luxury Surfacing',
           description:
-            'Banker curates refined architectural laminates and decorative surfacing engineered for contemporary residential and commercial spaces—balancing tactile realism, crisp chromatic depth, and dependable everyday resilience.',
+            'Banker curates refined architectural laminates and decorative surfacing engineered for contemporary residential and commercial spaces\u2014balancing tactile realism, crisp chromatic depth, and dependable everyday resilience.',
           pills: ['Architectural HPL', 'Tactile Finishes', 'High Durability'],
           specs: {
             thickness: '1.0mm / 1.25mm High-Pressure Laminate',
@@ -665,31 +661,29 @@
         },
         {
           id: 'viroc',
-          num: '05',
           shortName: 'Viroc',
           name: 'Viroc',
           origin: 'Portugal',
           tagline: 'Cement-Bonded Particle Boards',
           description:
-            'A Portuguese architectural composite that marries the raw, monolithic character of poured concrete with the lightweight workability of timber. Viroc delivers authentic tonal variations and fire-retardant mass for bold contemporary spaces.',
-          pills: ['Cement-Wood', 'Raw Concrete Look', 'Fire & Moisture Res.'],
+            'Produced in Portugal by Investwood, Viroc\u00ae is a compressed dry-mixture composite of pine wood particles and cement\u2014uniting timber flexibility and workability with cement strength, fire resistance, and authentic raw architectural character.',
+          pills: ['Cement-Bonded', 'Viroc\u00ae & A2', 'Fire & Moisture Res.'],
           specs: {
             thickness: '8mm, 12mm, 16mm, 19mm, 22mm',
-            finish: 'Raw Uncalibrated or Sanded Architectural Concrete',
-            applications: 'Monolithic Walls, Interior Flooring, Cladding & Furniture',
+            finish: 'Raw Uncalibrated, Sanded Architectural Concrete, V-Urban',
+            applications: 'Ventilated Facades, Monolithic Walls, Flooring & Furniture',
             origin: 'Portugal',
           },
           img: 'https://images.unsplash.com/photo-1600566752355-35792bedcfea?auto=format&fit=crop&w=1000&q=85',
         },
         {
           id: 'smile',
-          num: '06',
           shortName: 'Smile',
           name: 'Smile',
           origin: 'Global',
           tagline: 'Contemporary Architectural Surface Solutions',
           description:
-            'Smile delivers versatile, design-forward architectural surface solutions tailored for modern living and working environments—pairing curated neutral and expressive palettes with effortless maintenance and long-term surface integrity.',
+            'Smile delivers versatile, design-forward architectural surface solutions tailored for modern living and working environments\u2014pairing curated neutral and expressive palettes with effortless maintenance and long-term surface integrity.',
           pills: ['Modern Palette', 'Easy Maintenance', 'Versatile Core'],
           specs: {
             thickness: '1.0mm Decorative Sheets / Bespoke Panel Formats',
@@ -701,52 +695,49 @@
         },
         {
           id: 'holz',
-          num: '07',
           shortName: 'Holz',
           name: 'Holz',
-          origin: 'Global',
-          tagline: 'Solidwood Fluted Architectural Panels',
+          origin: 'India / UAE',
+          tagline: 'Solidwood Fluted & Synchronized Architectural Panels',
           description:
-            'Precision-milled from select solid timber, Holz fluted panels bring rhythmic verticality and dramatic shadow play to interior volumes. Designed for tactile warmth and seamless continuous runs across linear or curved feature walls.',
-          pills: ['Solidwood Fluted', 'Sculptural Shadow', 'Tactile Warmth'],
+            'Crafted using European panel technology, Holz delivers synchronized matte and high-gloss architectural panels alongside precision-milled fluted profiles\u2014bringing tactile warmth and sculptural shadow play to kitchens, wardrobes, and feature walls.',
+          pills: ['Fluted & Synchronized', 'European Tech', 'Tactile Warmth'],
           specs: {
-            thickness: '18mm – 24mm Precision-Milled Profiles',
-            finish: 'Natural Matte Oil on Oak, Walnut, Ash & Teak',
-            applications: 'Feature Walls, Curved Counters, Ceiling Accents',
-            origin: 'Global',
+            thickness: '18mm \u2013 24mm Precision-Milled Panels',
+            finish: 'Synchronized MR Grain, Super-Matte & Fluted Timber',
+            applications: 'Feature Walls, Custom Wardrobes, Kitchen Cabinetry',
+            origin: 'India / UAE',
           },
           img: 'https://images.unsplash.com/photo-1615874959474-d609969a20ed?auto=format&fit=crop&w=1000&q=85',
         },
         {
           id: 'fundermax',
-          num: '08',
           shortName: 'Fundermax',
           name: 'Fundermax',
           origin: 'Austria',
           tagline: 'Exterior & Interior Compact HPL Cladding',
           description:
-            'Engineered in Austria to withstand the harshest architectural environments, Fundermax compact HPL cladding offers double-hardened acrylic-polyurethane protection—delivering decades of UV stability, weather resistance, and crisp structural geometry.',
-          pills: ['Exterior Facade', 'UV & Weatherproof', 'Impact Resistant'],
+            'Engineered in Austria across Max Compact Exterior, Interior HPL, and m.look fire-protection boards, Fundermax features double-hardened acrylic-polyurethane protection for decades of UV stability, extreme weather resistance, and structural clarity.',
+          pills: ['Max Compact', 'Double-Hardened UV', 'm.look Fire Rated'],
           specs: {
             thickness: '6mm, 8mm, 10mm, 12mm Compact HPL',
             finish: 'NT Matte, Gloss, and Weather-Shielded Exterior',
-            applications: 'Ventilated Facades, Balconies, High-Traffic Interiors',
+            applications: 'Ventilated Facades, Balconies, Wet Rooms & Interiors',
             origin: 'Austria',
           },
           img: 'https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1000&q=85',
         },
         {
           id: 'fenix',
-          num: '09',
           shortName: 'Fenix',
           name: 'Fenix',
           origin: 'Italy',
           tagline: 'Super-Matte Nanotech Thermal-Healing Surfaces',
           description:
-            'Developed in Italy using proprietary next-generation acrylic resins, Fenix delivers an ultra-low light-reflecting super-matte surface that feels impossibly soft to the touch, resists fingerprints, and thermally heals micro-scratches.',
-          pills: ['Anti-Fingerprint', 'Thermal Healing', 'Super-Matte'],
+            'Developed in Italy by Arpa Industriale, FENIX NTM\u00ae and NTM\u00ae Bloom combine electron-beam cured acrylic resins with ultra-low light reflectivity\u2014offering a velvety soft-touch finish, fingerprint resistance, and thermal healing of micro-scratches.',
+          pills: ['FENIX NTM\u00ae & NTA\u00ae', 'Thermal Healing', 'Super-Matte'],
           specs: {
-            thickness: '0.9mm HPL / 10mm & 12mm Solid Core',
+            thickness: '0.9mm HPL / 10mm & 12mm Solid Core / X-KIN\u00ae Wall',
             finish: 'Electron-Beam Cured Nanotech Matte Acrylic',
             applications: 'Monolithic Kitchens, Minimalist Cabinetry, Workspaces',
             origin: 'Italy',
@@ -755,17 +746,16 @@
         },
         {
           id: 'abet',
-          num: '10',
           shortName: 'Abet',
           name: 'Abet',
           origin: 'Italy',
           tagline: 'Iconic Italian Decorative HPL Laminates',
           description:
-            'A cornerstone of Italian architectural culture for over six decades, Abet Laminati pairs avant-garde surface textures with extraordinary chromatic depth—empowering designers to specify expressive, durable HPL surfaces across any interior discipline.',
-          pills: ['Italian Heritage', 'Avant-Garde Textures', 'High-Pressure HPL'],
+            'Manufactured in Bra, Italy for over six decades in collaboration with iconic Italian architects, Abet Laminati unites avant-garde design with durable HPL, Stratificato structural panels, and celebrated tactile surfaces like the signature SEI texture.',
+          pills: ['Bra, Italy', 'SEI & Stratificato', 'High-Pressure HPL'],
           specs: {
-            thickness: '0.9mm – 1.2mm HPL / Stratificato Compact',
-            finish: 'Sei, Root, Soft, & Silk Architectural Finishes',
+            thickness: '0.9mm \u2013 1.2mm HPL / Stratificato Compact',
+            finish: 'SEI, Root, Soft, & Silk Architectural Finishes',
             applications: 'Bespoke Furniture, Wall Cladding, Hospitality Spaces',
             origin: 'Italy',
           },
@@ -774,10 +764,8 @@
       ];
 
       /* =====================================================================
-         2. SAFE DOM BUILDER (INDEX BAR + 10 EDITORIAL SHOWCASES)
+         2. SAFE DOM BUILDER (10 EDITORIAL SHOWCASES)
          ===================================================================== */
-      const indexDock = document.getElementById('indexDock');
-      const indexBarEl = document.getElementById('brandIndexBar');
       const collectionsEl = document.getElementById('collectionsContainer');
       const sampleModal = document.getElementById('sampleModal');
       const modalPanel = document.getElementById('modalPanel');
@@ -794,48 +782,13 @@
       }
 
       /**
-       * Builds the 10-brand sticky quick-jump index bar (brand names only, no numbers).
-       */
-      function buildIndexBar() {
-        const frag = document.createDocumentFragment();
-        premiumCollections.forEach((brand, idx) => {
-          const btn = createEl(
-            'button',
-            'index-pill font-display px-4 py-2 text-[11px] uppercase tracking-[0.14em] font-medium' +
-              (idx === 0 ? ' active' : ''),
-            brand.shortName
-          );
-          btn.type = 'button';
-          btn.dataset.target = 'brand-' + brand.id;
-
-          btn.addEventListener('click', () => {
-            const targetEl = document.getElementById('brand-' + brand.id);
-            if (!targetEl) return;
-            const stickyTop = Number.parseFloat(getComputedStyle(indexDock).top) || 0;
-            const offset = stickyTop + indexDock.offsetHeight + 24;
-            setActiveIndexPill(brand.id);
-            if (lenisInstance) {
-              lenisInstance.scrollTo(targetEl, { offset: -offset, duration: 1.05 });
-            } else {
-              const y = targetEl.getBoundingClientRect().top + window.scrollY - offset;
-              window.scrollTo({ top: y, behavior: 'smooth' });
-            }
-          });
-
-          frag.appendChild(btn);
-        });
-        indexBarEl.innerHTML = '';
-        indexBarEl.appendChild(frag);
-      }
-
-      /**
        * Builds all 10 alternating 12-column luxury editorial brand showcases.
        */
       function buildShowcases() {
         const frag = document.createDocumentFragment();
 
         premiumCollections.forEach((brand, index) => {
-          const isEven = index % 2 === 0; // Even indices: image left, content right
+          const isEven = index % 2 === 0;
 
           const article = createEl(
             'article',
@@ -862,21 +815,13 @@
           img.addEventListener(
             'error',
             function () {
-              this.src = 'https://placehold.co/900x700/EFECE6/2D1B2E?text=' + encodeURIComponent(brand.name);
+              this.src = 'https://placehold.co/900x700/D0C5B7/241923?text=' + encodeURIComponent(brand.name);
             },
             { once: true }
           );
 
           hoverWrap.appendChild(img);
           mediaFrame.appendChild(hoverWrap);
-
-          // Floating Glassmorphic Origin Badge
-          const badge = createEl(
-            'div',
-            'glass-badge absolute top-5 left-5 px-4 py-2 text-[11px] uppercase tracking-[0.2em] font-semibold text-plum z-10',
-            brand.num + ' / ' + brand.origin.toUpperCase()
-          );
-          mediaFrame.appendChild(badge);
           mediaCol.appendChild(mediaFrame);
 
           // --- EDITORIAL CONTENT COLUMN (5 cols on desktop) ---
@@ -885,11 +830,6 @@
             'lg:col-span-5 showcase-content-col flex flex-col ' + (isEven ? 'lg:order-2 lg:pl-2' : 'lg:order-1 lg:pr-2')
           );
 
-          const numTag = createEl(
-            'span',
-            'text-[11px] uppercase tracking-[0.28em] text-brass font-semibold mb-2',
-            'Collection ' + brand.num
-          );
           const title = createEl(
             'h2',
             'font-display text-3xl sm:text-4xl lg:text-[2.7rem] font-light tracking-tight text-plum leading-[1.08] mb-2',
@@ -901,7 +841,6 @@
             brand.tagline
           );
 
-          // Expanding Champagne Brass Hairline Divider
           const divider = createEl('div', 'brand-divider w-20 h-[1.5px] bg-brass mb-6 origin-left');
 
           const desc = createEl(
@@ -910,7 +849,6 @@
             brand.description
           );
 
-          // 3 Technical Spec Pills
           const pillsWrap = createEl('div', 'flex flex-wrap gap-2 mb-6');
           brand.pills.forEach((pillText) => {
             pillsWrap.appendChild(createEl('span', 'spec-pill', pillText));
@@ -982,7 +920,6 @@
             }
           });
 
-          // Request Sample CTA Button
           const ctaWrap = createEl('div', 'flex items-center gap-4');
           const sampleBtn = createEl(
             'button',
@@ -993,7 +930,6 @@
           sampleBtn.addEventListener('click', () => openSampleModal(brand.name + ' (' + brand.origin + ')'));
           ctaWrap.appendChild(sampleBtn);
 
-          contentCol.appendChild(numTag);
           contentCol.appendChild(title);
           contentCol.appendChild(tagline);
           contentCol.appendChild(divider);
@@ -1088,18 +1024,6 @@
       /* =====================================================================
          4. SYNCED LENIS + GSAP SCROLLTRIGGER CHOREOGRAPHY
          ===================================================================== */
-      function setActiveIndexPill(brandId) {
-        const pills = indexBarEl.querySelectorAll('.index-pill');
-        pills.forEach((pill) => {
-          const isActive = pill.dataset.target === 'brand-' + brandId;
-          pill.classList.toggle('active', isActive);
-          if (isActive && window.innerWidth < 1024) {
-            const pillLeft = pill.getBoundingClientRect().left - indexBarEl.getBoundingClientRect().left;
-            const centerOffset = (indexBarEl.clientWidth - pill.offsetWidth) / 2;
-            indexBarEl.scrollTo({ left: indexBarEl.scrollLeft + pillLeft - centerOffset, behavior: 'smooth' });
-          }
-        });
-      }
 
       // Mobile Navigation
       const mobileBtn = document.getElementById('mobile-menu-btn');
@@ -1129,7 +1053,6 @@
       });
 
       document.addEventListener('DOMContentLoaded', () => {
-        buildIndexBar();
         buildShowcases();
 
         const hasGSAP = typeof gsap !== 'undefined';
@@ -1171,7 +1094,6 @@
 
         try {
           if (hasGSAP && hasST) {
-            // 1. Top 3px Champagne Brass Scroll Progress Bar
             gsap.to('#scrollProgress', {
               scaleX: 1,
               ease: 'none',
@@ -1183,7 +1105,6 @@
               },
             });
 
-            // 2. Staggered Hero Entrance
             gsap.from('.hero-anim', {
               y: 28,
               opacity: 0,
@@ -1192,7 +1113,6 @@
               ease: 'power3.out',
             });
 
-            // 3. Subtle Hero Scroll Parallax
             gsap.to('.hero-parallax-content', {
               y: -44,
               opacity: 0.25,
@@ -1205,35 +1125,15 @@
               },
             });
 
-            // 4. Sticky Index Bar Stuck Glass State
-            ScrollTrigger.create({
-              trigger: '#heroSection',
-              start: () => 'bottom ' + getComputedStyle(indexDock).top,
-              onEnter: () => indexDock.classList.add('is-stuck'),
-              onLeaveBack: () => indexDock.classList.remove('is-stuck'),
-            });
-
-            // 5. Alternating Brand Showcase Entrances, Scrubbed Parallax & Active Index Tracking
             const isDesktop = () => window.innerWidth >= 1024;
 
             gsap.utils.toArray('.brand-showcase').forEach((showcase) => {
-              const brandId = showcase.dataset.brandId;
               const isLeft = showcase.dataset.direction === 'left';
               const mediaCol = showcase.querySelector('.showcase-media-col');
               const contentCol = showcase.querySelector('.showcase-content-col');
               const divider = showcase.querySelector('.brand-divider');
               const parallaxImg = showcase.querySelector('.showcase-parallax-img');
 
-              // Active state tracking for sticky 10-brand index bar
-              ScrollTrigger.create({
-                trigger: showcase,
-                start: 'top 52%',
-                end: 'bottom 48%',
-                onEnter: () => setActiveIndexPill(brandId),
-                onEnterBack: () => setActiveIndexPill(brandId),
-              });
-
-              // Alternating entrance animation
               const tl = gsap.timeline({
                 scrollTrigger: {
                   trigger: showcase,
@@ -1263,7 +1163,6 @@
                   '-=0.55'
                 );
 
-              // Scrubbed inner image parallax (yPercent: -10 to 10) isolated from hover zoom
               if (parallaxImg) {
                 gsap.fromTo(
                   parallaxImg,
@@ -1290,4 +1189,5 @@
     })();
   </script>
 </body>
+
 </html>

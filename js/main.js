@@ -86,21 +86,26 @@ document.addEventListener('DOMContentLoaded', () => {
     if (typeof gsap !== 'undefined') {
         // Hero Timeline Setup
         const tl = gsap.timeline();
-        
-        gsap.set('.gs-title', { y: 50, opacity: 0 });
-        gsap.set('.gs-subtitle', { y: 20, opacity: 0 });
-        gsap.set('.gs-line', { width: 0 });
-        gsap.set('.gs-hero-img', { scale: 1, opacity: 0 });
-        gsap.set('.gs-bg-scale', { scaleY: 0 });
-        gsap.set('.gs-reveal', { y: -20, opacity: 0 });
 
-        // Hero Sequence
-        tl.to('.gs-bg-scale', { scaleY: 1, duration: 1.2, ease: 'power4.inOut' })
-          .to('.gs-reveal', { y: 0, opacity: 1, duration: 0.8, ease: 'power2.out', stagger: 0.1 }, '-=0.6')
-          .to('.gs-hero-img', { scale: 1, opacity: 1, duration: 1.2, ease: 'power3.out' }, '-=0.8')
-          .to('.gs-title', { y: 0, opacity: 1, duration: 1, ease: 'power3.out' }, '-=1')
-          .to('.gs-subtitle', { y: 0, opacity: 1, duration: 0.8, ease: 'power2.out' }, '-=0.6')
-          .to('.gs-line', { width: 96, duration: 0.8, ease: 'power2.out' }, '-=0.4');
+        if (document.querySelector('.gs-title')) {
+            gsap.set('.gs-title', { y: 50, opacity: 0 });
+            gsap.set('.gs-subtitle', { y: 20, opacity: 0 });
+            gsap.set('.gs-line', { width: 0 });
+            gsap.set('.gs-hero-img', { scale: 1, opacity: 0 });
+            gsap.set('.gs-bg-scale', { scaleY: 0 });
+            gsap.set('.gs-reveal', { y: -20, opacity: 0 });
+
+            // Hero Sequence
+            tl.to('.gs-bg-scale', { scaleY: 1, duration: 1.2, ease: 'power4.inOut' })
+              .to('.gs-reveal', { y: 0, opacity: 1, duration: 0.8, ease: 'power2.out', stagger: 0.1 }, '-=0.6')
+              .to('.gs-hero-img', { scale: 1, opacity: 1, duration: 1.2, ease: 'power3.out' }, '-=0.8')
+              .to('.gs-title', { y: 0, opacity: 1, duration: 1, ease: 'power3.out' }, '-=1')
+              .to('.gs-subtitle', { y: 0, opacity: 1, duration: 0.8, ease: 'power2.out' }, '-=0.6')
+              .to('.gs-line', { width: 96, duration: 0.8, ease: 'power2.out' }, '-=0.4');
+        } else if (document.querySelector('.gs-reveal')) {
+            gsap.set('.gs-reveal', { y: -20, opacity: 0 });
+            tl.to('.gs-reveal', { y: 0, opacity: 1, duration: 0.8, ease: 'power2.out', stagger: 0.1 });
+        }
 
         // Fade up standard elements on scroll (once: true prevents constant repaint lag)
         if (typeof ScrollTrigger !== 'undefined') {
@@ -204,6 +209,37 @@ document.addEventListener('DOMContentLoaded', () => {
                 });
             });
         });
+    }
+
+    // 8. Interactive Before & After Scrubber
+    const scrubberContainer = document.querySelector('.scrubber-container');
+    const scrubberBefore = document.querySelector('.scrubber-before');
+    const scrubberHandle = document.querySelector('.scrubber-handle');
+
+    if (scrubberContainer && scrubberBefore && scrubberHandle) {
+        const updateScrubber = (clientX) => {
+            const rect = scrubberContainer.getBoundingClientRect();
+            const x = clientX - rect.left;
+            const pct = Math.max(0, Math.min(100, (x / rect.width) * 100));
+            scrubberBefore.style.clipPath = `polygon(0 0, ${pct}% 0, ${pct}% 100%, 0 100%)`;
+            scrubberHandle.style.left = `${pct}%`;
+        };
+
+        scrubberContainer.addEventListener('mousedown', (e) => {
+            updateScrubber(e.clientX);
+        });
+
+        scrubberContainer.addEventListener('mousemove', (e) => {
+            updateScrubber(e.clientX);
+        });
+
+        scrubberContainer.addEventListener('touchstart', (e) => {
+            if (e.touches.length > 0) updateScrubber(e.touches[0].clientX);
+        }, { passive: true });
+
+        scrubberContainer.addEventListener('touchmove', (e) => {
+            if (e.touches.length > 0) updateScrubber(e.touches[0].clientX);
+        }, { passive: true });
     }
 
     // Direct Email Dispatch for Sample Request Form

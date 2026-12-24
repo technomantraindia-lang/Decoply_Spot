@@ -257,91 +257,159 @@
 
   <div id="scrollProgress" class="scroll-progress-bar" aria-hidden="true"></div>
 
-    <!-- Header / Navigation -->
-    <header class="fixed top-0 left-0 w-full z-50 glass-nav px-6 md:px-12 py-4 md:py-5 flex justify-between items-center transition-all duration-300" style="z-index: 1000 !important;">
-        <a href="index.html" class="flex items-center transition-opacity duration-300 hover:opacity-80 shrink-0" aria-label="The Deco House">
-            <img src="the_deco_house_logo_transparent.png" alt="The Deco House | Surfaces, Materials, Solutions" class="h-10 md:h-12 w-auto object-contain">
+  <!-- Header / Navigation -->
+  <header
+    class="fixed top-0 left-0 w-full z-50 glass-nav px-6 md:px-12 py-4 md:py-5 flex justify-between items-center transition-all duration-300"
+    style="z-index: 1000 !important;">
+    <a href="index.html" class="flex items-center transition-opacity duration-300 hover:opacity-80 shrink-0"
+      aria-label="The Deco House">
+      <img src="the_deco_house_logo_transparent.png" alt="The Deco House | Surfaces, Materials, Solutions"
+        class="h-10 md:h-12 w-auto object-contain">
+    </a>
+    <nav
+      class="hidden md:flex gap-6 lg:gap-8 font-inter text-xs text-plum uppercase tracking-[0.12em] lg:tracking-[0.15em] font-medium items-center whitespace-nowrap">
+      <a href="index.html" class="hover:text-champagne transition-colors duration-300">Home</a>
+      <a href="about.html" class="hover:text-champagne transition-colors duration-300">About</a>
+      <div class="relative group">
+        <a href="products.html"
+          class="inline-flex items-center gap-1.5 text-champagne border-b border-champagne pb-0.5 font-semibold">
+          <span>Products</span>
+          <svg class="w-3 h-3 transition-transform duration-300 group-hover:rotate-180" fill="none"
+            stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M19 9l-7 7-7-7" />
+          </svg>
         </a>
-        <nav class="hidden md:flex gap-6 lg:gap-8 font-inter text-xs text-plum uppercase tracking-[0.12em] lg:tracking-[0.15em] font-medium items-center whitespace-nowrap">
-            <a href="index.html" class="hover:text-champagne transition-colors duration-300">Home</a>
-            <a href="about.html" class="hover:text-champagne transition-colors duration-300">About</a>
-            <div class="relative group">
-                <a href="products.html" class="inline-flex items-center gap-1.5 text-champagne border-b border-champagne pb-0.5 font-semibold">
-                    <span>Products</span>
-                    <svg class="w-3 h-3 transition-transform duration-300 group-hover:rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M19 9l-7 7-7-7"/></svg>
-                </a>
-                <div class="absolute left-1/2 -translate-x-1/2 top-full pt-3 opacity-0 invisible pointer-events-none group-hover:opacity-100 group-hover:visible group-hover:pointer-events-auto group-focus-within:opacity-100 group-focus-within:visible group-focus-within:pointer-events-auto transition-all duration-200 z-[1100]">
-                    <div class="w-72 bg-[#F4F0E9]/95 backdrop-blur-xl border border-champagne/40 rounded-[15px] shadow-2xl p-2.5 flex flex-col gap-0.5 normal-case tracking-normal">
-                        <a href="products.html" class="flex items-center justify-between px-3.5 py-2 rounded-[10px] hover:bg-plum hover:text-ivory text-plum transition-colors">
-                            <span class="font-manrope text-xs font-semibold uppercase tracking-[0.14em]">All Products</span>
-                            <span class="text-[11px] text-champagne">&rarr;</span>
-                        </a>
-                        <div class="h-[1px] bg-champagne/25 my-1 mx-2"></div>
-                        <a href="products.html?category=laminates" class="px-3.5 py-2 rounded-[10px] hover:bg-plum/5 transition-colors group/item">
-                            <span class="block font-manrope text-xs font-semibold text-plum group-hover/item:text-champagne">Laminate</span>
-                            <span class="block text-[10px] text-charcoal/60 truncate">Mikasa, Merino, Green Lam, Luminaq/SCS, KD, Ventura, Fenix</span>
-                        </a>
-                        <a href="products.html?category=veneers" class="px-3.5 py-2 rounded-[10px] hover:bg-plum/5 transition-colors group/item">
-                            <span class="block font-manrope text-xs font-semibold text-plum group-hover/item:text-champagne">Veneer</span>
-                            <span class="block text-[10px] text-charcoal/60 truncate">Mikasa, Green, Alpi, Teak World, Timex</span>
-                        </a>
-                        <a href="products.html?category=plywood" class="px-3.5 py-2 rounded-[10px] hover:bg-plum/5 transition-colors group/item">
-                            <span class="block font-manrope text-xs font-semibold text-plum group-hover/item:text-champagne">Plywood</span>
-                            <span class="block text-[10px] text-charcoal/60 truncate">Green Ply, Mikasa, Vanm, Teakworld, Birch Ply</span>
-                        </a>
-                        <a href="products.html?category=flooring" class="px-3.5 py-2 rounded-[10px] hover:bg-plum/5 transition-colors group/item">
-                            <span class="block font-manrope text-xs font-semibold text-plum group-hover/item:text-champagne">Flooring</span>
-                            <span class="block text-[10px] text-charcoal/60 truncate">Laminated, Engineered, Deck, Pure Wood</span>
-                        </a>
-                        <a href="products.html?category=composite-panel" class="px-3.5 py-2 rounded-[10px] hover:bg-plum/5 transition-colors group/item">
-                            <span class="block font-manrope text-xs font-semibold text-plum group-hover/item:text-champagne">Composite Panel</span>
-                            <span class="block text-[10px] text-charcoal/60 truncate">Aludecor</span>
-                        </a>
-                        <a href="products.html?category=nfc" class="px-3.5 py-2 rounded-[10px] hover:bg-plum/5 transition-colors group/item">
-                            <span class="block font-manrope text-xs font-semibold text-plum group-hover/item:text-champagne">NFC</span>
-                            <span class="block text-[10px] text-charcoal/60 truncate">Vegawood</span>
-                        </a>
-                        <a href="products.html?category=louvers" class="px-3.5 py-2 rounded-[10px] hover:bg-plum/5 transition-colors group/item">
-                            <span class="block font-manrope text-xs font-semibold text-plum group-hover/item:text-champagne">Louvers</span>
-                            <span class="block text-[10px] text-charcoal/60 truncate">Monoso, Ventura, Lunawood, Natwood</span>
-                        </a>
-                        <a href="products.html?category=specialty" class="px-3.5 py-2 rounded-[10px] hover:bg-plum/5 transition-colors group/item">
-                            <span class="block font-manrope text-xs font-semibold text-plum group-hover/item:text-champagne">Boards &amp; Specialty</span>
-                            <span class="block text-[10px] text-charcoal/60 truncate">Valchromat, Viroc, Fundermax, Shera, Bison &amp; more</span>
-                        </a>
-                    </div>
-                </div>
-            </div>
-            <a href="solutions.html" class="hover:text-champagne transition-colors duration-300">Solutions</a>
-            <a href="premium-collections.html" class="hover:text-champagne transition-colors duration-300">Premium Collections</a>
-            <a href="contact.html" class="hover:text-champagne transition-colors duration-300">Contact</a>
-        </nav>
-        <button id="mobile-menu-btn" class="md:hidden text-plum p-1 focus:outline-none" aria-label="Toggle navigation menu">
-            <svg id="hamburger-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
-            <svg id="close-icon" class="hidden" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
-        </button>
-    </header>
-
-    <!-- Mobile Navigation Drawer -->
-    <div id="mobile-menu" class="fixed inset-0 top-[72px] bg-ivory/95 backdrop-blur-lg z-40 flex flex-col px-8 py-8 gap-4 md:hidden transition-all duration-300 opacity-0 pointer-events-none transform -translate-y-4 overflow-y-auto">
-        <a href="index.html" class="mobile-nav-link text-plum font-light hover:text-champagne text-lg uppercase tracking-widest">Home</a>
-        <a href="about.html" class="mobile-nav-link text-plum font-light hover:text-champagne text-lg uppercase tracking-widest">About</a>
-        <div class="flex flex-col gap-2">
-            <a href="products.html" class="mobile-nav-link text-champagne font-medium text-lg uppercase tracking-widest">Products</a>
-            <div class="pl-4 flex flex-col gap-2 border-l border-champagne/40 text-xs uppercase tracking-[0.16em] text-charcoal/75">
-                <a href="products.html?category=laminates" class="mobile-nav-link hover:text-champagne py-0.5">Laminate</a>
-                <a href="products.html?category=veneers" class="mobile-nav-link hover:text-champagne py-0.5">Veneer</a>
-                <a href="products.html?category=plywood" class="mobile-nav-link hover:text-champagne py-0.5">Plywood</a>
-                <a href="products.html?category=flooring" class="mobile-nav-link hover:text-champagne py-0.5">Flooring</a>
-                <a href="products.html?category=composite-panel" class="mobile-nav-link hover:text-champagne py-0.5">Composite Panel</a>
-                <a href="products.html?category=nfc" class="mobile-nav-link hover:text-champagne py-0.5">NFC</a>
-                <a href="products.html?category=louvers" class="mobile-nav-link hover:text-champagne py-0.5">Louvers</a>
-                <a href="products.html?category=specialty" class="mobile-nav-link hover:text-champagne py-0.5">Boards &amp; Specialty</a>
-            </div>
+        <div
+          class="absolute left-1/2 -translate-x-1/2 top-full pt-3 opacity-0 invisible pointer-events-none group-hover:opacity-100 group-hover:visible group-hover:pointer-events-auto group-focus-within:opacity-100 group-focus-within:visible group-focus-within:pointer-events-auto transition-all duration-200 z-[1100]">
+          <div
+            class="w-72 bg-[#F4F0E9]/95 backdrop-blur-xl border border-champagne/40 rounded-[15px] shadow-2xl p-2.5 flex flex-col gap-0.5 normal-case tracking-normal">
+            <a href="products.html"
+              class="flex items-center justify-between px-3.5 py-2 rounded-[10px] hover:bg-plum hover:text-ivory text-plum transition-colors">
+              <span class="font-manrope text-xs font-semibold uppercase tracking-[0.14em]">All Products</span>
+              <span class="text-[11px] text-champagne">&rarr;</span>
+            </a>
+            <div class="h-[1px] bg-champagne/25 my-1 mx-2"></div>
+            <a href="products.html?category=laminates"
+              class="px-3.5 py-2 rounded-[10px] hover:bg-plum/5 transition-colors group/item">
+              <span
+                class="block font-manrope text-xs font-semibold text-plum group-hover/item:text-champagne">Laminate</span>
+              <span class="block text-[10px] text-charcoal/60 truncate">Mikasa, Merino, Green Lam, Luminaq/SCS, KD,
+                Ventura, Fenix</span>
+            </a>
+            <a href="products.html?category=veneers"
+              class="px-3.5 py-2 rounded-[10px] hover:bg-plum/5 transition-colors group/item">
+              <span
+                class="block font-manrope text-xs font-semibold text-plum group-hover/item:text-champagne">Veneer</span>
+              <span class="block text-[10px] text-charcoal/60 truncate">Mikasa, Green, Alpi, Teak World, Timex</span>
+            </a>
+            <a href="products.html?category=plywood"
+              class="px-3.5 py-2 rounded-[10px] hover:bg-plum/5 transition-colors group/item">
+              <span
+                class="block font-manrope text-xs font-semibold text-plum group-hover/item:text-champagne">Plywood</span>
+              <span class="block text-[10px] text-charcoal/60 truncate">Green Ply, Mikasa, Vanm, Teakworld, Birch
+                Ply</span>
+            </a>
+            <a href="products.html?category=flooring"
+              class="px-3.5 py-2 rounded-[10px] hover:bg-plum/5 transition-colors group/item">
+              <span
+                class="block font-manrope text-xs font-semibold text-plum group-hover/item:text-champagne">Flooring</span>
+              <span class="block text-[10px] text-charcoal/60 truncate">Laminated, Engineered, Deck, Pure Wood</span>
+            </a>
+            <a href="products.html?category=composite-panel"
+              class="px-3.5 py-2 rounded-[10px] hover:bg-plum/5 transition-colors group/item">
+              <span class="block font-manrope text-xs font-semibold text-plum group-hover/item:text-champagne">Composite
+                Panel</span>
+              <span class="block text-[10px] text-charcoal/60 truncate">Aludecor</span>
+            </a>
+            <a href="products.html?category=nfc"
+              class="px-3.5 py-2 rounded-[10px] hover:bg-plum/5 transition-colors group/item">
+              <span
+                class="block font-manrope text-xs font-semibold text-plum group-hover/item:text-champagne">NFC</span>
+              <span class="block text-[10px] text-charcoal/60 truncate">Vegawood</span>
+            </a>
+            <a href="products.html?category=louvers"
+              class="px-3.5 py-2 rounded-[10px] hover:bg-plum/5 transition-colors group/item">
+              <span
+                class="block font-manrope text-xs font-semibold text-plum group-hover/item:text-champagne">Louvers</span>
+              <span class="block text-[10px] text-charcoal/60 truncate">Monoso, Ventura, Lunawood, Natwood</span>
+            </a>
+            <a href="products.html?category=specialty"
+              class="px-3.5 py-2 rounded-[10px] hover:bg-plum/5 transition-colors group/item">
+              <span class="block font-manrope text-xs font-semibold text-plum group-hover/item:text-champagne">Boards
+                &amp; Specialty</span>
+              <span class="block text-[10px] text-charcoal/60 truncate">Valchromat, Viroc, Fundermax, Shera, Bison &amp;
+                more</span>
+            </a>
+          </div>
         </div>
-        <a href="solutions.html" class="mobile-nav-link text-plum font-light hover:text-champagne text-lg uppercase tracking-widest">Solutions</a>
-        <a href="premium-collections.html" class="mobile-nav-link text-plum font-light hover:text-champagne text-lg uppercase tracking-widest">Premium Collections</a>
-        <a href="contact.html" class="mobile-nav-link text-plum font-light hover:text-champagne text-lg uppercase tracking-widest">Contact</a>
+      </div>
+      <a href="solutions.html" class="hover:text-champagne transition-colors duration-300">Solutions</a>
+      <a href="premium-collections.html" class="hover:text-champagne transition-colors duration-300">Premium
+        Collections</a>
+      <a href="contact.html" class="hover:text-champagne transition-colors duration-300">Contact</a>
+    </nav>
+    <button id="mobile-menu-btn" class="md:hidden text-plum p-1 focus:outline-none" aria-label="Toggle navigation menu">
+      <svg id="hamburger-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+        stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+        <line x1="3" y1="12" x2="21" y2="12"></line>
+        <line x1="3" y1="6" x2="21" y2="6"></line>
+        <line x1="3" y1="18" x2="21" y2="18"></line>
+      </svg>
+      <svg id="close-icon" class="hidden" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+        stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+        <line x1="18" y1="6" x2="6" y2="18"></line>
+        <line x1="6" y1="6" x2="18" y2="18"></line>
+      </svg>
+    </button>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div id="mobile-menu"
+    class="fixed inset-0 top-[72px] bg-ivory/95 backdrop-blur-lg z-40 flex flex-col px-8 py-8 gap-4 md:hidden transition-all duration-300 opacity-0 pointer-events-none transform -translate-y-4 overflow-y-auto">
+    <a href="index.html"
+      class="mobile-nav-link text-plum font-light hover:text-champagne text-lg uppercase tracking-widest">Home</a>
+    <a href="about.html"
+      class="mobile-nav-link text-plum font-light hover:text-champagne text-lg uppercase tracking-widest">About</a>
+    <div class="flex flex-col gap-2">
+      <a href="products.html"
+        class="mobile-nav-link text-champagne font-medium text-lg uppercase tracking-widest">Products</a>
+      <div
+        class="pl-4 flex flex-col gap-2 border-l border-champagne/40 text-xs uppercase tracking-[0.16em] text-charcoal/75">
+        <a href="products.html?category=laminates" class="mobile-nav-link hover:text-champagne py-0.5">Laminate</a>
+        <a href="products.html?category=veneers" class="mobile-nav-link hover:text-champagne py-0.5">Veneer</a>
+        <a href="products.html?category=plywood" class="mobile-nav-link hover:text-champagne py-0.5">Plywood</a>
+        <a href="products.html?category=flooring" class="mobile-nav-link hover:text-champagne py-0.5">Flooring</a>
+        <a href="products.html?category=composite-panel" class="mobile-nav-link hover:text-champagne py-0.5">Composite
+          Panel</a>
+        <a href="products.html?category=nfc" class="mobile-nav-link hover:text-champagne py-0.5">NFC</a>
+        <a href="products.html?category=louvers" class="mobile-nav-link hover:text-champagne py-0.5">Louvers</a>
+        <a href="products.html?category=specialty" class="mobile-nav-link hover:text-champagne py-0.5">Boards &amp;
+          Specialty</a>
+      </div>
+    </div>
+    <a href="solutions.html"
+      class="mobile-nav-link text-plum font-light hover:text-champagne text-lg uppercase tracking-widest">Solutions</a>
+    <a href="premium-collections.html"
+      class="mobile-nav-link text-plum font-light hover:text-champagne text-lg uppercase tracking-widest">Premium
+      Collections</a>
+    <a href="contact.html"
+      class="mobile-nav-link text-plum font-light hover:text-champagne text-lg uppercase tracking-widest">Contact</a>
+  </div>
+
+  <!-- Centered Editorial Hero -->
+  <section id="heroSection" class="pt-36 md:pt-44 pb-10 px-5 md:px-8 overflow-hidden">
+    <div class="hero-parallax-content max-w-4xl mx-auto text-center will-change-transform">
+      <p class="hero-anim text-[11px] sm:text-xs uppercase tracking-[0.3em] text-champagne font-semibold mb-4">
+        Curated Architectural Material Library
+      </p>
+      <h1
+        class="hero-anim font-manrope text-5xl sm:text-6xl md:text-7xl font-light tracking-[0.12em] text-plum uppercase leading-[1.05] mb-5">
+        Products
+      </h1>
+      <p class="hero-anim text-sm md:text-base text-charcoal/70 max-w-2xl mx-auto leading-relaxed font-light">
+        Discover our complete portfolio across Laminates, Veneers, Plywood, Flooring, Composite Panels, NFC, Louvers,
+        and Boards &amp; Specialty surfaces for seamless residential, hospitality, and commercial specification.
+      </p>
     </div>
   </section>
 
@@ -509,16 +577,16 @@
           title: 'Laminates',
           subtitle: 'High-pressure, anti-fingerprint, and tactile decorative laminates from leading global manufacturers.',
           items: [
-            { name: 'Mikasa', origin: 'India', desc: 'Refined matte, woodgrain, and stone-inspired high-pressure laminates tailored for contemporary interiors.', tags: ['Mikasa Laminate', 'HPL', 'Anti-Bacterial'], img: 'https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=700&q=80' },
-            { name: 'Merino', origin: 'Global', desc: 'Versatile decorative laminates combining high surface resilience with curated architectural palettes.', tags: ['Merinolam', 'High Gloss', 'Suede Matte'], img: 'https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=700&q=80' },
-            { name: 'Greenlam', origin: 'Global', desc: 'Comprehensive architectural laminate collection featuring synchronized textures, rich solids, and metallics.', tags: ['Green Lam', 'Scratch Resistant', '1mm / 1.25mm'], img: 'https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=700&q=80' },
-            { name: 'Luminaq / SCS', origin: 'Global', desc: 'Luminous acrylic surfaces and contemporary decorative HPL finishes engineered for sleek cabinetry and feature elevations.', tags: ['Luminaq', 'SCS Laminate', 'Scratch Guard'], img: 'https://images.unsplash.com/photo-1600585152220-90363fe7e115?auto=format&fit=crop&w=700&q=80' },
-            { name: 'KD', origin: 'India', desc: 'Curated interior laminate finishes delivering clean aesthetics and dependable everyday surface performance.', tags: ['KD Laminate', 'Matte & Suede', 'Interior Grade'], img: 'https://images.unsplash.com/photo-1600210491892-03d54c0aaf87?auto=format&fit=crop&w=700&q=80' },
-            { name: 'Ventura', origin: 'Global', desc: 'Designer architectural laminates and specialty surface textures curated for bespoke millwork and feature panelling.', tags: ['Architectural', 'Tactile Finish'], img: 'https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=700&q=80' },
-            { name: 'Fenix', origin: 'Italy', desc: 'Super-matte nanotech surface featuring thermal healing of micro-scratches and a velvety soft-touch finish.', tags: ['Anti-Fingerprint', 'Thermal Healing'], img: 'https://images.unsplash.com/photo-1600566753376-12c8ab7fb75b?auto=format&fit=crop&w=700&q=80' },
-            { name: 'Abet Laminati', origin: 'Italy', desc: 'Iconic Italian decorative laminates celebrated worldwide for design innovation and expressive tactile relief.', tags: ['Italian Design', 'HPL'], img: 'https://images.unsplash.com/photo-1600585154526-990dced4db0d?auto=format&fit=crop&w=700&q=80' },
-            { name: 'Decomica - Formica', origin: 'Global', desc: 'Timeless architectural laminates engineered for high-traffic commercial and luxury residential spaces.', tags: ['Impact Resistant', 'Classic Range'], img: 'https://images.unsplash.com/photo-1600573472591-ee6b68d14c68?auto=format&fit=crop&w=700&q=80' },
-            { name: 'Acrymica', origin: 'Global', desc: 'Mirror-like acrylic laminate sheets delivering deep optical gloss and long-term UV colour stability.', tags: ['High Gloss', 'UV Stable'], img: 'https://images.unsplash.com/photo-1600607687644-c7171b42498f?auto=format&fit=crop&w=700&q=80' },
+            { name: 'Mikasa', origin: 'India', desc: 'A Greenlam Industries brand offering decorative high-pressure laminates in 0.7mm to 1.25mm thicknesses, including MattX fingerprint-resistant, Meta Luxe, Raso, and Unicore collections.', tags: ['Mikasa Laminate', 'HPL', 'MattX'], img: 'https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=700&q=80' },
+            { name: 'Merino', origin: 'Global', desc: 'One of the world\u2019s leading HPL manufacturers offering MR+ micro-scratch resistant, high-gloss, fingerprint-resistant, and Imagino digital laminates.', tags: ['Merinolam', 'MR+ Scratch Guard', 'Suede Matte'], img: 'https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=700&q=80' },
+            { name: 'Greenlam', origin: 'Global', desc: 'Global surfacing specialist producing decorative HPL, AFX anti-fingerprint surfaces, compact panels, and fire-retardant architectural laminates.', tags: ['Green Lam', 'AFX Anti-Fingerprint', '1mm / 1.25mm'], img: 'https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=700&q=80' },
+            { name: 'Luminaq / SCS', origin: 'Global', desc: 'Luminous acrylic decorative laminates and green-certified surface finishes engineered for crisp cabinetry and modern architectural elevations.', tags: ['Luminaq', 'SCS Laminate', 'Scratch Guard'], img: 'https://images.unsplash.com/photo-1600585152220-90363fe7e115?auto=format&fit=crop&w=700&q=80' },
+            { name: 'KD', origin: 'Taiwan / Global', desc: 'Keding (KD) eco-friendly ECO+ laminates offered in Solid Core, Dark Core, and Pure Core series for seamless curves and heavy-traffic interiors.', tags: ['KD ECO+', 'Pure Core', 'Solid Core'], img: 'https://images.unsplash.com/photo-1600210491892-03d54c0aaf87?auto=format&fit=crop&w=700&q=80' },
+            { name: 'Ventura', origin: 'Global', desc: 'Ventura International architectural laminates spanning Probook, Vivid Collezione, Luxe Leather, Amber Wood, Marble & Stone, and Metlam ranges.', tags: ['Probook', 'Luxe Leather'], img: 'https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=700&q=80' },
+            { name: 'Fenix', origin: 'Italy', desc: 'Created by Arpa Industriale in Italy, FENIX NTM\u00ae smart nanotech matte surfaces resist fingerprints and thermally heal superficial micro-scratches.', tags: ['FENIX NTM\u00ae', 'Thermal Healing'], img: 'https://images.unsplash.com/photo-1600566753376-12c8ab7fb75b?auto=format&fit=crop&w=700&q=80' },
+            { name: 'Abet Laminati', origin: 'Italy', desc: 'Based in Bra, Italy, Abet Laminati pioneers avant-garde HPL surfaces, Stratificato structural panels, and iconic tactile textures like SEI.', tags: ['Italian Design', 'SEI Finish'], img: 'https://images.unsplash.com/photo-1600585154526-990dced4db0d?auto=format&fit=crop&w=700&q=80' },
+            { name: 'Decomica - Formica', origin: 'Global', desc: 'Featuring Formica Group\u2014inventors of high-pressure laminate in 1913\u2014pairing timeless woodgrains, stones, and tactile commercial durability.', tags: ['Formica HPL', 'Wear Resistant'], img: 'https://images.unsplash.com/photo-1600573472591-ee6b68d14c68?auto=format&fit=crop&w=700&q=80' },
+            { name: 'Acrymica', origin: 'India', desc: 'Polymer-paper and acrylic surface laminates by Praveedh D\u00e9cor engineered for UV stability, scratch resistance, glass-like gloss, and super-matte touch.', tags: ['Polymer Acrylic', 'UV Stable'], img: 'https://images.unsplash.com/photo-1600607687644-c7171b42498f?auto=format&fit=crop&w=700&q=80' },
           ],
         },
         {
@@ -527,11 +595,11 @@
           title: 'Veneer',
           subtitle: 'Exotic natural wood species and precision-reconstituted architectural veneers for bespoke warmth.',
           items: [
-            { name: 'Mikasa', origin: 'Global', desc: 'Handpicked Mikasa Decowood natural veneers sourced globally, celebrating organic grain depth and character.', tags: ['Natural Wood', 'Exotic Species'], img: 'https://images.unsplash.com/photo-1615873968403-89e068629265?auto=format&fit=crop&w=700&q=80' },
-            { name: 'Green', origin: 'India', desc: 'Architectural natural wood veneers calibrated for rich tone consistency across luxury cabinetry and wall panelling.', tags: ['Natural Veneer', 'Architectural Grade'], img: 'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=700&q=80' },
-            { name: 'Alpi', origin: 'Italy', desc: 'World-renowned reconstituted wood veneers offering repeatable grain perfection and ecological stewardship.', tags: ['Italian Craft', 'FSC Certified'], img: 'https://images.unsplash.com/photo-1615529182904-14819c35db37?auto=format&fit=crop&w=700&q=80' },
-            { name: 'Teak World', origin: 'India', desc: 'Rich, warm teak and select hardwood veneers curated for timeless architectural joinery and panelling.', tags: ['Premium Teak', 'Natural Grain'], img: 'https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=700&q=80' },
-            { name: 'Timex', origin: 'India', desc: 'Precision-sliced decorative timber veneers engineered for refined interior joinery, doors, and feature walls.', tags: ['Decorative Veneer', 'Fine Grain'], img: 'https://images.unsplash.com/photo-1616137466211-f939a420be84?auto=format&fit=crop&w=700&q=80' },
+            { name: 'Mikasa', origin: 'Global', desc: 'Handpicked Mikasa Decowood natural veneers sourced worldwide, pairing exotic wood grain depth with calibrated architectural pressing.', tags: ['Natural Wood', 'Exotic Species'], img: 'https://images.unsplash.com/photo-1615873968403-89e068629265?auto=format&fit=crop&w=700&q=80' },
+            { name: 'Green', origin: 'India', desc: 'Greenply decorative natural and engineered veneers crafted for rich tone consistency across luxury cabinetry, doors, and wall panelling.', tags: ['Greenply Veneer', 'Architectural Grade'], img: 'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=700&q=80' },
+            { name: 'Alpi', origin: 'Italy', desc: 'World leader in reconstituted wood veneer (ALPIlignum), transforming responsibly managed timber into customizable, FSC-certified Wood by Design surfaces.', tags: ['ALPIlignum', 'FSC Certified'], img: 'https://images.unsplash.com/photo-1615529182904-14819c35db37?auto=format&fit=crop&w=700&q=80' },
+            { name: 'Teak World', origin: 'India', desc: 'Specialist purveyor of Burmese and plantation teak along with select natural hardwood veneers tailored for bespoke residential joinery.', tags: ['Premium Teak', 'Natural Grain'], img: 'https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=700&q=80' },
+            { name: 'Timex', origin: 'India', desc: 'Drawing on 40+ years from Timex Group India, Timex Veneer produces decorative architectural veneers, textured timber surfaces, and wood-weaving finishes.', tags: ['Timex Veneer', 'Textured Timber'], img: 'https://images.unsplash.com/photo-1616137466211-f939a420be84?auto=format&fit=crop&w=700&q=80' },
           ],
         },
         {
@@ -540,11 +608,11 @@
           title: 'Plywood',
           subtitle: 'High-density architectural plywood engineered for structural stability, moisture resistance, and lasting millwork.',
           items: [
-            { name: 'Green Ply', origin: 'India', desc: 'Calibrated, zero-emission architectural plywood offering superior screw-holding strength and dimensional precision.', tags: ['BWP Grade', 'Calibrated'], img: 'https://images.unsplash.com/photo-1610701596007-11502861dcfa?auto=format&fit=crop&w=700&q=80' },
-            { name: 'Mikasa', origin: 'India', desc: 'Precision-engineered Mikasa Ply crafted for luxury cabinetry and distortion-free large-format wall panelling.', tags: ['Moisture Resistant', 'Zero Core Gap'], img: 'https://images.unsplash.com/photo-1589939705384-5185137a7f0f?auto=format&fit=crop&w=700&q=80' },
-            { name: 'Vanm', origin: 'India', desc: 'Dependable Vanmply structural plywood delivering uniform thickness and smooth face veneers for clean laminations.', tags: ['IS:710 Grade', 'High Density'], img: 'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=700&q=80' },
-            { name: 'Teakworld', origin: 'India', desc: 'Select-grade hardwood plywood engineered for heavy-duty interior architecture and bespoke furniture.', tags: ['Hardwood Core', 'Termite Proof'], img: 'https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=700&q=80' },
-            { name: 'Birch Ply', origin: 'Europe / Global', desc: 'Multi-ply architectural Baltic birch panels renowned for clean exposed edges, high load strength, and CNC precision.', tags: ['Multi-Ply Core', 'CNC Ready'], img: 'https://images.unsplash.com/photo-1546484396-fb3fc6f95f98?auto=format&fit=crop&w=700&q=80' },
+            { name: 'Green Ply', origin: 'India', desc: 'Flagship structural and decorative plywood from Greenply Industries, delivering zero-emission calibrated cores and reliable boiling-water-proof strength.', tags: ['BWP Grade', 'Zero Emission'], img: 'https://images.unsplash.com/photo-1610701596007-11502861dcfa?auto=format&fit=crop&w=700&q=80' },
+            { name: 'Mikasa', origin: 'India', desc: 'Precision-calibrated Mikasa Ply by Greenlam Industries built for zero core-gap stability across luxury wardrobes and full-height panelling.', tags: ['Moisture Resistant', 'Zero Core Gap'], img: 'https://images.unsplash.com/photo-1589939705384-5185137a7f0f?auto=format&fit=crop&w=700&q=80' },
+            { name: 'Vanm', origin: 'India', desc: 'VANM Ply structural and marine-grade architectural plywood delivering uniform thickness calibration and smooth faces for precision laminations.', tags: ['VANM Ply', 'Calibrated Core'], img: 'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=700&q=80' },
+            { name: 'Teakworld', origin: 'India', desc: 'High-density hardwood plywood from The Teak World engineered for heavy-duty interior joinery, doors, and bespoke furniture carcasses.', tags: ['Hardwood Core', 'Termite Proof'], img: 'https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=700&q=80' },
+            { name: 'Birch Ply', origin: 'Europe / Global', desc: 'Multi-ply Baltic birch architectural boards featuring clean exposed layered edges, exceptional load rigidity, and CNC routing accuracy.', tags: ['Multi-Ply Core', 'CNC Ready'], img: 'https://images.unsplash.com/photo-1546484396-fb3fc6f95f98?auto=format&fit=crop&w=700&q=80' },
           ],
         },
         {
@@ -556,31 +624,31 @@
             {
               heading: 'Laminated',
               items: [
-                { name: 'Quick-Step', origin: 'Belgium', desc: 'Industry-leading laminate flooring featuring HydroSeal waterproof joints and realistic timber embossing.', tags: ['Laminated', 'Waterproof'], img: 'https://images.unsplash.com/photo-1581858726788-75bc0f6a952d?auto=format&fit=crop&w=700&q=80' },
-                { name: 'Inovar', origin: 'Malaysia', desc: 'High-density HDF laminated flooring engineered to withstand tropical humidity, abrasion, and heavy footfall.', tags: ['Laminated', 'Termite Resistant'], img: 'https://images.unsplash.com/photo-1600585154084-4e5fe7c39198?auto=format&fit=crop&w=700&q=80' },
-                { name: 'Green Ply', origin: 'India', desc: 'Precision-locked architectural laminated floor planks balancing acoustic comfort and enduring grain finishes.', tags: ['Laminated', 'AC4 / AC5'], img: 'https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=700&q=80' },
-                { name: 'Action - Tesa', origin: 'India', desc: 'High-density HDF laminated flooring designed for fast click-lock installation and clean residential interiors.', tags: ['Laminated', 'HDF Core'], img: 'https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=700&q=80' },
+                { name: 'Quick-Step', origin: 'Belgium', desc: 'Belgian flooring innovator combining realistic embossed timber planks with Scratch Guard surfaces and HydroSeal 100% waterproof bevels.', tags: ['Laminated', 'HydroSeal'], img: 'https://images.unsplash.com/photo-1581858726788-75bc0f6a952d?auto=format&fit=crop&w=700&q=80' },
+                { name: 'Inovar', origin: 'Malaysia', desc: 'Water-resistant, termite-resistant, and wear-tested HDF laminated flooring crafted in Malaysia for tropical climate durability.', tags: ['Laminated', 'Termite Resistant'], img: 'https://images.unsplash.com/photo-1600585154084-4e5fe7c39198?auto=format&fit=crop&w=700&q=80' },
+                { name: 'Green Ply', origin: 'India', desc: 'Precision-locked architectural laminated wooden flooring calibrated for acoustic comfort and everyday residential resilience.', tags: ['Laminated', 'AC4 / AC5'], img: 'https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=700&q=80' },
+                { name: 'Action - Tesa', origin: 'India', desc: 'Action TESA high-density HDF laminated wooden flooring engineered with interlocking click profiles for swift, clean interior installations.', tags: ['Laminated', 'HDF Core'], img: 'https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=700&q=80' },
               ],
             },
             {
               heading: 'Engineered Flooring',
               items: [
-                { name: 'Mikasa', origin: 'India', desc: 'Multi-layer real hardwood engineered planks offering dimensional stability and timeless natural timber character.', tags: ['Engineered', 'Real Hardwood'], img: 'https://images.unsplash.com/photo-1615873968403-89e068629265?auto=format&fit=crop&w=700&q=80' },
-                { name: 'Quick-Step', origin: 'Belgium', desc: 'Precision-milled European engineered timber flooring with protective matte lacquers and seamless bevels.', tags: ['Engineered', 'European Oak'], img: 'https://images.unsplash.com/photo-1581858726788-75bc0f6a952d?auto=format&fit=crop&w=700&q=80' },
-                { name: 'Inovar', origin: 'Malaysia', desc: 'Multi-ply engineered wood flooring engineered for climate stability across luxury residential and hospitality suites.', tags: ['Engineered', 'Click System'], img: 'https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=700&q=80' },
+                { name: 'Mikasa', origin: 'India', desc: 'Real hardwood top-layer engineered wood floors by Greenlam pairing multi-ply dimensional stability with genuine natural timber character.', tags: ['Engineered', 'Real Hardwood'], img: 'https://images.unsplash.com/photo-1615873968403-89e068629265?auto=format&fit=crop&w=700&q=80' },
+                { name: 'Quick-Step', origin: 'Belgium', desc: 'Precision-milled European engineered wood planks featuring protective matte lacquers, Wood For Life edge sealing, and Uniclic joints.', tags: ['Engineered', 'European Oak'], img: 'https://images.unsplash.com/photo-1581858726788-75bc0f6a952d?auto=format&fit=crop&w=700&q=80' },
+                { name: 'Inovar', origin: 'Malaysia', desc: 'Multi-layer hybrid engineered timber flooring engineered for warm natural grain and humidity stability in residential and hospitality suites.', tags: ['Engineered', 'Climate Stable'], img: 'https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=700&q=80' },
               ],
             },
             {
               heading: 'Deck',
               items: [
-                { name: 'Inovar', origin: 'Malaysia', desc: 'Weather-resistant WPC and outdoor architectural decking built for poolside terraces, patios, and sky lounges.', tags: ['Deck', 'WPC Outdoor'], img: 'https://images.unsplash.com/photo-1600585154084-4e5fe7c39198?auto=format&fit=crop&w=700&q=80' },
-                { name: 'Ventura', origin: 'Global', desc: 'Architectural exterior decking profiles offering natural timber warmth, slip resistance, and UV durability.', tags: ['Deck', 'UV Stable'], img: 'https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=700&q=80' },
+                { name: 'Inovar', origin: 'Malaysia', desc: 'Weather-resistant WPC and outdoor architectural decking profiles built for terraces, poolside patios, and open-air hospitality lounges.', tags: ['Deck', 'WPC Outdoor'], img: 'https://images.unsplash.com/photo-1600585154084-4e5fe7c39198?auto=format&fit=crop&w=700&q=80' },
+                { name: 'Ventura', origin: 'Global', desc: 'Ventura Legnodeck exterior WPC decking delivering realistic timber texture, high slip resistance, and UV-stable outdoor longevity.', tags: ['Legnodeck', 'UV Stable'], img: 'https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=700&q=80' },
               ],
             },
             {
               heading: 'Pure Wood',
               items: [
-                { name: 'Inovar', origin: 'Malaysia', desc: 'Solid pure-wood timber planks celebrating authentic grain, richness, and enduring refinishable longevity.', tags: ['Pure Wood', 'Solid Timber'], img: 'https://images.unsplash.com/photo-1546484396-fb3fc6f95f98?auto=format&fit=crop&w=700&q=80' },
+                { name: 'Inovar', origin: 'Malaysia', desc: 'Solid pure-wood timber planks celebrating authentic grain richness, natural warmth, and multi-generational refinishable longevity.', tags: ['Pure Wood', 'Solid Timber'], img: 'https://images.unsplash.com/photo-1546484396-fb3fc6f95f98?auto=format&fit=crop&w=700&q=80' },
               ],
             },
           ],
@@ -591,7 +659,7 @@
           title: 'Composite Panel',
           subtitle: 'Architectural aluminium and metal composite panels engineered for sharp facades and clean elevations.',
           items: [
-            { name: 'Aludecor', origin: 'India', desc: 'Premium metal composite panels designed for crisp contemporary architectural facades, canopies, and corporate elevations.', tags: ['Metal ACP', 'Fire Retardant', 'Facade Grade'], img: 'https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=700&q=80' },
+            { name: 'Aludecor', origin: 'India', desc: 'India\u2019s leading manufacturer of architectural Metal and Aluminium Composite Panels (ACP), offering FR-grade exterior cladding and signature facade finishes.', tags: ['Metal ACP', 'Fire Retardant', 'Facade Grade'], img: 'https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=700&q=80' },
           ],
         },
         {
@@ -600,7 +668,7 @@
           title: 'NFC',
           subtitle: 'Eco-engineered, 100% waterproof and termite-proof woodless natural fibre composite boards.',
           items: [
-            { name: 'Vegawood', origin: 'India', desc: 'Zero-wood Natural Fibre Composite (NFC) panels crafted from agricultural fibres—waterproof, termite-proof, and VOC-free for kitchens, wardrobes, and architectural partitions.', tags: ['NFC Board', 'Waterproof', 'Zero Termite'], img: 'https://images.unsplash.com/photo-1600585154363-67eb9e2e2099?auto=format&fit=crop&w=700&q=80' },
+            { name: 'Vegawood', origin: 'India', desc: 'Wood-free Natural Fibre Composite (NFC) panels engineered from agricultural husks and polymers\u2014100% waterproof, termite-proof, and VOC-free for kitchens and partitions.', tags: ['NFC Board', 'Waterproof', 'Zero Termite'], img: 'https://images.unsplash.com/photo-1600585154363-67eb9e2e2099?auto=format&fit=crop&w=700&q=80' },
           ],
         },
         {
@@ -609,31 +677,41 @@
           title: 'Louvers',
           subtitle: 'Sculptural interior and exterior louver battens bringing rhythm, solar shading, and warmth to facades and walls.',
           items: [
-            { name: 'Monoso', origin: 'Global', desc: 'Minimalist architectural louver profiles crafted for rhythmic interior feature walls and contemporary spatial detailing.', tags: ['Interior Louvers', 'Modern Finish'], img: 'https://images.unsplash.com/photo-1600607688969-a5bfcd646154?auto=format&fit=crop&w=700&q=80' },
-            { name: 'Ventura', origin: 'Global', desc: 'Architectural timber and composite louver systems offering clean shadow lines for ceilings, partitions, and elevations.', tags: ['Linear Profiles', 'Architectural'], img: 'https://images.unsplash.com/photo-1616137466211-f939a420be84?auto=format&fit=crop&w=700&q=80' },
-            { name: 'Lunawood', origin: 'Finland', desc: 'Sustainably produced Nordic ThermoWood® louvers—chemical-free, dimensionally stable real timber for exterior facades and interiors.', tags: ['ThermoWood', 'Nordic Timber'], img: 'https://images.unsplash.com/photo-1615874959474-d609969a20ed?auto=format&fit=crop&w=700&q=80' },
-            { name: 'Natwood', origin: 'Global', desc: 'Thermally modified real wood louvers and solid planks delivering high weather resistance and rich natural grain.', tags: ['Thermo Ash & Oak', 'Weatherproof'], img: 'https://images.unsplash.com/photo-1618220179428-22790b461013?auto=format&fit=crop&w=700&q=80' },
+            { name: 'Monoso', origin: 'India', desc: 'Mineral composite and bamboo-fibre architectural louvers crafted for rhythmic interior feature walls, fluted accents, and warm ceiling detailing.', tags: ['Fluted Louvers', 'Mineral Composite'], img: 'https://images.unsplash.com/photo-1600607688969-a5bfcd646154?auto=format&fit=crop&w=700&q=80' },
+            { name: 'Ventura', origin: 'Global', desc: 'Ventura Wood Louvers, Modern Louvers, Interart fluted profiles, and Legnoklad exterior WPC cladding engineered for interior and elevation rhythm.', tags: ['Interart & Legnoklad', 'Architectural'], img: 'https://images.unsplash.com/photo-1616137466211-f939a420be84?auto=format&fit=crop&w=700&q=80' },
+            { name: 'Lunawood', origin: 'Finland', desc: 'Finnish Nordic ThermoWood\u00ae cladding and batten louvers thermally modified using only heat and steam for chemical-free outdoor dimensional stability.', tags: ['ThermoWood\u00ae', 'Finland'], img: 'https://images.unsplash.com/photo-1615874959474-d609969a20ed?auto=format&fit=crop&w=700&q=80' },
+            { name: 'Natwood', origin: 'India / Global', desc: 'Thermowood and engineered exterior cladding battens curated via Luxewood India for weatherproof dimensional stability and rich natural timber tone.', tags: ['Thermowood', 'Weatherproof'], img: 'https://images.unsplash.com/photo-1618220179428-22790b461013?auto=format&fit=crop&w=700&q=80' },
           ],
         },
         {
           id: 'specialty',
-          eyebrow: 'h) Architectural Boards, Acoustics & Specialty',
+          eyebrow: 'h) Architectural Boards & Specialty',
           title: 'Boards & Specialty Surfaces',
-          subtitle: 'Additional curated boards, flexible stone, architectural films, and specialist finishes (see also Premium Collections & Solutions).',
-          items: [
-            { name: 'Valchromat', origin: 'Portugal', desc: 'Wood fibre panels coloured throughout with organic dyes, ideal for 3D CNC routing and exposed architectural edges.', tags: ['Coloured-Through', 'Moisture Resistant'], img: 'https://images.unsplash.com/photo-1600585154363-67eb9e2e2099?auto=format&fit=crop&w=700&q=80' },
-            { name: 'Viroc', origin: 'Portugal', desc: 'Composite cement-bonded particle board pairing raw concrete aesthetics with timber workability.', tags: ['Cement-Wood', 'Raw Concrete'], img: 'https://images.unsplash.com/photo-1600566752355-35792bedcfea?auto=format&fit=crop&w=700&q=80' },
-            { name: 'Fundermax', origin: 'Austria', desc: 'High-pressure compact exterior and interior panels engineered for extreme weather and UV resistance.', tags: ['Exterior Facade', 'UV Resistant'], img: 'https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=700&q=80' },
-            { name: 'Shera', origin: 'Thailand', desc: 'Fibre cement planks and architectural boards replicating warm timber with zero rot or termite vulnerability.', tags: ['Fibre Cement', 'Weatherproof'], img: 'https://images.unsplash.com/photo-1600585152915-d208bec867a1?auto=format&fit=crop&w=700&q=80' },
-            { name: 'Bison Panel', origin: 'India', desc: 'Cement-bonded particle boards delivering fire resistance, acoustic mass, and structural strength.', tags: ['Fire Resistant', 'Structural'], img: 'https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=700&q=80' },
-            { name: 'Sences Akustik', origin: 'Global', desc: 'Architectural acoustic slat panels blending refined wood aesthetics with certified NRC sound absorption.', tags: ['Acoustic Solution', 'NRC Rated'], img: 'https://images.unsplash.com/photo-1618220179428-22790b461013?auto=format&fit=crop&w=700&q=80' },
-            { name: 'Holz', origin: 'Global', desc: 'Solidwood fluted panels precision-milled for sculptural shadow play and tactile feature walls.', tags: ['Solidwood Fluted', '3D Texture'], img: 'https://images.unsplash.com/photo-1615874959474-d609969a20ed?auto=format&fit=crop&w=700&q=80' },
-            { name: 'Sibu Design', origin: 'Austria', desc: 'Luxury 3D, metallic, leather, and mirror-effect decorative sheets crafted for statement interiors.', tags: ['Austrian Design', '3D Surfaces'], img: 'https://images.unsplash.com/photo-1618219908412-a29a1bb7b86e?auto=format&fit=crop&w=700&q=80' },
-            { name: 'Flexstone', origin: 'Global', desc: 'Ultra-thin, flexible real stone veneer sheets capable of seamlessly wrapping curved architectural forms.', tags: ['Natural Stone', 'Flexible'], img: 'https://images.unsplash.com/photo-1600585153490-76fb20a32601?auto=format&fit=crop&w=700&q=80' },
-            { name: 'Hyundai - Bodaq', origin: 'South Korea', desc: 'Self-adhesive architectural interior films for seamless refurbishment of walls, doors, and columns.', tags: ['Interior Film', 'Thermoformable'], img: 'https://images.unsplash.com/photo-1600210491369-e753d80a41f3?auto=format&fit=crop&w=700&q=80' },
-            { name: 'Rehau', origin: 'Germany', desc: 'Polymer-based architectural surfaces, glass laminates, and seamless laser edge-banding systems.', tags: ['German Engineering', 'Edgeband'], img: 'https://images.unsplash.com/photo-1600566752734-2a0cd66c42f1?auto=format&fit=crop&w=700&q=80' },
-            { name: 'Zare', origin: 'Global', desc: 'Curated designer panels and decorative finishes crafted for luxury residential and hospitality spaces.', tags: ['Designer Panel', 'Tactile'], img: 'https://images.unsplash.com/photo-1600585152512-0c7025216f18?auto=format&fit=crop&w=700&q=80' },
-            { name: 'Smile', origin: 'Global', desc: 'Versatile decorative surfacing solutions balancing refined colour palettes with effortless care.', tags: ['Interior Surface', 'Easy Care'], img: 'https://images.unsplash.com/photo-1600573472550-8090b5e0745e?auto=format&fit=crop&w=700&q=80' },
+          subtitle: 'Architectural fibre cement boards alongside curated specialty surfaces, acoustics, flexible stone, and designer films.',
+          subgroups: [
+            {
+              heading: 'Boards',
+              items: [
+                { name: 'Shera', origin: 'Thailand', desc: 'SHERA fibre-cement architectural boards, wall planks, ceiling systems, and timber-look cladding engineered for weather, fire, and termite resistance.', tags: ['Fibre Cement', 'Weatherproof'], img: 'https://images.unsplash.com/photo-1600585152915-d208bec867a1?auto=format&fit=crop&w=700&q=80' },
+              ],
+            },
+            {
+              heading: 'Specialty',
+              items: [
+                { name: 'Valchromat', origin: 'Portugal', desc: 'Produced by Investwood in Portugal, Valchromat\u00ae is a moisture-resistant wood-fibre panel coloured throughout with organic dyes for raw edges and 3D CNC routing.', tags: ['Coloured-Through', 'Moisture Resistant'], img: 'https://images.unsplash.com/photo-1600585154363-67eb9e2e2099?auto=format&fit=crop&w=700&q=80' },
+                { name: 'Viroc', origin: 'Portugal', desc: 'Portuguese Cement-Bonded Particle Board (CBPB) combining compressed dry pine wood particles with cement for raw concrete aesthetics and timber workability.', tags: ['Cement-Wood', 'Viroc\u00ae'], img: 'https://images.unsplash.com/photo-1600566752355-35792bedcfea?auto=format&fit=crop&w=700&q=80' },
+                { name: 'Fundermax', origin: 'Austria', desc: 'Austrian Max Compact Exterior and Interior HPL panels and m.look fire-rated facade boards featuring double-hardened acrylic-polyurethane UV protection.', tags: ['Max Compact', 'UV Resistant'], img: 'https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=700&q=80' },
+                { name: 'Bison Panel', origin: 'India', desc: 'German-technology Cement Bonded Particle Board by NCL Industries (~62% cement, ~28% fast-growing wood particles) offering fire, weather, and acoustic performance.', tags: ['Fire Resistant', 'NCL Industries'], img: 'https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=700&q=80' },
+                { name: 'Sences Akustik', origin: 'India / Global', desc: 'Senses Akustik architectural sound-absorbing wall panels, wooden slat systems, acoustic ceilings, and baffles engineered for refined spatial acoustics.', tags: ['Acoustic Solution', 'NRC Rated'], img: 'https://images.unsplash.com/photo-1618220179428-22790b461013?auto=format&fit=crop&w=700&q=80' },
+                { name: 'Holz', origin: 'India / UAE', desc: 'European-technology architectural wood-based panels, solidwood fluted profiles, and synchronized matte/gloss surfaces engineered for contemporary millwork.', tags: ['Fluted & Panels', '3D Texture'], img: 'https://images.unsplash.com/photo-1615874959474-d609969a20ed?auto=format&fit=crop&w=700&q=80' },
+                { name: 'Sibu Design', origin: 'Austria', desc: 'Austrian PVC-free decorative sheets spanning SIBUGLAS acrylic, Leather-Line, Structure-Line 3D, Multistyle mirror grids, and light-transmitting panels.', tags: ['Austrian Design', 'PVC-Free 3D'], img: 'https://images.unsplash.com/photo-1618219908412-a29a1bb7b86e?auto=format&fit=crop&w=700&q=80' },
+                { name: 'Flexstone', origin: 'India', desc: 'Lightweight architectural cladding, flexible natural stone veneers, thin brick cladding, and upcycled mineral finishes for straight or curved forms.', tags: ['Flexible Stone', 'Lightweight Cladding'], img: 'https://images.unsplash.com/photo-1600585153490-76fb20a32601?auto=format&fit=crop&w=700&q=80' },
+                { name: 'Hyundai - Bodaq', origin: 'South Korea', desc: 'Bodaq Interior Film by Hyundai L&C\u2014multi-layer, self-adhesive architectural vinyl in 450+ wood, stone, metal, and fabric finishes for seamless renovation.', tags: ['Bodaq Film', '450+ Patterns'], img: 'https://images.unsplash.com/photo-1600210491369-e753d80a41f3?auto=format&fit=crop&w=700&q=80' },
+                { name: 'Rehau', origin: 'Germany', desc: 'German polymer engineering across RAUVISIO crystal glass laminates, RAUVISIO noir matte, brilliant acrylics, solid surfaces, and RAUKANTEX seamless edgebands.', tags: ['RAUVISIO & RAUKANTEX', 'German Engineering'], img: 'https://images.unsplash.com/photo-1600566752734-2a0cd66c42f1?auto=format&fit=crop&w=700&q=80' },
+                { name: 'Zare', origin: 'India', desc: 'Zare Smart Surfacing architectural WPC cladding, outdoor decking profiles, solid surface sheets, and interior wall and ceiling panels.', tags: ['Zare Smart Surfacing', 'WPC & Solid'], img: 'https://images.unsplash.com/photo-1600585152512-0c7025216f18?auto=format&fit=crop&w=700&q=80' },
+                { name: 'Smile', origin: 'Global', desc: 'Versatile decorative surfacing solutions balancing refined architectural colour palettes with durable, low-maintenance everyday performance.', tags: ['Interior Surface', 'Easy Care'], img: 'https://images.unsplash.com/photo-1600573472550-8090b5e0745e?auto=format&fit=crop&w=700&q=80' },
+              ],
+            },
           ],
         },
       ];
